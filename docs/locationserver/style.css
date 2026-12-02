@@ -6,3 +6,10 @@
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:600px){#languages{grid-template-columns:1fr}.control-fields>label:not(.toggle),.control-fields>label:first-child{min-width:100%;flex:1}.control-fields select{flex:1}}
+
+/* Synchronized INT/PROD comparison, grouped by requested language. */
+.page-header,main,footer{max-width:1920px}.comparison-heading{font-size:1.2rem;margin:.2rem 0}.comparison-stats{color:var(--muted);font-size:.875rem;margin:0 0 .65rem}.comparison-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.comparison-pair .language{padding:.75rem}.comparison-pair .language-heading{align-items:flex-start}.comparison-pair .language-name{flex-wrap:wrap}.comparison-pair .language-heading .counts{margin-left:0;flex-basis:100%}.comparison-pair .status{font-size:.875rem;margin-left:0}.comparison-pair .language-meta{display:grid;gap:.2rem}.comparison-pair .hit{grid-template-columns:1.5rem 2.5rem minmax(0,1fr) 2.6rem;gap:.3rem}.comparison-pair .stop-detail-text{margin-left:4.6rem}.comparison-pair .result-head{font-size:.875rem}.dataset-label{font-size:.875rem;color:var(--muted);margin:.35rem 0}.rank-change{grid-column:3/-1;font-size:.875rem;color:var(--muted);font-weight:400}.rank-change.better{color:var(--good)}.rank-change.worse{color:var(--bad)}.summary-line{grid-template-columns:5rem 1fr}.results{max-height:70vh;overflow-y:auto;scrollbar-gutter:stable}.results.all{max-height:none}.language-comparison{min-width:0}
+@media(max-width:1250px){.comparison-pair{grid-template-columns:1fr}.comparison-pair .results{max-height:29rem}.comparison-pair .results.all{max-height:none}.comparison-pair .language-meta{display:flex}}
+@media(max-width:600px){#languages{grid-template-columns:1fr}.comparison-pair .results{max-height:none}}
+
+.feedback{min-height:1.75rem;margin:.25rem 0}.issue-details{font-size:.875rem;color:var(--bad)}.issue-details summary{cursor:pointer}.issue-details .issues{padding-left:1rem}.comparison-pair .language-heading{min-height:6.5rem}

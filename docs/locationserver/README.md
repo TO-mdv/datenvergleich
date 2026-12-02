@@ -10,7 +10,11 @@ https://to-mdv.github.io/datenvergleich/locationserver/
 - «Alle Treffer» zeigt die vollständigen aufgezeichneten OJP-Trefferlisten.
 - Ein Treffer lässt sich aufklappen: globale Haltestellenkennung und EFA-Rang.
 - Länderkennzeichen: CH grün, DE blau, AT rot, FR violett und weitere ISO-Ländercodes.
-- Datenstand: DEV oder TEST nach dem Config-Update, DEV vor der Anpassung oder INT als Referenz.
+- Standardansicht: INT mit neuer Konfiguration und DELFI-Daten gegenüber PROD mit bisheriger Konfiguration ohne DELFI.
+- Deutsch und Englisch bilden je eine Gruppe; darin stehen INT und PROD nebeneinander. Pfeiltasten ändern alle vier Trefferlisten gemeinsam.
+- Bei abweichendem Rang steht die Position im anderen System direkt am Treffer. «Nicht in dieser Trefferliste» bezeichnet nur die aufgezeichnete Antwort, nicht den gesamten Fahrplan.
+- CH-/Nicht-CH-Zahlen, vollständige Trefferlisten, EFA-Reihenfolge und geprüfte Laufzeitkonfiguration sind verfügbar.
+- Historische DEV-, TEST- und INT-Stände bleiben im Auswahlfeld «Ansicht» erhalten und sind ausdrücklich als historisch markiert.
 - Die Adresszeile hält die Auswahl fest; der Link kann für einen konkreten Test geteilt werden.
 
 Es werden keine Live-Anfragen an die Testsysteme gesendet. Die veröffentlichten
@@ -28,6 +32,12 @@ Ortssuche von [OpenStreetMap/Nominatim](https://nominatim.openstreetmap.org/) ge
 Die Quelle ist am Länderkennzeichen hinterlegt. «?» bedeutet, dass keine eindeutige
 Zuordnung vorliegt. Die CH-Regionsprüfung der historischen Tests bleibt unverändert
 an die damalige OMC-Zuordnung gebunden.
+
+Aktueller Vergleich vom **2. Dezember 2026**: 23 bestehende Testfälle mit 134 Präfixen,
+jeweils auf INT/PROD und in de/en. Insgesamt 1072 aufgezeichnete EFA-/OJP-Antworten.
+OJP: Sprache explizit, `Type=stop`, `NumberOfResults=100`, keine Regionsvorgabe.
+Der getrennte 600er-Top-5-Test verwendet eine andere Anfragevorlage; seine historischen Ergebnisse werden durch diesen Vergleich nicht ersetzt.
+Konfiguration und Datenbestand ändern sich gleichzeitig; der Vergleich ist kein isolierter Nachweis der Wirkung einer einzelnen Einstellung.
 
 Die Statusprüfung der angezeigten Eingabe verwendet für alle Datenstände dieselben
 aktuellen Erwartungen. Die Teststatistik zeigt zusätzlich die unveränderten

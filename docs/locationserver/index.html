@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Aufgezeichnete OJP-Haltestellensuche testen: Deutsch und Englisch gemeinsam durch die Eingabe navigieren.">
-  <title>LIR Tester · Haltestellensuche</title>
-  <link rel="stylesheet" href="style.css?v=20261125-layout2">
+  <title>LIR Tester · INT vs. PROD</title>
+  <link rel="stylesheet" href="style.css?v=20261202-compare">
 </head>
 <body>
   <header class="page-header">
     <img src="project.svg" width="54" height="54" alt="Projektlogo">
-    <div><h1>LIR Tester</h1><p>Haltestellensuche · Deutsch und Englisch im direkten Vergleich</p></div>
+    <div><h1>LIR Tester · INT / PROD</h1><p>Neue Konfiguration mit DELFI gegenüber bisheriger Konfiguration ohne DELFI</p></div>
     <span class="snapshot">Aufgezeichnete Antworten</span>
   </header>
   <main>
     <section class="controls" aria-label="Test steuern">
       <div class="control-fields">
-        <label>Datenstand<select id="profile"></select></label>
+        <label>Ansicht<select id="profile"></select></label>
         <label>Testfall<select id="case"></select></label>
         <label>Eingabeschritt<select id="step"></select></label>
         <label class="toggle"><input id="all" type="checkbox"> Alle Treffer</label>
@@ -26,10 +26,10 @@
     </section>
     <p id="loading" role="status">Testergebnisse werden geladen …</p>
     <div id="languages"></div>
-    <section class="test-summary" aria-labelledby="summary-heading"><h2 id="summary-heading">Vollständige Testläufe</h2><div id="summary"></div><p>Die Rangprüfung oben verwendet für alle Datenstände dieselben aktuellen Erwartungen. Die Zahlen hier stammen aus den jeweiligen ursprünglichen Testläufen. «LIR Finetuning» enthält unveränderte Namensprüfungen; abweichende Namensvarianten können deshalb fehlschlagen.</p></section>
-    <details class="configuration"><summary>Geprüfte DEV-Konfiguration und bekannte Abweichungen</summary><div id="configuration"></div></details>
+    <section class="test-summary" aria-labelledby="summary-heading"><h2 id="summary-heading">Vollständige Testläufe</h2><div id="summary"></div><p>23 Testfälle, jeweils 134 Eingabeschritte pro Sprache und System. Gleiche Suchanfragen: OJP 2.0, Typ stop, 100 Ergebnisse angefordert; keine Regionsvorgabe im Request. Die tatsächlichen Antworten können diese Zahl überschreiten. Länderzahlen beziehen sich auf die ganze aufgezeichnete Trefferliste. Bewertet werden die unveränderten Soll-Erwartungen. Unterschiedliche globale IDs bleiben getrennte Treffer, auch bei gleichem Namen.</p><p>Konfiguration, Fahrplandaten und PtKernel-Version unterscheiden sich gleichzeitig. Der Vergleich zeigt das Verhalten der beiden Systeme; er isoliert nicht die Wirkung einer einzelnen Einstellung. Historische Läufe bleiben über «Ansicht» erreichbar.</p></section>
+    <details class="configuration"><summary>Geprüfte Konfiguration und Relevanzwerte</summary><div id="configuration"></div></details>
   </main>
-  <footer><p>Die Seite sendet keine Suchanfragen an DEV oder INT. Länderkennzeichen aus DiDok/Global-ID, ergänzend SYS-Geografie; «?» bei fehlender Zuordnung. CH-Prüfungen verwenden die ursprüngliche OMC-Zuordnung. Qualität: 0 bis 1000.</p><p id="provenance"></p></footer>
-  <script type="module" src="app.js?v=20261126-test"></script>
+  <footer><p>Aufgezeichnete Antworten vom 2. Dezember 2026. Diese Seite sendet keine Suchanfragen an INT oder PROD. Länderkennzeichen aus DiDok/Global-ID, ergänzend SYS-Geografie; «?» bei fehlender Zuordnung. CH-Soll-Prüfungen verwenden die OMC-Zuordnung. Qualität: 0 bis 1000.</p><p id="provenance"></p></footer>
+  <script type="module" src="app.js?v=20261202-compare"></script>
 </body>
 </html>
