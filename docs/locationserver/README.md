@@ -36,7 +36,7 @@ an die damalige OMC-Zuordnung gebunden.
 Aktueller Vergleich vom **2. Dezember 2026**: 23 bestehende Testfälle mit 134 Präfixen,
 jeweils auf INT/PROD und in de/en. Insgesamt 1072 aufgezeichnete EFA-/OJP-Antworten.
 OJP: Sprache explizit, `Type=stop`, `NumberOfResults=100`, keine Regionsvorgabe.
-Der getrennte 600er-Top-5-Test verwendet eine andere Anfragevorlage; seine historischen Ergebnisse werden durch diesen Vergleich nicht ersetzt.
+Der getrennte Top-5-Test mit 500 Schweizer und 200 ausländischen Haltestellen verwendet eine andere Anfragevorlage und ist unter ../lir-top500/ erreichbar.
 Konfiguration und Datenbestand ändern sich gleichzeitig; der Vergleich ist kein isolierter Nachweis der Wirkung einer einzelnen Einstellung.
 
 Die Statusprüfung der angezeigten Eingabe verwendet für alle Datenstände dieselben

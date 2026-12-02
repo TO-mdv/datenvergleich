@@ -5,14 +5,13 @@
   const columns = [
     {key:'group', label:'Gruppe / Rang', width:150},
     {key:'name', label:'Bahnhof / Bedeutung', width:300},
-    {key:'d', label:'DEV', width:190},
-    {key:'t', label:'TEST', width:190},
     {key:'i', label:'INT', width:190},
-    {key:'delta', label:'DEV / TEST', width:200}
+    {key:'p', label:'PROD', width:190},
+    {key:'delta', label:'INT / PROD', width:200}
   ];
-  const fields = ['group','name','d','t','i','delta','d-status','t-status','i-status','delta-status'];
-  const storageKey = 'lir-ranking-table-view-v1';
-  const presets = ['rank','name','d','t','i','delta','column'];
+  const fields = ['group','name','i','p','delta','i-status','p-status','delta-status'];
+  const storageKey = 'lir-ranking-table-view-v2-700';
+  const presets = ['rank','name','i','p','delta','column'];
   const text = v => String(v ?? '').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase('de').trim();
   const defaults = () => ({filters:Object.fromEntries(fields.map(k=>[k,k.endsWith('-status')?'all':''])),
     visible:Object.fromEntries(columns.map(c=>[c.key,true])), sort:{key:'group',direction:'asc'}, preset:'rank'});
@@ -23,7 +22,7 @@
       const saved = JSON.parse(globalThis.localStorage?.getItem(storageKey) || 'null');
       if (!saved || typeof saved !== 'object') return;
       for (const key of fields) if (typeof saved.filters?.[key] === 'string') state.filters[key]=saved.filters[key].slice(0,100);
-      for (const key of ['d-status','t-status','i-status']) if (!['all','hit','miss','not_present','error'].includes(state.filters[key])) state.filters[key]='all';
+      for (const key of ['i-status','p-status']) if (!['all','hit','miss','not_present','error'].includes(state.filters[key])) state.filters[key]='all';
       if (!['all','better','worse','same','unavailable'].includes(state.filters['delta-status'])) state.filters['delta-status']='all';
       for (const c of columns) if (typeof saved.visible?.[c.key] === 'boolean') state.visible[c.key]=saved.visible[c.key];
       if (!columns.some(c=>state.visible[c.key])) state.visible.name=true;
@@ -37,7 +36,7 @@
   function activeSort() {
     const preset=$('sort').value;
     if (preset==='column') return state.sort;
-    const key={rank:'group',name:'name',d:'d',t:'t',i:'i'}[preset];
+    const key={rank:'group',name:'name',i:'i',p:'p'}[preset];
     return key ? {key,direction:'asc'} : null;
   }
   function updateChrome() {
@@ -61,7 +60,7 @@
       filtered.length?'Spaltenfilter: '+filtered.map(c=>c.label+(!state.visible[c.key]?' (ausgeblendet)':'')).join(', ')+'.':'Keine Spaltenfilter.',
       hidden.length?'Ausgeblendet: '+hidden.map(c=>c.label).join(', ')+'.':''
     ].filter(Boolean).join(' ');
-    $('column-menu-label').textContent='Spalten ('+shown.length+'/6)';
+    $('column-menu-label').textContent='Spalten ('+shown.length+'/'+columns.length+')';
   }
   function changed() { state.preset=$('sort').value;persist();updateChrome();hooks.onChange(); }
 
@@ -83,24 +82,25 @@
   }
   function filterRows(rows,data) {
     return rows.filter(r=>{
-      const f=state.filters, rank=r.c.group_rank??r.c.rank, group=r.c.group==='CH'?'CH Schweiz':'DB DE Deutschland';
+      const f=state.filters, rank=r.c.group_rank??r.c.rank, group=r.c.group==='CH'?'CH Schweiz':'FOREIGN Ausland '+r.c.country+' '+new Intl.DisplayNames(['de'],{type:'region'}).of(r.c.country);
       const groupQuery=text(f.group);
       if (['ch','schweiz'].includes(groupQuery)) { if(r.c.group!=='CH')return false; }
-      else if (['db','de','deutschland'].includes(groupQuery)) { if(r.c.group!=='DB')return false; }
+      else if (['foreign','ausland'].includes(groupQuery)) { if(r.c.group!=='FOREIGN')return false; }
+      else if (/^[a-z]{2}$/.test(groupQuery)) { if(r.c.country!==groupQuery.toUpperCase())return false; }
       else if (!matches(f.group,rank,group+' '+rank)) return false;
       const station=[r.c.name,r.c.canton,r.c.sloid,r.c.place,r.c.importance_value,
         new Intl.NumberFormat('de-CH').format(r.c.importance_value),r.c.dtv_year,
         r.c.group==='CH'?'pro Tag':'Fahrplanfahrten-Gewichtung'].join(' ');
       if (f.name.trim() && !text(station).includes(text(f.name))) return false;
-      for (const stage of ['d','t','i']) {
+      for (const stage of ['i','p']) {
         const result=data.results[stage][r.i], status=f[stage+'-status'];
         if (status!=='all' && result.status!==status) return false;
         const description=hooks.grade(result)[0]+' '+(result.steps.at(-1)?.prefix||'');
         if (!matches(f[stage],result.status==='hit'?result.letters:null,description)) return false;
       }
-      const comp=hooks.comparison(r.d,r.t), status=f['delta-status'];
+      const comp=hooks.comparison(r.a,r.b), status=f['delta-status'];
       if (status!=='all' && comp.key!==status) return false;
-      const delta=r.d.status==='hit'&&r.t.status==='hit'?Math.abs(r.d.letters-r.t.letters):null;
+      const delta=r.a.status==='hit'&&r.b.status==='hit'?Math.abs(r.a.letters-r.b.letters):null;
       return matches(f.delta,delta,comp.text);
     });
   }
@@ -108,7 +108,7 @@
     if (preset!=='column') return false;
     const {key,direction}=state.sort, sign=direction==='asc'?1:-1;
     const number=r=>key==='group'?r.c.rank:key==='delta'?
-      (r.d.status==='hit'&&r.t.status==='hit'?r.d.letters-r.t.letters:null):
+      (r.a.status==='hit'&&r.b.status==='hit'?r.a.letters-r.b.letters:null):
       (data.results[key][r.i].status==='hit'?data.results[key][r.i].letters:null);
     rows.sort((a,b)=>{
       if (key==='name') return sign*a.c.name.localeCompare(b.c.name,'de')||a.c.rank-b.c.rank;
