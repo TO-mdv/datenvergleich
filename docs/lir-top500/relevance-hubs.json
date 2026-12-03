@@ -1,0 +1,346 @@
+{
+  "source": "INT SYS 20261202-034938",
+  "configuration_commit": "5391502049086381abd73eab684ca14f20b3debd",
+  "baseline_foreign_test_targets": {
+    "count": 200,
+    "minimum_score": 100
+  },
+  "additional_hubs": [
+    {
+      "name": "Bregenz",
+      "gid": "8102336",
+      "score": 400
+    },
+    {
+      "name": "Bregenz, Bahnhof",
+      "gid": "ch:1:sloid:1200186",
+      "score": 400
+    },
+    {
+      "name": "Dornbirn",
+      "gid": "8102329",
+      "score": 350
+    },
+    {
+      "name": "Dornbirn, Bahnhof",
+      "gid": "ch:1:sloid:1200368",
+      "score": 350
+    },
+    {
+      "name": "Feldkirch",
+      "gid": "8101236",
+      "score": 350
+    },
+    {
+      "name": "Feldkirch, Bahnhof",
+      "gid": "ch:1:sloid:1200730",
+      "score": 350
+    },
+    {
+      "name": "Bludenz",
+      "gid": "8101230",
+      "score": 350
+    },
+    {
+      "name": "Bludenz, Bahnhof",
+      "gid": "ch:1:sloid:1200219",
+      "score": 350
+    },
+    {
+      "name": "Lustenau",
+      "gid": "8102352",
+      "score": 350
+    },
+    {
+      "name": "Lustenau, Bahnhof",
+      "gid": "ch:1:sloid:1201430",
+      "score": 350
+    },
+    {
+      "name": "Wien Meidling",
+      "gid": "8103107",
+      "score": 350
+    },
+    {
+      "name": "Wien Meidling",
+      "gid": "at:49:1015",
+      "score": 350
+    },
+    {
+      "name": "Salzburg Hbf",
+      "gid": "8101114",
+      "score": 400
+    },
+    {
+      "name": "Salzburg, Hauptbahnhof",
+      "gid": "ch:1:sloid:1201977",
+      "score": 400
+    },
+    {
+      "name": "Salzburg Hbf",
+      "gid": "at:45:50002",
+      "score": 400
+    },
+    {
+      "name": "Innsbruck Hbf",
+      "gid": "8101187",
+      "score": 400
+    },
+    {
+      "name": "Innsbruck, Hauptbahnhof",
+      "gid": "ch:1:sloid:1201974",
+      "score": 400
+    },
+    {
+      "name": "Innsbruck Hbf",
+      "gid": "at:47:1187",
+      "score": 400
+    },
+    {
+      "name": "Linz/Donau Hbf",
+      "gid": "8101073",
+      "score": 400
+    },
+    {
+      "name": "Linz/Donau Hbf",
+      "gid": "at:44:41164",
+      "score": 400
+    },
+    {
+      "name": "Graz Hbf",
+      "gid": "8103171",
+      "score": 400
+    },
+    {
+      "name": "Graz, Hauptbahnhof",
+      "gid": "ch:1:sloid:1203070",
+      "score": 400
+    },
+    {
+      "name": "Graz Hbf",
+      "gid": "at:46:3040",
+      "score": 400
+    },
+    {
+      "name": "Klagenfurt Hbf",
+      "gid": "8103642",
+      "score": 400
+    },
+    {
+      "name": "Klagenfurt Hbf",
+      "gid": "at:42:3642",
+      "score": 400
+    },
+    {
+      "name": "St.Pölten Hbf",
+      "gid": "8101032",
+      "score": 400
+    },
+    {
+      "name": "St.Pölten Hbf",
+      "gid": "at:43:4848",
+      "score": 400
+    },
+    {
+      "name": "Wien Hbf",
+      "gid": "8101003",
+      "score": 400
+    },
+    {
+      "name": "Wien Hbf",
+      "gid": "at:49:1349",
+      "score": 400
+    },
+    {
+      "name": "Paris Gare de Lyon",
+      "gid": "8768600",
+      "score": 400
+    },
+    {
+      "name": "Paris Est",
+      "gid": "8711300",
+      "score": 400
+    },
+    {
+      "name": "Paris-Nord",
+      "gid": "8727100",
+      "score": 400
+    },
+    {
+      "name": "Lyon Part Dieu",
+      "gid": "8772319",
+      "score": 350
+    },
+    {
+      "name": "Lyon Perrache",
+      "gid": "8772202",
+      "score": 350
+    },
+    {
+      "name": "Strasbourg Bahnhof",
+      "gid": "8721202",
+      "score": 350
+    },
+    {
+      "name": "Mulhouse",
+      "gid": "8718206",
+      "score": 350
+    },
+    {
+      "name": "Saint-Louis (Haut-Rhin)",
+      "gid": "8718213",
+      "score": 350
+    },
+    {
+      "name": "St-Louis, Gare de Saint-Louis",
+      "gid": "ch:1:sloid:1401858",
+      "score": 350
+    },
+    {
+      "name": "Annemasse",
+      "gid": "8774549",
+      "score": 350
+    },
+    {
+      "name": "Annecy",
+      "gid": "8774600",
+      "score": 350
+    },
+    {
+      "name": "Annecy, Gare routière",
+      "gid": "ch:1:sloid:1400126",
+      "score": 350
+    },
+    {
+      "name": "Annecy, gare routière",
+      "gid": "8799803",
+      "score": 350
+    },
+    {
+      "name": "Chambéry-Challes-les-Eaux",
+      "gid": "8774100",
+      "score": 350
+    },
+    {
+      "name": "Grenoble",
+      "gid": "8774700",
+      "score": 350
+    },
+    {
+      "name": "Dijon",
+      "gid": "8771304",
+      "score": 350
+    },
+    {
+      "name": "Besançon Viotte",
+      "gid": "8771800",
+      "score": 350
+    },
+    {
+      "name": "Besançon Franche-Comté TGV",
+      "gid": "8730086",
+      "score": 350
+    },
+    {
+      "name": "Belfort",
+      "gid": "8718400",
+      "score": 350
+    },
+    {
+      "name": "Belfort-Montbéliard TGV",
+      "gid": "8730082",
+      "score": 350
+    },
+    {
+      "name": "Milano Centrale",
+      "gid": "8301700",
+      "score": 350
+    },
+    {
+      "name": "Milano Porta Garibaldi",
+      "gid": "8301645",
+      "score": 350
+    },
+    {
+      "name": "Como S. Giovanni",
+      "gid": "8301307",
+      "score": 350
+    },
+    {
+      "name": "Domodossola (I)",
+      "gid": "8301003",
+      "score": 350
+    },
+    {
+      "name": "Torino Porta Nuova",
+      "gid": "8300219",
+      "score": 350
+    },
+    {
+      "name": "Torino-Porta-Susa",
+      "gid": "8300222",
+      "score": 350
+    },
+    {
+      "name": "Torino Porta Susa",
+      "gid": "8300035",
+      "score": 350
+    },
+    {
+      "name": "Konstanz",
+      "gid": "8014586",
+      "score": 350
+    },
+    {
+      "name": "Konstanz, Bahnhof",
+      "gid": "ch:1:sloid:1101535",
+      "score": 350
+    },
+    {
+      "name": "Lindau-Reutin",
+      "gid": "8002301",
+      "score": 350
+    },
+    {
+      "name": "Lindau-Reutin, Bahnhof",
+      "gid": "ch:1:sloid:1100896",
+      "score": 350
+    },
+    {
+      "name": "Lindau-Insel",
+      "gid": "8002371",
+      "score": 350
+    },
+    {
+      "name": "Schaan, Bahnhof",
+      "gid": "ch:1:sloid:9991",
+      "score": 350
+    },
+    {
+      "name": "Vaduz, Post",
+      "gid": "ch:1:sloid:9985",
+      "score": 400
+    },
+    {
+      "name": "Ravensburg, Bahnhof",
+      "gid": "ch:1:sloid:1104994",
+      "score": 350
+    },
+    {
+      "name": "St. Anton am Arlberg",
+      "gid": "8101222",
+      "score": 350
+    },
+    {
+      "name": "St. Anton am Arlberg",
+      "gid": "ch:1:sloid:1201465",
+      "score": 350
+    }
+  ],
+  "stage_rows": {
+    "d": 26790,
+    "t": 26899,
+    "i": 26899
+  },
+  "exception": "Wien Hbf: alten Wert 1000 auf 400 normalisiert, damit wi weiterhin Winterthur zuerst liefert."
+}

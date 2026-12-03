@@ -5,6 +5,7 @@ const state = {profile:'compare',caseIndex:2,step:1,all:false};
 let data;
 function node(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function profile(){return data.profiles.find(x=>x.key===(state.profile==='compare'?data.comparison.keys[0]:state.profile))||data.profiles[0];}
+function stageName(p){return p.displayLabel||({d:'DEV',t:'TEST',i:'INT',p:'PROD'}[p.stage]||p.label);}
 function currentCase(){return data.cases[state.caseIndex];}
 function prefixes(){return Array.from(currentCase().input,(_,i)=>Array.from(currentCase().input).slice(0,i+1).join(''));}
 function name(id){return data.names[id]||id;}
@@ -33,7 +34,7 @@ function renderLanguage(lang,label,prefix,selected=profile(),other=null){
   const status=node('span',evaluation.issues.length?'Abweichung':evaluation.hasExpectation?'Erfüllt':'Treffer vorhanden','status '+(evaluation.issues.length?'fail':evaluation.hasExpectation?'pass':'neutral'));heading.append(status);
   const ch=record.hits.filter(x=>x.country==='CH'||(!x.country||x.country==='?')&&x.ch).length;
   const count=node('p',record.hits.length+' Treffer · CH '+ch+' · andere '+(record.hits.length-ch)+' · '+Math.min(state.all?record.hits.length:20,record.hits.length)+' angezeigt','counts');heading.append(count);section.append(heading);
-  if(selected.dataset)section.append(node('p',selected.dataset.delfi?'Neue Konfiguration · mit DELFI':'Bisherige Konfiguration · ohne DELFI','dataset-label'));
+  if(selected.dataset)section.append(node('p',selected.label,'dataset-label'));
   const efaOrder=pair.EFA.hits.map(x=>x.id),ojpOrder=record.hits.map(x=>x.id);
   const same=JSON.stringify(efaOrder)===JSON.stringify(ojpOrder);
   const meta=node('div',undefined,'language-meta');meta.append(node('span','OJP 2.0 · '+lang),node('span','EFA-Reihenfolge: '+(same?'identisch':'abweichend')),node('span',localTime(run.utc)+' Uhr'));section.append(meta);
@@ -63,11 +64,11 @@ function render(){
   const selectedProfiles=state.profile==='compare'?data.comparison.keys.map(k=>data.profiles.find(x=>x.key===k)):[profile()];
   if(state.profile==='compare'){
     $('languages').replaceChildren(...languages.map(([lang,label])=>{const group=node('section',undefined,'language-comparison');group.append(node('h2',label,'comparison-heading'));const [a,b]=selectedProfiles;const ah=a.languages[lang].steps[currentCase().name][prefix].OJP.hits,bh=b.languages[lang].steps[currentCase().name][prefix].OJP.hits;
-      const common=ah.slice(0,3).filter(x=>bh.slice(0,3).some(y=>y.id===x.id)).length;group.append(node('p',(ah[0]?.id===bh[0]?.id?'Gleicher erster Treffer':'Unterschiedlicher erster Treffer')+' · Top 3: '+common+' gemeinsame IDs','comparison-stats'));const pair=node('div',undefined,'comparison-pair');pair.append(renderLanguage(lang,'INT',prefix,a,b),renderLanguage(lang,'PROD',prefix,b,a));group.append(pair);return group;}));
+      const common=ah.slice(0,3).filter(x=>bh.slice(0,3).some(y=>y.id===x.id)).length;group.append(node('p',(ah[0]?.id===bh[0]?.id?'Gleicher erster Treffer':'Unterschiedlicher erster Treffer')+' · Top 3: '+common+' gemeinsame IDs','comparison-stats'));const pair=node('div',undefined,'comparison-pair');pair.append(renderLanguage(lang,stageName(a),prefix,a,b),renderLanguage(lang,stageName(b),prefix,b,a));group.append(pair);return group;}));
   }else $('languages').replaceChildren(...languages.map(([lang,label])=>renderLanguage(lang,label,prefix)));
-  const summaries=[];for(const selected of selectedProfiles)for(const [lang,label] of languages){const run=selected.languages[lang];const line=node('div',undefined,'summary-line');line.append(node('strong',(selected.dataset?(selected.stage==='i'?'INT':'PROD')+' ':'')+lang.toUpperCase()),node('p',(run.responseCount||268)+'/'+(run.expectedResponses||268)+' EFA/OJP-Antworten · '+run.originalFailures+' nicht erfüllte Soll-Prüfungen.'+(run.finetuningFailures==null?'':' LIR Finetuning: 47/47 Antworten · '+run.finetuningFailures+' Fehlprüfungen.')));summaries.push(line);}$('summary').replaceChildren(...summaries);$('summary').className='summary-grid';
-  $('provenance').textContent=selectedProfiles.map(x=>(x.dataset?(x.stage==='i'?'INT':'PROD'):x.label)+' · SYS '+x.languages.de.sys.join(', ')).join(' | ')+' · Zeitangaben Europe/Zurich.';
-  $('configuration').replaceChildren();for(const selected of selectedProfiles){const list=node('ul');if(selected.configuration){list.append(node('li',(selected.stage==='i'?'INT':'PROD')+': '+selected.label));for(const [section,values] of Object.entries(selected.configuration))for(const [key,value] of Object.entries(values))list.append(node('li',key+': '+value));list.append(node('li','Relevanzdatei: '+selected.relevance.rows+' Haltestellen'));if(selected.versions)list.append(node('li','PtKernel: '+selected.versions.ptKernel),node('li','Controller: '+selected.versions.controller));for(const x of selected.relevance.examples)list.append(node('li',x.objectname+': Relevanz '+x.relevance));}else list.append(node('li','Historischer Datenstand: '+selected.label));$('configuration').append(list);}
+  const summaries=[];for(const selected of selectedProfiles)for(const [lang,label] of languages){const run=selected.languages[lang];const line=node('div',undefined,'summary-line');line.append(node('strong',(selected.dataset?stageName(selected)+' ':'')+lang.toUpperCase()),node('p',(run.responseCount||268)+'/'+(run.expectedResponses||268)+' EFA/OJP-Antworten · '+run.originalFailures+' nicht erfüllte Soll-Prüfungen.'+(run.finetuningFailures==null?'':' LIR Finetuning: 47/47 Antworten · '+run.finetuningFailures+' Fehlprüfungen.')));summaries.push(line);}$('summary').replaceChildren(...summaries);$('summary').className='summary-grid';
+  $('provenance').textContent=selectedProfiles.map(x=>(x.dataset?stageName(x):x.label)+' · SYS '+x.languages.de.sys.join(', ')).join(' | ')+' · Zeitangaben Europe/Zurich.';
+  $('configuration').replaceChildren();for(const selected of selectedProfiles){const list=node('ul');if(selected.configuration){list.append(node('li',stageName(selected)+': '+selected.label));for(const [section,values] of Object.entries(selected.configuration))for(const [key,value] of Object.entries(values))list.append(node('li',key+': '+value));list.append(node('li','Relevanzdatei: '+selected.relevance.rows+' Haltestellen'));if(selected.versions)list.append(node('li','PtKernel: '+selected.versions.ptKernel),node('li','Controller: '+selected.versions.controller));for(const x of selected.relevance.examples)list.append(node('li',x.objectname+': Relevanz '+x.relevance));}else list.append(node('li','Historischer Datenstand: '+selected.label));$('configuration').append(list);}
   const url=new URL(location.href);url.searchParams.set('case',currentCase().name);url.searchParams.set('step',String(state.step+1));url.searchParams.set('run',state.profile);if(state.all)url.searchParams.set('all','1');else url.searchParams.delete('all');history.replaceState(null,'',url);
 }
 function move(axis,delta){if(axis==='case'){const index=Math.max(0,Math.min(data.cases.length-1,state.caseIndex+delta));if(index===state.caseIndex)return;state.caseIndex=index;state.step=0;}else state.step=Math.max(0,Math.min(prefixes().length-1,state.step+delta));render();}
@@ -77,7 +78,7 @@ async function start(){
     pair.OJP.hits=pair.OJP.hits.map(([index,quality,ch])=>({...data.stops[index],quality,ch:Boolean(ch)}));
     pair.EFA.hits=pair.EFA.order.map(index=>({id:data.stops[index].id}));
   }
-  if(data.comparison){const o=node('option','INT / PROD · aktueller Vergleich');o.value='compare';$('profile').append(o);}
+  if(data.comparison){const o=node('option','INT · vor / nach Bereinigung');o.value='compare';$('profile').append(o);}
   for(const p of [...data.profiles].sort((a,b)=>Number(Boolean(b.dataset))-Number(Boolean(a.dataset)))){const o=node('option',p.label);o.value=p.key;$('profile').append(o);}
   data.cases.forEach((c,i)=>{const o=node('option',c.name);o.value=String(i);$('case').append(o);});
   const query=new URL(location.href).searchParams;const ci=data.cases.findIndex(x=>x.name===query.get('case'));if(ci>=0)state.caseIndex=ci;

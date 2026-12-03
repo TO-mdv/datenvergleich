@@ -10,8 +10,8 @@ https://to-mdv.github.io/datenvergleich/locationserver/
 - «Alle Treffer» zeigt die vollständigen aufgezeichneten OJP-Trefferlisten.
 - Ein Treffer lässt sich aufklappen: globale Haltestellenkennung und EFA-Rang.
 - Länderkennzeichen: CH grün, DE blau, AT rot, FR violett und weitere ISO-Ländercodes.
-- Standardansicht: INT mit neuer Konfiguration und DELFI-Daten gegenüber PROD mit bisheriger Konfiguration ohne DELFI.
-- Deutsch und Englisch bilden je eine Gruppe; darin stehen INT und PROD nebeneinander. Pfeiltasten ändern alle vier Trefferlisten gemeinsam.
+- Standardansicht: INT nach Bereinigung der Relevanzdatei gegenüber INT vorher (2.12.2026, gleicher SYS-Stand). Aktuelle DEV- und TEST-Profile stehen zusätzlich zur Verfügung.
+- Deutsch und Englisch bilden je eine Gruppe; darin stehen INT neu und INT vorher nebeneinander. Pfeiltasten ändern alle vier Trefferlisten gemeinsam.
 - Bei abweichendem Rang steht die Position im anderen System direkt am Treffer. «Nicht in dieser Trefferliste» bezeichnet nur die aufgezeichnete Antwort, nicht den gesamten Fahrplan.
 - CH-/Nicht-CH-Zahlen, vollständige Trefferlisten, EFA-Reihenfolge und geprüfte Laufzeitkonfiguration sind verfügbar.
 - Historische DEV-, TEST- und INT-Stände bleiben im Auswahlfeld «Ansicht» erhalten und sind ausdrücklich als historisch markiert.
@@ -47,3 +47,5 @@ für eine Konfigurationsregression.
 
 Die Relevanzdatei und die Programmanpassungen gehören in das getrennte
 Deployment-Repository; diese Seite dokumentiert nur deren beobachtete Ergebnisse.
+
+Aktualisierung 3.12.2026: Je Stage (DEV/TEST/INT) und Sprache 268 EFA/OJP-Antworten aus 23 Testfällen sowie 47 LIR-Finetuning-Anfragen. Bestehende fachliche Soll-Abweichungen werden ausgewiesen. Alle vorherigen Messungen bleiben erhalten. Der Top-5-Benchmark enthält 500 CH- und 200 ausländische Ziele auf vier laufenden Systemen plus historischem INT-Vergleich.

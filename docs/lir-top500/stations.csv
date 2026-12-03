@@ -1,701 +1,701 @@
-﻿Gruppe;Land;Auswahlrang;Haltestelle;Global-ID;Kennzahl;Wert;Jahr;INT Ziel-ID;INT Zuordnung;PROD Ziel-ID;PROD Zuordnung;INT de Zeichen;INT de Status;PROD de Zeichen;PROD de Status;INT en Zeichen;INT en Status;PROD en Zeichen;PROD en Status
-CH;CH;1;Zürich HB;ch:1:sloid:3000;SBB DTV;449800.0;2025;ch:1:sloid:3000;exact_global_id;ch:1:sloid:3000;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;2;Bern;ch:1:sloid:7000;SBB DTV;177000.0;2025;ch:1:sloid:7000;exact_global_id;ch:1:sloid:7000;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;3;Luzern;ch:1:sloid:5000;SBB DTV;108800.0;2025;ch:1:sloid:5000;exact_global_id;ch:1:sloid:5000;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;4;Basel SBB;ch:1:sloid:10;SBB DTV;103800.0;2025;ch:1:sloid:10;exact_global_id;ch:1:sloid:10;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;5;Winterthur;ch:1:sloid:6000;SBB DTV;103800.0;2025;ch:1:sloid:6000;exact_global_id;ch:1:sloid:6000;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;6;Lausanne;ch:1:sloid:1120;SBB DTV;97500.0;2025;ch:1:sloid:1120;exact_global_id;ch:1:sloid:1120;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;7;Zürich Oerlikon;ch:1:sloid:3006;SBB DTV;86200.0;2025;ch:1:sloid:3006;exact_global_id;ch:1:sloid:3006;exact_global_id;1;hit;8;hit;1;hit;8;hit
-CH;CH;8;Genève;ch:1:sloid:1008;SBB DTV;83100.0;2025;ch:1:sloid:1008;exact_global_id;ch:1:sloid:1008;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;9;Olten;ch:1:sloid:218;SBB DTV;81600.0;2025;ch:1:sloid:218;exact_global_id;ch:1:sloid:218;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;10;Zürich Stadelhofen;ch:1:sloid:3003;SBB DTV;75200.0;2025;ch:1:sloid:3003;exact_global_id;ch:1:sloid:3003;exact_global_id;1;hit;9;hit;1;hit;10;hit
-CH;CH;11;Zürich Flughafen;ch:1:sloid:3016;SBB DTV;53300.0;2025;ch:1:sloid:3016;exact_global_id;ch:1:sloid:3016;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;12;Zürich Hardbrücke;ch:1:sloid:3020;SBB DTV;52900.0;2025;ch:1:sloid:3020;exact_global_id;ch:1:sloid:3020;exact_global_id;2;hit;10;hit;2;hit;10;hit
-CH;CH;13;Biel/Bienne;ch:1:sloid:4300;SBB DTV;48400.0;2025;ch:1:sloid:4300;exact_global_id;ch:1:sloid:4300;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;14;Renens VD;ch:1:sloid:1118;SBB DTV;47400.0;2025;ch:1:sloid:1118;exact_global_id;ch:1:sloid:1118;exact_global_id;1;hit;4;hit;1;hit;4;hit
-CH;CH;15;St. Gallen;ch:1:sloid:6302;SBB DTV;46900.0;2025;ch:1:sloid:6302;exact_global_id;ch:1:sloid:6302;exact_global_id;1;hit;5;hit;1;hit;5;hit
-CH;CH;16;Zug;ch:1:sloid:2204;SBB DTV;42100.0;2025;ch:1:sloid:2204;exact_global_id;ch:1:sloid:2204;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;17;Zürich Altstetten;ch:1:sloid:3001;SBB DTV;40500.0;2025;ch:1:sloid:3001;exact_global_id;ch:1:sloid:3001;exact_global_id;8;hit;9;hit;8;hit;9;hit
-CH;CH;18;Aarau;ch:1:sloid:2113;SBB DTV;40100.0;2025;ch:1:sloid:2113;exact_global_id;ch:1:sloid:2113;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;19;Baden;ch:1:sloid:3504;SBB DTV;34000.0;2025;ch:1:sloid:3504;exact_global_id;ch:1:sloid:3504;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;20;Thun;ch:1:sloid:7100;SBB DTV;32800.0;2025;ch:1:sloid:7100;exact_global_id;ch:1:sloid:7100;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;21;Lugano;ch:1:sloid:5300;SBB DTV;32300.0;2025;ch:1:sloid:5300;exact_global_id;ch:1:sloid:5300;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;22;Fribourg/Freiburg;ch:1:sloid:4100;SBB DTV;30800.0;2025;ch:1:sloid:4100;exact_global_id;ch:1:sloid:4100;exact_global_id;1;hit;10;hit;1;hit;10;hit
-CH;CH;23;Chur;ch:1:sloid:9000;SBB DTV;29800.0;2025;ch:1:sloid:9000;exact_global_id;ch:1:sloid:9000;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;24;Neuchâtel;ch:1:sloid:4221;SBB DTV;29300.0;2025;ch:1:sloid:4221;exact_global_id;ch:1:sloid:4221;exact_global_id;1;hit;4;hit;1;hit;4;hit
-CH;CH;25;Lenzburg;ch:1:sloid:2119;SBB DTV;27600.0;2025;ch:1:sloid:2119;exact_global_id;ch:1:sloid:2119;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;26;Vevey;ch:1:sloid:1200;SBB DTV;27400.0;2025;ch:1:sloid:1200;exact_global_id;ch:1:sloid:1200;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;27;Visp;ch:1:sloid:1605;SBB DTV;26600.0;2025;ch:1:sloid:1605;exact_global_id;ch:1:sloid:1605;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;28;Wetzikon ZH;ch:1:sloid:3123;SBB DTV;26000.0;2025;ch:1:sloid:3123;exact_global_id;ch:1:sloid:3123;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;29;Uster;ch:1:sloid:3125;SBB DTV;25500.0;2025;ch:1:sloid:3125;exact_global_id;ch:1:sloid:3125;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;30;Rapperswil SG;ch:1:sloid:3110;SBB DTV;25300.0;2025;ch:1:sloid:3110;exact_global_id;ch:1:sloid:3110;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;31;Stettbach;ch:1:sloid:3147;SBB DTV;25200.0;2025;ch:1:sloid:3147;exact_global_id;ch:1:sloid:3147;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;32;Schaffhausen;ch:1:sloid:3424;SBB DTV;25100.0;2025;ch:1:sloid:3424;exact_global_id;ch:1:sloid:3424;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;33;Brugg AG;ch:1:sloid:309;SBB DTV;22800.0;2025;ch:1:sloid:309;exact_global_id;ch:1:sloid:309;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;34;Brig;ch:1:sloid:1609;SBB DTV;21200.0;2025;ch:1:sloid:1609;exact_global_id;ch:1:sloid:1609;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;35;Dietikon;ch:1:sloid:3508;SBB DTV;21200.0;2025;ch:1:sloid:3508;exact_global_id;ch:1:sloid:3508;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;36;Bellinzona;ch:1:sloid:5213;SBB DTV;20700.0;2025;ch:1:sloid:5213;exact_global_id;ch:1:sloid:5213;exact_global_id;1;hit;4;hit;1;hit;4;hit
-CH;CH;37;Arth-Goldau;ch:1:sloid:5004;SBB DTV;20100.0;2025;ch:1:sloid:5004;exact_global_id;ch:1:sloid:5004;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;38;Montreux;ch:1:sloid:1300;SBB DTV;19500.0;2025;ch:1:sloid:1300;exact_global_id;ch:1:sloid:1300;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;39;Nyon;ch:1:sloid:1030;SBB DTV;19300.0;2025;ch:1:sloid:1030;exact_global_id;ch:1:sloid:1030;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;40;Yverdon-les-Bains;ch:1:sloid:4200;SBB DTV;19300.0;2025;ch:1:sloid:4200;exact_global_id;ch:1:sloid:4200;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;41;Landquart;ch:1:sloid:9002;SBB DTV;19100.0;2025;ch:1:sloid:9002;exact_global_id;ch:1:sloid:9002;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;42;Spiez;ch:1:sloid:7483;SBB DTV;18600.0;2025;ch:1:sloid:7483;exact_global_id;ch:1:sloid:7483;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;43;Wädenswil;ch:1:sloid:3206;SBB DTV;18600.0;2025;ch:1:sloid:3206;exact_global_id;ch:1:sloid:3206;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;44;Wil SG;ch:1:sloid:6206;SBB DTV;18300.0;2025;ch:1:sloid:6206;exact_global_id;ch:1:sloid:6206;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;45;Interlaken Ost;ch:1:sloid:7492;SBB DTV;17700.0;2025;ch:1:sloid:7492;exact_global_id;ch:1:sloid:7492;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;46;Thalwil;ch:1:sloid:3202;SBB DTV;17700.0;2025;ch:1:sloid:3202;exact_global_id;ch:1:sloid:3202;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;47;Morges;ch:1:sloid:1037;SBB DTV;17500.0;2025;ch:1:sloid:1037;exact_global_id;ch:1:sloid:1037;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;48;Effretikon;ch:1:sloid:3305;SBB DTV;17400.0;2025;ch:1:sloid:3305;exact_global_id;ch:1:sloid:3305;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;49;Pfäffikon SZ;ch:1:sloid:3209;SBB DTV;16700.0;2025;ch:1:sloid:3209;exact_global_id;ch:1:sloid:3209;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;50;Weinfelden;ch:1:sloid:6105;SBB DTV;16500.0;2025;ch:1:sloid:6105;exact_global_id;ch:1:sloid:6105;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;51;Liestal;ch:1:sloid:23;SBB DTV;16200.0;2025;ch:1:sloid:23;exact_global_id;ch:1:sloid:23;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;52;Burgdorf;ch:1:sloid:8005;SBB DTV;16000.0;2025;ch:1:sloid:8005;exact_global_id;ch:1:sloid:8005;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;53;Sargans;ch:1:sloid:9411;SBB DTV;16000.0;2025;ch:1:sloid:9411;exact_global_id;ch:1:sloid:9411;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;54;Genève-Aéroport;ch:1:sloid:1026;SBB DTV;16000.0;2025;ch:1:sloid:1026;exact_global_id;ch:1:sloid:1026;exact_global_id;2;hit;9;hit;2;hit;9;hit
-CH;CH;55;Bülach;ch:1:sloid:3400;SBB DTV;15600.0;2025;ch:1:sloid:3400;exact_global_id;ch:1:sloid:3400;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;56;Solothurn;ch:1:sloid:207;SBB DTV;15600.0;2025;ch:1:sloid:207;exact_global_id;ch:1:sloid:207;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;57;Rotkreuz;ch:1:sloid:2202;SBB DTV;15300.0;2025;ch:1:sloid:2202;exact_global_id;ch:1:sloid:2202;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;58;Zürich Enge;ch:1:sloid:3010;SBB DTV;15300.0;2025;ch:1:sloid:3010;exact_global_id;ch:1:sloid:3010;exact_global_id;8;hit;2;hit;8;hit;2;hit
-CH;CH;59;Bern Wankdorf;ch:1:sloid:16161;SBB DTV;15000.0;2025;ch:1:sloid:16161;exact_global_id;ch:1:sloid:16161;exact_global_id;1;hit;6;hit;1;hit;6;hit
-CH;CH;60;Sion;ch:1:sloid:1506;SBB DTV;14300.0;2025;ch:1:sloid:1506;exact_global_id;ch:1:sloid:1506;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;61;Sursee;ch:1:sloid:2007;SBB DTV;13400.0;2025;ch:1:sloid:2007;exact_global_id;ch:1:sloid:2007;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;62;Wallisellen;ch:1:sloid:3129;SBB DTV;13300.0;2025;ch:1:sloid:3129;exact_global_id;ch:1:sloid:3129;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;63;Schlieren;ch:1:sloid:3509;SBB DTV;12800.0;2025;ch:1:sloid:3509;exact_global_id;ch:1:sloid:3509;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;64;Zürich Wiedikon;ch:1:sloid:3011;SBB DTV;12700.0;2025;ch:1:sloid:3011;exact_global_id;ch:1:sloid:3011;exact_global_id;8;hit;8;hit;8;hit;8;hit
-CH;CH;65;Martigny;ch:1:sloid:1500;SBB DTV;12200.0;2025;ch:1:sloid:1500;exact_global_id;ch:1:sloid:1500;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;66;Ziegelbrücke;ch:1:sloid:3225;SBB DTV;12000.0;2025;ch:1:sloid:3225;exact_global_id;ch:1:sloid:3225;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;67;Rüti ZH;ch:1:sloid:3121;SBB DTV;12000.0;2025;ch:1:sloid:3121;exact_global_id;ch:1:sloid:3121;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;68;Zermatt;ch:1:sloid:1689;SBB DTV;11900.0;2025;ch:1:sloid:1689;exact_global_id;ch:1:sloid:1689;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;69;Romanshorn;ch:1:sloid:6121;SBB DTV;11800.0;2025;ch:1:sloid:6121;exact_global_id;ch:1:sloid:6121;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;70;Aigle;ch:1:sloid:1400;SBB DTV;11500.0;2025;ch:1:sloid:1400;exact_global_id;ch:1:sloid:1400;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;71;Locarno;ch:1:sloid:5400;SBB DTV;10800.0;2025;ch:1:sloid:5400;exact_global_id;ch:1:sloid:5400;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;72;Frauenfeld;ch:1:sloid:6100;SBB DTV;10600.0;2025;ch:1:sloid:6100;exact_global_id;ch:1:sloid:6100;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;73;Langenthal;ch:1:sloid:8100;SBB DTV;10500.0;2025;ch:1:sloid:8100;exact_global_id;ch:1:sloid:8100;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;74;La Chaux-de-Fonds;ch:1:sloid:4314;SBB DTV;10200.0;2025;ch:1:sloid:4314;exact_global_id;ch:1:sloid:4314;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;75;Schwerzenbach ZH;ch:1:sloid:3127;SBB DTV;10100.0;2025;ch:1:sloid:3127;exact_global_id;ch:1:sloid:3127;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;76;Zofingen;ch:1:sloid:2001;SBB DTV;10100.0;2025;ch:1:sloid:2001;exact_global_id;ch:1:sloid:2001;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;77;Lyss;ch:1:sloid:4414;SBB DTV;10000.0;2025;ch:1:sloid:4414;exact_global_id;ch:1:sloid:4414;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;78;Genève-Eaux-Vives;ch:1:sloid:16273;SBB DTV;9900.0;2025;ch:1:sloid:16273;exact_global_id;ch:1:sloid:16273;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;79;Mendrisio;ch:1:sloid:5305;SBB DTV;9600.0;2025;ch:1:sloid:5305;exact_global_id;ch:1:sloid:5305;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;80;Lancy-Bachet;ch:1:sloid:17142;SBB DTV;9300.0;2025;ch:1:sloid:17142;exact_global_id;ch:1:sloid:17142;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;81;Horgen;ch:1:sloid:3204;SBB DTV;9200.0;2025;ch:1:sloid:3204;exact_global_id;ch:1:sloid:3204;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;82;Baar;ch:1:sloid:2206;SBB DTV;9100.0;2025;ch:1:sloid:2206;exact_global_id;ch:1:sloid:2206;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;83;Chiasso;ch:1:sloid:5307;SBB DTV;9100.0;2025;ch:1:sloid:5307;exact_global_id;ch:1:sloid:5307;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;84;Rheinfelden;ch:1:sloid:301;SBB DTV;9000.0;2025;ch:1:sloid:301;exact_global_id;ch:1:sloid:301;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;85;Lancy-Pont-Rouge;ch:1:sloid:16155;SBB DTV;8700.0;2025;ch:1:sloid:16155;exact_global_id;ch:1:sloid:16155;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;86;Pratteln;ch:1:sloid:21;SBB DTV;8700.0;2025;ch:1:sloid:21;exact_global_id;ch:1:sloid:21;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;87;Dübendorf;ch:1:sloid:3128;SBB DTV;8500.0;2025;ch:1:sloid:3128;exact_global_id;ch:1:sloid:3128;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;88;Wattwil;ch:1:sloid:6200;SBB DTV;8300.0;2025;ch:1:sloid:6200;exact_global_id;ch:1:sloid:6200;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;89;Dietlikon;ch:1:sloid:3306;SBB DTV;8200.0;2025;ch:1:sloid:3306;exact_global_id;ch:1:sloid:3306;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;90;Meilen;ch:1:sloid:3104;SBB DTV;8200.0;2025;ch:1:sloid:3104;exact_global_id;ch:1:sloid:3104;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;91;Aesch BL;ch:1:sloid:117;SBB DTV;8200.0;2025;ch:1:sloid:117;exact_global_id;ch:1:sloid:117;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;92;Delémont;ch:1:sloid:109;SBB DTV;7800.0;2025;ch:1:sloid:109;exact_global_id;ch:1:sloid:109;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;93;Gossau SG;ch:1:sloid:6210;SBB DTV;7700.0;2025;ch:1:sloid:6210;exact_global_id;ch:1:sloid:6210;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;94;Sissach;ch:1:sloid:26;SBB DTV;7700.0;2025;ch:1:sloid:26;exact_global_id;ch:1:sloid:26;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;95;Coppet;ch:1:sloid:1023;SBB DTV;7600.0;2025;ch:1:sloid:1023;exact_global_id;ch:1:sloid:1023;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;96;Konolfingen;ch:1:sloid:8202;SBB DTV;7600.0;2025;ch:1:sloid:8202;exact_global_id;ch:1:sloid:8202;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;97;Kreuzlingen;ch:1:sloid:6131;SBB DTV;7500.0;2025;ch:1:sloid:6131;exact_global_id;ch:1:sloid:6131;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;98;Sierre/Siders;ch:1:sloid:1509;SBB DTV;7500.0;2025;ch:1:sloid:1509;exact_global_id;ch:1:sloid:1509;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;99;Genève-Champel;ch:1:sloid:16272;SBB DTV;7400.0;2025;ch:1:sloid:16272;exact_global_id;ch:1:sloid:16272;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;100;Gland;ch:1:sloid:1031;SBB DTV;7400.0;2025;ch:1:sloid:1031;exact_global_id;ch:1:sloid:1031;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;101;Glattbrugg;ch:1:sloid:3310;SBB DTV;7400.0;2025;ch:1:sloid:3310;exact_global_id;ch:1:sloid:3310;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;102;Oberglatt ZH;ch:1:sloid:3312;SBB DTV;7400.0;2025;ch:1:sloid:3312;exact_global_id;ch:1:sloid:3312;exact_global_id;1;hit;5;hit;1;hit;5;hit
-CH;CH;103;Affoltern am Albis;ch:1:sloid:2224;SBB DTV;7300.0;2025;ch:1:sloid:2224;exact_global_id;ch:1:sloid:2224;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;104;Regensdorf-Watt;ch:1:sloid:3526;SBB DTV;7300.0;2025;ch:1:sloid:3526;exact_global_id;ch:1:sloid:3526;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;105;Rorschach;ch:1:sloid:6311;SBB DTV;7200.0;2025;ch:1:sloid:6311;exact_global_id;ch:1:sloid:6311;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;106;Stans;ch:1:sloid:8391;SBB DTV;7100.0;2025;ch:1:sloid:8391;exact_global_id;ch:1:sloid:8391;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;107;Bern Europaplatz;ch:1:sloid:4108;SBB DTV;7000.0;2025;ch:1:sloid:4108;exact_global_id;ch:1:sloid:4108;exact_global_id;2;hit;7;hit;2;hit;7;hit
-CH;CH;108;Chêne-Bourg;ch:1:sloid:16274;SBB DTV;7000.0;2025;ch:1:sloid:16274;exact_global_id;ch:1:sloid:16274;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;109;St-Maurice;ch:1:sloid:1403;SBB DTV;7000.0;2025;ch:1:sloid:1403;exact_global_id;ch:1:sloid:1403;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;110;Uznach;ch:1:sloid:3116;SBB DTV;7000.0;2025;ch:1:sloid:3116;exact_global_id;ch:1:sloid:3116;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;111;Prilly-Malley;ch:1:sloid:18452;SBB DTV;7000.0;2025;ch:1:sloid:18452;exact_global_id;ch:1:sloid:18452;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;112;Turgi;ch:1:sloid:3503;SBB DTV;6900.0;2025;ch:1:sloid:3503;exact_global_id;ch:1:sloid:3503;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;113;Täsch;ch:1:sloid:1688;SBB DTV;6900.0;2025;ch:1:sloid:1688;exact_global_id;ch:1:sloid:1688;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;114;Interlaken West;ch:1:sloid:7493;SBB DTV;6700.0;2025;ch:1:sloid:7493;exact_global_id;ch:1:sloid:7493;exact_global_id;1;hit;4;hit;1;hit;4;hit
-CH;CH;115;Payerne;ch:1:sloid:4134;SBB DTV;6700.0;2025;ch:1:sloid:4134;exact_global_id;ch:1:sloid:4134;exact_global_id;1;hit;2;hit;2;hit;2;hit
-CH;CH;116;Münsingen;ch:1:sloid:7006;SBB DTV;6600.0;2025;ch:1:sloid:7006;exact_global_id;ch:1:sloid:7006;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;117;Palézieux;ch:1:sloid:4014;SBB DTV;6500.0;2025;ch:1:sloid:4014;exact_global_id;ch:1:sloid:4014;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;118;Laufen;ch:1:sloid:113;SBB DTV;6300.0;2025;ch:1:sloid:113;exact_global_id;ch:1:sloid:113;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;119;Wohlen AG;ch:1:sloid:2213;SBB DTV;6100.0;2025;ch:1:sloid:2213;exact_global_id;ch:1:sloid:2213;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;120;Bussigny;ch:1:sloid:1117;SBB DTV;6100.0;2025;ch:1:sloid:1117;exact_global_id;ch:1:sloid:1117;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;121;Zürich Wollishofen;ch:1:sloid:3009;SBB DTV;6000.0;2025;ch:1:sloid:3009;exact_global_id;ch:1:sloid:3009;exact_global_id;8;hit;9;hit;8;hit;9;hit
-CH;CH;122;Cham;ch:1:sloid:2203;SBB DTV;5900.0;2025;ch:1:sloid:2203;exact_global_id;ch:1:sloid:2203;exact_global_id;1;hit;3;hit;1;hit;3;hit
-CH;CH;123;Jona;ch:1:sloid:3120;SBB DTV;5900.0;2025;ch:1:sloid:3120;exact_global_id;ch:1:sloid:3120;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;124;Muttenz;ch:1:sloid:20;SBB DTV;5900.0;2025;ch:1:sloid:20;exact_global_id;ch:1:sloid:20;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;125;St. Moritz;ch:1:sloid:9253;SBB DTV;5900.0;2025;ch:1:sloid:9253;exact_global_id;ch:1:sloid:9253;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;126;Emmenbrücke;ch:1:sloid:2021;SBB DTV;5900.0;2025;ch:1:sloid:2021;exact_global_id;ch:1:sloid:2021;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;127;Bassersdorf;ch:1:sloid:3307;SBB DTV;5800.0;2025;ch:1:sloid:3307;exact_global_id;ch:1:sloid:3307;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;128;Herisau;ch:1:sloid:6290;SBB DTV;5800.0;2025;ch:1:sloid:6290;exact_global_id;ch:1:sloid:6290;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;129;Küsnacht ZH;ch:1:sloid:3101;SBB DTV;5800.0;2025;ch:1:sloid:3101;exact_global_id;ch:1:sloid:3101;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;130;Pfäffikon ZH;ch:1:sloid:3301;SBB DTV;5800.0;2025;ch:1:sloid:3301;exact_global_id;ch:1:sloid:3301;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;131;Giubiasco;ch:1:sloid:5214;SBB DTV;5700.0;2025;ch:1:sloid:5214;exact_global_id;ch:1:sloid:5214;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;132;Stäfa;ch:1:sloid:3107;SBB DTV;5700.0;2025;ch:1:sloid:3107;exact_global_id;ch:1:sloid:3107;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;133;Romont FR;ch:1:sloid:4023;SBB DTV;5700.0;2025;ch:1:sloid:4023;exact_global_id;ch:1:sloid:4023;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;134;Buchs SG;ch:1:sloid:9404;SBB DTV;5600.0;2025;ch:1:sloid:9404;exact_global_id;ch:1:sloid:9404;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;135;Bubikon;ch:1:sloid:3122;SBB DTV;5600.0;2025;ch:1:sloid:3122;exact_global_id;ch:1:sloid:3122;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;136;Uzwil;ch:1:sloid:6208;SBB DTV;5500.0;2025;ch:1:sloid:6208;exact_global_id;ch:1:sloid:6208;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;137;Kloten;ch:1:sloid:3308;SBB DTV;5400.0;2025;ch:1:sloid:3308;exact_global_id;ch:1:sloid:3308;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;138;Richterswil;ch:1:sloid:3207;SBB DTV;5400.0;2025;ch:1:sloid:3207;exact_global_id;ch:1:sloid:3207;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;139;Belp;ch:1:sloid:7076;SBB DTV;5200.0;2025;ch:1:sloid:7076;exact_global_id;ch:1:sloid:7076;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;140;Männedorf;ch:1:sloid:3106;SBB DTV;5200.0;2025;ch:1:sloid:3106;exact_global_id;ch:1:sloid:3106;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;141;Oensingen;ch:1:sloid:212;SBB DTV;5200.0;2025;ch:1:sloid:212;exact_global_id;ch:1:sloid:212;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;142;Killwangen-Spreitenbach;ch:1:sloid:3506;SBB DTV;5100.0;2025;ch:1:sloid:3506;exact_global_id;ch:1:sloid:3506;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;143;Langnau i.E.;ch:1:sloid:8207;SBB DTV;5000.0;2025;ch:1:sloid:8207;exact_global_id;ch:1:sloid:8207;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;144;Wettingen;ch:1:sloid:3505;SBB DTV;5000.0;2025;ch:1:sloid:3505;exact_global_id;ch:1:sloid:3505;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;145;Nänikon-Greifensee;ch:1:sloid:3126;SBB DTV;5000.0;2025;ch:1:sloid:3126;exact_global_id;ch:1:sloid:3126;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;146;Allaman;ch:1:sloid:1035;SBB DTV;4900.0;2025;ch:1:sloid:1035;exact_global_id;ch:1:sloid:1035;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;147;Uetikon;ch:1:sloid:3105;SBB DTV;4900.0;2025;ch:1:sloid:3105;exact_global_id;ch:1:sloid:3105;exact_global_id;1;hit;2;hit;1;hit;2;hit
-CH;CH;148;Rümlang;ch:1:sloid:3311;SBB DTV;4900.0;2025;ch:1:sloid:3311;exact_global_id;ch:1:sloid:3311;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;149;Birmensdorf ZH;ch:1:sloid:2221;SBB DTV;4800.0;2025;ch:1:sloid:2221;exact_global_id;ch:1:sloid:2221;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;150;Frick;ch:1:sloid:305;SBB DTV;4800.0;2025;ch:1:sloid:305;exact_global_id;ch:1:sloid:305;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;151;Grenchen Süd;ch:1:sloid:202;SBB DTV;4800.0;2025;ch:1:sloid:202;exact_global_id;ch:1:sloid:202;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;152;Zweisimmen;ch:1:sloid:7290;SBB DTV;4800.0;2025;ch:1:sloid:7290;exact_global_id;ch:1:sloid:7290;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;153;Gelterkinden;ch:1:sloid:27;SBB DTV;4700.0;2025;ch:1:sloid:27;exact_global_id;ch:1:sloid:27;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;154;Versoix;ch:1:sloid:1022;SBB DTV;4700.0;2025;ch:1:sloid:1022;exact_global_id;ch:1:sloid:1022;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;155;Dornach-Arlesheim;ch:1:sloid:118;SBB DTV;4500.0;2025;ch:1:sloid:118;exact_global_id;ch:1:sloid:118;exact_global_id;2;hit;9;hit;2;hit;9;hit
-CH;CH;156;Heerbrugg;ch:1:sloid:6317;SBB DTV;4500.0;2025;ch:1:sloid:6317;exact_global_id;ch:1:sloid:6317;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;157;Rolle;ch:1:sloid:1033;SBB DTV;4500.0;2025;ch:1:sloid:1033;exact_global_id;ch:1:sloid:1033;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;158;Villeneuve VD;ch:1:sloid:1303;SBB DTV;4500.0;2025;ch:1:sloid:1303;exact_global_id;ch:1:sloid:1303;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;159;Einsiedeln;ch:1:sloid:3283;SBB DTV;4300.0;2025;ch:1:sloid:3283;exact_global_id;ch:1:sloid:3283;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;160;Kilchberg ZH;ch:1:sloid:3200;SBB DTV;4300.0;2025;ch:1:sloid:3200;exact_global_id;ch:1:sloid:3200;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;161;Pont-Céard;ch:1:sloid:1013;SBB DTV;4200.0;2025;ch:1:sloid:1013;exact_global_id;ch:1:sloid:1013;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;162;Zollikofen;ch:1:sloid:4410;SBB DTV;4200.0;2025;ch:1:sloid:4410;exact_global_id;ch:1:sloid:4410;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;163;Herrliberg-Feldmeilen;ch:1:sloid:3103;SBB DTV;4200.0;2025;ch:1:sloid:3103;exact_global_id;ch:1:sloid:3103;exact_global_id;4;hit;12;hit;4;hit;12;hit
-CH;CH;164;Koblenz;ch:1:sloid:329;SBB DTV;4200.0;2025;ch:1:sloid:329;exact_global_id;ch:1:sloid:329;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;165;St. Margrethen SG;ch:1:sloid:6314;SBB DTV;4200.0;2025;ch:1:sloid:6314;exact_global_id;ch:1:sloid:6314;exact_global_id;5;hit;7;hit;5;hit;7;hit
-CH;CH;166;Meiringen;ch:1:sloid:8308;SBB DTV;4100.0;2025;ch:1:sloid:8308;exact_global_id;ch:1:sloid:8308;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;167;Zürich Tiefenbrunnen;ch:1:sloid:3004;SBB DTV;4100.0;2025;ch:1:sloid:3004;exact_global_id;ch:1:sloid:3004;exact_global_id;8;hit;9;hit;8;hit;9;hit
-CH;CH;168;Pully;ch:1:sloid:1121;SBB DTV;4000.0;2025;ch:1:sloid:1121;exact_global_id;ch:1:sloid:1121;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;169;Samedan;ch:1:sloid:9251;SBB DTV;4000.0;2025;ch:1:sloid:9251;exact_global_id;ch:1:sloid:9251;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;170;Zürich Affoltern;ch:1:sloid:3008;SBB DTV;4000.0;2025;ch:1:sloid:3008;exact_global_id;ch:1:sloid:3008;exact_global_id;8;hit;8;hit;8;hit;8;hit
-CH;CH;171;Cossonay-Penthalaz;ch:1:sloid:1115;SBB DTV;3900.0;2025;ch:1:sloid:1115;exact_global_id;ch:1:sloid:1115;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;172;Gümligen;ch:1:sloid:7003;SBB DTV;3900.0;2025;ch:1:sloid:7003;exact_global_id;ch:1:sloid:7003;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;173;Sarnen;ch:1:sloid:8314;SBB DTV;3900.0;2025;ch:1:sloid:8314;exact_global_id;ch:1:sloid:8314;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;174;Erlenbach ZH;ch:1:sloid:3102;SBB DTV;3800.0;2025;ch:1:sloid:3102;exact_global_id;ch:1:sloid:3102;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;175;Kriens Mattenhof;ch:1:sloid:16351;SBB DTV;3800.0;2025;ch:1:sloid:16351;exact_global_id;ch:1:sloid:16351;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;176;Mellingen Heitersberg;ch:1:sloid:16219;SBB DTV;3800.0;2025;ch:1:sloid:16219;exact_global_id;ch:1:sloid:16219;exact_global_id;3;hit;11;hit;3;hit;11;hit
-CH;CH;177;Ostermundigen;ch:1:sloid:7002;SBB DTV;3800.0;2025;ch:1:sloid:7002;exact_global_id;ch:1:sloid:7002;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;178;Oberwinterthur;ch:1:sloid:6016;SBB DTV;3800.0;2025;ch:1:sloid:6016;exact_global_id;ch:1:sloid:6016;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;179;Düdingen;ch:1:sloid:4101;SBB DTV;3700.0;2025;ch:1:sloid:4101;exact_global_id;ch:1:sloid:4101;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;180;Emmenbrücke Gersag;ch:1:sloid:2028;SBB DTV;3700.0;2025;ch:1:sloid:2028;exact_global_id;ch:1:sloid:2028;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;181;Murten/Morat;ch:1:sloid:4128;SBB DTV;3700.0;2025;ch:1:sloid:4128;exact_global_id;ch:1:sloid:4128;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;182;Bonstetten-Wettswil;ch:1:sloid:2222;SBB DTV;3700.0;2025;ch:1:sloid:2222;exact_global_id;ch:1:sloid:2222;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;183;Flawil;ch:1:sloid:6209;SBB DTV;3600.0;2025;ch:1:sloid:6209;exact_global_id;ch:1:sloid:6209;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;184;Glanzenberg;ch:1:sloid:3512;SBB DTV;3600.0;2025;ch:1:sloid:3512;exact_global_id;ch:1:sloid:3512;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;185;Münchenbuchsee;ch:1:sloid:4411;SBB DTV;3600.0;2025;ch:1:sloid:4411;exact_global_id;ch:1:sloid:4411;exact_global_id;1;hit;4;hit;1;hit;6;hit
-CH;CH;186;Frenkendorf-Füllinsdorf;ch:1:sloid:22;SBB DTV;3500.0;2025;ch:1:sloid:22;exact_global_id;ch:1:sloid:22;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;187;Lachen SZ;ch:1:sloid:3220;SBB DTV;3500.0;2025;ch:1:sloid:3220;exact_global_id;ch:1:sloid:3220;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;188;Bex;ch:1:sloid:1402;SBB DTV;3400.0;2025;ch:1:sloid:1402;exact_global_id;ch:1:sloid:1402;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;189;Horw;ch:1:sloid:8319;SBB DTV;3400.0;2025;ch:1:sloid:8319;exact_global_id;ch:1:sloid:8319;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;190;Siebnen-Wangen;ch:1:sloid:3221;SBB DTV;3400.0;2025;ch:1:sloid:3221;exact_global_id;ch:1:sloid:3221;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;191;Herzogenbuchsee;ch:1:sloid:8008;SBB DTV;3400.0;2025;ch:1:sloid:8008;exact_global_id;ch:1:sloid:8008;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;192;Möhlin;ch:1:sloid:302;SBB DTV;3400.0;2025;ch:1:sloid:302;exact_global_id;ch:1:sloid:302;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;193;Andermatt;ch:1:sloid:5165;SBB DTV;3300.0;2025;ch:1:sloid:5165;exact_global_id;ch:1:sloid:5165;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;194;Biberbrugg;ch:1:sloid:3284;SBB DTV;3300.0;2025;ch:1:sloid:3284;exact_global_id;ch:1:sloid:3284;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;195;Altstätten SG;ch:1:sloid:6319;SBB DTV;3200.0;2025;ch:1:sloid:6319;exact_global_id;ch:1:sloid:6319;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;196;Amriswil;ch:1:sloid:6109;SBB DTV;3200.0;2025;ch:1:sloid:6109;exact_global_id;ch:1:sloid:6109;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;197;Glarus;ch:1:sloid:3230;SBB DTV;3200.0;2025;ch:1:sloid:3230;exact_global_id;ch:1:sloid:3230;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;198;Klosters Platz;ch:1:sloid:9068;SBB DTV;3200.0;2025;ch:1:sloid:9068;exact_global_id;ch:1:sloid:9068;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;199;Kerzers;ch:1:sloid:4400;SBB DTV;3200.0;2025;ch:1:sloid:4400;exact_global_id;ch:1:sloid:4400;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;200;Moutier;ch:1:sloid:105;SBB DTV;3200.0;2025;ch:1:sloid:105;exact_global_id;ch:1:sloid:105;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;201;Brunnen;ch:1:sloid:5007;SBB DTV;3200.0;2025;ch:1:sloid:5007;exact_global_id;ch:1:sloid:5007;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;202;Wolhusen;ch:1:sloid:8215;SBB DTV;3200.0;2025;ch:1:sloid:8215;exact_global_id;ch:1:sloid:8215;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;203;Bern Bümpliz Süd;ch:1:sloid:4106;SBB DTV;3100.0;2025;ch:1:sloid:4106;exact_global_id;ch:1:sloid:4106;exact_global_id;6;hit;7;hit;6;hit;7;hit
-CH;CH;204;Dielsdorf;ch:1:sloid:3315;SBB DTV;3100.0;2025;ch:1:sloid:3315;exact_global_id;ch:1:sloid:3315;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;205;Malters;ch:1:sloid:8218;SBB DTV;3100.0;2025;ch:1:sloid:8218;exact_global_id;ch:1:sloid:8218;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;206;Porrentruy;ch:1:sloid:126;SBB DTV;3100.0;2025;ch:1:sloid:126;exact_global_id;ch:1:sloid:126;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;207;Stein-Säckingen;ch:1:sloid:320;SBB DTV;3100.0;2025;ch:1:sloid:320;exact_global_id;ch:1:sloid:320;exact_global_id;3;hit;8;hit;3;hit;8;hit
-CH;CH;208;Fehraltorf;ch:1:sloid:3302;SBB DTV;3100.0;2025;ch:1:sloid:3302;exact_global_id;ch:1:sloid:3302;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;209;Rüschlikon;ch:1:sloid:3201;SBB DTV;3000.0;2025;ch:1:sloid:3201;exact_global_id;ch:1:sloid:3201;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;210;Küssnacht am Rigi;ch:1:sloid:5002;SBB DTV;2900.0;2025;ch:1:sloid:5002;exact_global_id;ch:1:sloid:5002;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;211;Bern Brünnen Westside;ch:1:sloid:16154;SBB DTV;2900.0;2025;ch:1:sloid:16154;exact_global_id;ch:1:sloid:16154;exact_global_id;6;hit;8;hit;6;hit;8;hit
-CH;CH;212;Göschenen;ch:1:sloid:5119;SBB DTV;2800.0;2025;ch:1:sloid:5119;exact_global_id;ch:1:sloid:5119;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;213;Le Locle;ch:1:sloid:4316;SBB DTV;2800.0;2025;ch:1:sloid:4316;exact_global_id;ch:1:sloid:4316;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;214;St. Gallen St. Fiden;ch:1:sloid:6303;SBB DTV;2800.0;2025;ch:1:sloid:6303;exact_global_id;ch:1:sloid:6303;exact_global_id;2;hit;13;hit;2;hit;13;hit
-CH;CH;215;La Tour-de-Peilz;ch:1:sloid:1201;SBB DTV;2800.0;2025;ch:1:sloid:1201;exact_global_id;ch:1:sloid:1201;exact_global_id;2;hit;9;hit;2;hit;9;hit
-CH;CH;216;Andelfingen;ch:1:sloid:6047;SBB DTV;2800.0;2025;ch:1:sloid:6047;exact_global_id;ch:1:sloid:6047;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;217;Cully;ch:1:sloid:1124;SBB DTV;2800.0;2025;ch:1:sloid:1124;exact_global_id;ch:1:sloid:1124;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;218;Muri AG;ch:1:sloid:2215;SBB DTV;2800.0;2025;ch:1:sloid:2215;exact_global_id;ch:1:sloid:2215;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;219;Schwyz;ch:1:sloid:5006;SBB DTV;2800.0;2025;ch:1:sloid:5006;exact_global_id;ch:1:sloid:5006;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;220;Bad Ragaz;ch:1:sloid:9004;SBB DTV;2800.0;2025;ch:1:sloid:9004;exact_global_id;ch:1:sloid:9004;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;221;Buchs-Dällikon;ch:1:sloid:3527;SBB DTV;2800.0;2025;ch:1:sloid:3527;exact_global_id;ch:1:sloid:3527;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;222;Luzern Allmend/Messe;ch:1:sloid:8321;SBB DTV;2700.0;2025;ch:1:sloid:8321;exact_global_id;ch:1:sloid:8321;exact_global_id;3;hit;8;hit;3;hit;8;hit
-CH;CH;223;Cadenazzo;ch:1:sloid:5404;SBB DTV;2700.0;2025;ch:1:sloid:5404;exact_global_id;ch:1:sloid:5404;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;224;Engelberg;ch:1:sloid:8399;SBB DTV;2700.0;2025;ch:1:sloid:8399;exact_global_id;ch:1:sloid:8399;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;225;Genève-Sécheron;ch:1:sloid:16283;SBB DTV;2700.0;2025;ch:1:sloid:16283;exact_global_id;ch:1:sloid:16283;exact_global_id;5;hit;8;hit;5;hit;8;hit
-CH;CH;226;Hergiswil NW;ch:1:sloid:8318;SBB DTV;2700.0;2025;ch:1:sloid:8318;exact_global_id;ch:1:sloid:8318;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;227;Hinwil;ch:1:sloid:3130;SBB DTV;2700.0;2025;ch:1:sloid:3130;exact_global_id;ch:1:sloid:3130;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;228;Brienz;ch:1:sloid:8305;SBB DTV;2700.0;2025;ch:1:sloid:8305;exact_global_id;ch:1:sloid:8305;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;229;Biasca;ch:1:sloid:5209;SBB DTV;2600.0;2025;ch:1:sloid:5209;exact_global_id;ch:1:sloid:5209;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;230;Buchrain;ch:1:sloid:16350;SBB DTV;2600.0;2025;ch:1:sloid:16350;exact_global_id;ch:1:sloid:16350;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;231;Castione-Arbedo;ch:1:sloid:5212;SBB DTV;2600.0;2025;ch:1:sloid:5212;exact_global_id;ch:1:sloid:5212;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;232;Davos Platz;ch:1:sloid:9073;SBB DTV;2600.0;2025;ch:1:sloid:9073;exact_global_id;ch:1:sloid:9073;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;233;Frutigen;ch:1:sloid:7478;SBB DTV;2600.0;2025;ch:1:sloid:7478;exact_global_id;ch:1:sloid:7478;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;234;Bern Bümpliz Nord;ch:1:sloid:4489;SBB DTV;2600.0;2025;ch:1:sloid:4489;exact_global_id;ch:1:sloid:4489;exact_global_id;7;hit;7;hit;7;hit;7;hit
-CH;CH;235;Hasle-Rüegsau;ch:1:sloid:8265;SBB DTV;2600.0;2025;ch:1:sloid:8265;exact_global_id;ch:1:sloid:8265;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;236;Aarburg-Oftringen;ch:1:sloid:2000;SBB DTV;2500.0;2025;ch:1:sloid:2000;exact_global_id;ch:1:sloid:2000;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;237;Döttingen;ch:1:sloid:3501;SBB DTV;2500.0;2025;ch:1:sloid:3501;exact_global_id;ch:1:sloid:3501;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;238;Horgen Oberdorf;ch:1:sloid:2208;SBB DTV;2500.0;2025;ch:1:sloid:2208;exact_global_id;ch:1:sloid:2208;exact_global_id;2;hit;8;hit;3;hit;8;hit
-CH;CH;239;Paradiso;ch:1:sloid:5301;SBB DTV;2500.0;2025;ch:1:sloid:5301;exact_global_id;ch:1:sloid:5301;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;240;Rorschach Stadt;ch:1:sloid:6322;SBB DTV;2500.0;2025;ch:1:sloid:6322;exact_global_id;ch:1:sloid:6322;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;241;Winterthur Seen;ch:1:sloid:6002;SBB DTV;2500.0;2025;ch:1:sloid:6002;exact_global_id;ch:1:sloid:6002;exact_global_id;3;hit;10;hit;3;hit;10;hit
-CH;CH;242;Zürich Wipkingen;ch:1:sloid:3015;SBB DTV;2500.0;2025;ch:1:sloid:3015;exact_global_id;ch:1:sloid:3015;exact_global_id;8;hit;8;hit;8;hit;8;hit
-CH;CH;243;Tenero;ch:1:sloid:5401;SBB DTV;2500.0;2025;ch:1:sloid:5401;exact_global_id;ch:1:sloid:5401;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;244;Ebikon;ch:1:sloid:2200;SBB DTV;2400.0;2025;ch:1:sloid:2200;exact_global_id;ch:1:sloid:2200;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;245;Leuk;ch:1:sloid:1601;SBB DTV;2400.0;2025;ch:1:sloid:1601;exact_global_id;ch:1:sloid:1601;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;246;Sempach-Neuenkirch;ch:1:sloid:2009;SBB DTV;2400.0;2025;ch:1:sloid:2009;exact_global_id;ch:1:sloid:2009;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;247;Altdorf UR;ch:1:sloid:5113;SBB DTV;2400.0;2025;ch:1:sloid:5113;exact_global_id;ch:1:sloid:5113;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;248;Ins;ch:1:sloid:4483;SBB DTV;2400.0;2025;ch:1:sloid:4483;exact_global_id;ch:1:sloid:4483;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;249;Kaiseraugst;ch:1:sloid:300;SBB DTV;2400.0;2025;ch:1:sloid:300;exact_global_id;ch:1:sloid:300;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;250;Schüpfheim;ch:1:sloid:8211;SBB DTV;2400.0;2025;ch:1:sloid:8211;exact_global_id;ch:1:sloid:8211;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;251;Clarens;ch:1:sloid:1203;SBB DTV;2300.0;2025;ch:1:sloid:1203;exact_global_id;ch:1:sloid:1203;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;252;Pontresina;ch:1:sloid:9255;SBB DTV;2300.0;2025;ch:1:sloid:9255;exact_global_id;ch:1:sloid:9255;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;253;Sonceboz-Sombeval;ch:1:sloid:4304;SBB DTV;2300.0;2025;ch:1:sloid:4304;exact_global_id;ch:1:sloid:4304;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;254;Thusis;ch:1:sloid:9189;SBB DTV;2300.0;2025;ch:1:sloid:9189;exact_global_id;ch:1:sloid:9189;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;255;Monthey;ch:1:sloid:1421;SBB DTV;2300.0;2025;ch:1:sloid:1421;exact_global_id;ch:1:sloid:1421;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;256;Schönenwerd SO;ch:1:sloid:2112;SBB DTV;2300.0;2025;ch:1:sloid:2112;exact_global_id;ch:1:sloid:2112;exact_global_id;4;hit;7;hit;4;hit;7;hit
-CH;CH;257;Chavornay;ch:1:sloid:1112;SBB DTV;2300.0;2025;ch:1:sloid:1112;exact_global_id;ch:1:sloid:1112;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;258;Basel Dreispitz;ch:1:sloid:136;SBB DTV;2200.0;2025;ch:1:sloid:136;exact_global_id;ch:1:sloid:136;exact_global_id;7;hit;7;hit;7;hit;7;hit
-CH;CH;259;Lutry;ch:1:sloid:1122;SBB DTV;2200.0;2025;ch:1:sloid:1122;exact_global_id;ch:1:sloid:1122;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;260;Schiers;ch:1:sloid:9060;SBB DTV;2200.0;2025;ch:1:sloid:9060;exact_global_id;ch:1:sloid:9060;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;261;Satigny;ch:1:sloid:1003;SBB DTV;2200.0;2025;ch:1:sloid:1003;exact_global_id;ch:1:sloid:1003;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;262;Disentis/Mustér;ch:1:sloid:9179;SBB DTV;2200.0;2025;ch:1:sloid:9179;exact_global_id;ch:1:sloid:9179;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;263;Hedingen;ch:1:sloid:2223;SBB DTV;2200.0;2025;ch:1:sloid:2223;exact_global_id;ch:1:sloid:2223;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;264;Urdorf;ch:1:sloid:2220;SBB DTV;2200.0;2025;ch:1:sloid:2220;exact_global_id;ch:1:sloid:2220;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;265;Willisau;ch:1:sloid:8295;SBB DTV;2200.0;2025;ch:1:sloid:8295;exact_global_id;ch:1:sloid:8295;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;266;Arbon;ch:1:sloid:6308;SBB DTV;2100.0;2025;ch:1:sloid:6308;exact_global_id;ch:1:sloid:6308;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;267;Illnau;ch:1:sloid:3303;SBB DTV;2100.0;2025;ch:1:sloid:3303;exact_global_id;ch:1:sloid:3303;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;268;Ilanz;ch:1:sloid:9171;SBB DTV;2100.0;2025;ch:1:sloid:9171;exact_global_id;ch:1:sloid:9171;exact_global_id;2;hit;1;hit;2;hit;1;hit
-CH;CH;269;Kreuzlingen Hafen;ch:1:sloid:6128;SBB DTV;2100.0;2025;ch:1:sloid:6128;exact_global_id;ch:1:sloid:6128;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;270;Näfels-Mollis;ch:1:sloid:3227;SBB DTV;2100.0;2025;ch:1:sloid:3227;exact_global_id;ch:1:sloid:3227;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;271;Niederwangen;ch:1:sloid:4105;SBB DTV;2100.0;2025;ch:1:sloid:4105;exact_global_id;ch:1:sloid:4105;exact_global_id;2;hit;7;hit;2;hit;7;hit
-CH;CH;272;Opfikon;ch:1:sloid:3340;SBB DTV;2100.0;2025;ch:1:sloid:3340;exact_global_id;ch:1:sloid:3340;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;273;Rupperswil;ch:1:sloid:2114;SBB DTV;2100.0;2025;ch:1:sloid:2114;exact_global_id;ch:1:sloid:2114;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;274;Zwingen;ch:1:sloid:114;SBB DTV;2100.0;2025;ch:1:sloid:114;exact_global_id;ch:1:sloid:114;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;275;Puidoux;ch:1:sloid:4012;SBB DTV;2100.0;2025;ch:1:sloid:4012;exact_global_id;ch:1:sloid:4012;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;276;Eglisau;ch:1:sloid:3402;SBB DTV;2000.0;2025;ch:1:sloid:3402;exact_global_id;ch:1:sloid:3402;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;277;Niederhasli;ch:1:sloid:3314;SBB DTV;2000.0;2025;ch:1:sloid:3314;exact_global_id;ch:1:sloid:3314;exact_global_id;2;hit;7;hit;2;hit;7;hit
-CH;CH;278;Suhr;ch:1:sloid:2103;SBB DTV;2000.0;2025;ch:1:sloid:2103;exact_global_id;ch:1:sloid:2103;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;279;Hochdorf;ch:1:sloid:2024;SBB DTV;2000.0;2025;ch:1:sloid:2024;exact_global_id;ch:1:sloid:2024;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;280;Scuol-Tarasp;ch:1:sloid:9268;SBB DTV;2000.0;2025;ch:1:sloid:9268;exact_global_id;ch:1:sloid:9268;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;281;Les Tuileries;ch:1:sloid:1011;SBB DTV;2000.0;2025;ch:1:sloid:1011;exact_global_id;ch:1:sloid:1011;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;282;Gstaad;ch:1:sloid:1399;SBB DTV;1900.0;2024;ch:1:sloid:1399;exact_global_id;ch:1:sloid:1399;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;283;Mettmenstetten;ch:1:sloid:2225;SBB DTV;1900.0;2025;ch:1:sloid:2225;exact_global_id;ch:1:sloid:2225;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;284;Neuhausen;ch:1:sloid:3423;SBB DTV;1900.0;2025;ch:1:sloid:3423;exact_global_id;ch:1:sloid:3423;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;285;St-Imier;ch:1:sloid:4310;SBB DTV;1900.0;2025;ch:1:sloid:4310;exact_global_id;ch:1:sloid:4310;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;286;Stein am Rhein;ch:1:sloid:6139;SBB DTV;1900.0;2025;ch:1:sloid:6139;exact_global_id;ch:1:sloid:6139;exact_global_id;4;hit;7;hit;4;hit;7;hit
-CH;CH;287;Uerikon;ch:1:sloid:3108;SBB DTV;1900.0;2025;ch:1:sloid:3108;exact_global_id;ch:1:sloid:3108;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;288;Urdorf Weihermatt;ch:1:sloid:2229;SBB DTV;1900.0;2025;ch:1:sloid:2229;exact_global_id;ch:1:sloid:2229;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;289;Walenstadt;ch:1:sloid:9414;SBB DTV;1900.0;2025;ch:1:sloid:9414;exact_global_id;ch:1:sloid:9414;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;290;Winterthur Grüze;ch:1:sloid:6001;SBB DTV;1900.0;2025;ch:1:sloid:6001;exact_global_id;ch:1:sloid:6001;exact_global_id;3;hit;12;hit;3;hit;12;hit
-CH;CH;291;Zimeysa;ch:1:sloid:1000;SBB DTV;1900.0;2025;ch:1:sloid:1000;exact_global_id;ch:1:sloid:1000;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;292;Dottikon-Dintikon;ch:1:sloid:2212;SBB DTV;1900.0;2025;ch:1:sloid:2212;exact_global_id;ch:1:sloid:2212;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;293;Aadorf;ch:1:sloid:6013;SBB DTV;1800.0;2025;ch:1:sloid:6013;exact_global_id;ch:1:sloid:6013;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;294;Davos Dorf;ch:1:sloid:9072;SBB DTV;1800.0;2025;ch:1:sloid:9072;exact_global_id;ch:1:sloid:9072;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;295;Elgg;ch:1:sloid:6014;SBB DTV;1800.0;2025;ch:1:sloid:6014;exact_global_id;ch:1:sloid:6014;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;296;Embrach-Rorbas;ch:1:sloid:6041;SBB DTV;1800.0;2025;ch:1:sloid:6041;exact_global_id;ch:1:sloid:6041;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;297;Marthalen;ch:1:sloid:6048;SBB DTV;1800.0;2025;ch:1:sloid:6048;exact_global_id;ch:1:sloid:6048;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;298;Othmarsingen;ch:1:sloid:2105;SBB DTV;1800.0;2025;ch:1:sloid:2105;exact_global_id;ch:1:sloid:2105;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;299;Rafz;ch:1:sloid:3404;SBB DTV;1800.0;2025;ch:1:sloid:3404;exact_global_id;ch:1:sloid:3404;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;300;Schwarzenburg;ch:1:sloid:7089;SBB DTV;1800.0;2025;ch:1:sloid:7089;exact_global_id;ch:1:sloid:7089;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;301;Schwanden GL;ch:1:sloid:3233;SBB DTV;1800.0;2025;ch:1:sloid:3233;exact_global_id;ch:1:sloid:3233;exact_global_id;4;hit;7;hit;4;hit;7;hit
-CH;CH;302;Zollikon;ch:1:sloid:3100;SBB DTV;1800.0;2025;ch:1:sloid:3100;exact_global_id;ch:1:sloid:3100;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;303;Genthod-Bellevue;ch:1:sloid:1021;SBB DTV;1800.0;2025;ch:1:sloid:1021;exact_global_id;ch:1:sloid:1021;exact_global_id;4;hit;7;hit;4;hit;7;hit
-CH;CH;304;Alpnach Dorf;ch:1:sloid:8316;SBB DTV;1700.0;2025;ch:1:sloid:8316;exact_global_id;ch:1:sloid:8316;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;305;Domat/Ems;ch:1:sloid:9181;SBB DTV;1700.0;2025;ch:1:sloid:9181;exact_global_id;ch:1:sloid:9181;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;306;Estavayer-le-Lac;ch:1:sloid:4132;SBB DTV;1700.0;2025;ch:1:sloid:4132;exact_global_id;ch:1:sloid:4132;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;307;Etoy;ch:1:sloid:1042;SBB DTV;1700.0;2025;ch:1:sloid:1042;exact_global_id;ch:1:sloid:1042;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;308;Fiesch;ch:1:sloid:1672;SBB DTV;1700.0;2025;ch:1:sloid:1672;exact_global_id;ch:1:sloid:1672;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;309;Goldach;ch:1:sloid:6305;SBB DTV;1700.0;2025;ch:1:sloid:6305;exact_global_id;ch:1:sloid:6305;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;310;Hüntwangen-Wil;ch:1:sloid:3403;SBB DTV;1700.0;2025;ch:1:sloid:3403;exact_global_id;ch:1:sloid:3403;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;311;Kempten;ch:1:sloid:3300;SBB DTV;1700.0;2025;ch:1:sloid:3300;exact_global_id;ch:1:sloid:3300;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;312;Lamone-Cadempino;ch:1:sloid:5219;SBB DTV;1700.0;2025;ch:1:sloid:5219;exact_global_id;ch:1:sloid:5219;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;313;Pfungen;ch:1:sloid:6042;SBB DTV;1700.0;2025;ch:1:sloid:6042;exact_global_id;ch:1:sloid:6042;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;314;Rheineck;ch:1:sloid:6313;SBB DTV;1700.0;2025;ch:1:sloid:6313;exact_global_id;ch:1:sloid:6313;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;315;Rubigen;ch:1:sloid:7005;SBB DTV;1700.0;2025;ch:1:sloid:7005;exact_global_id;ch:1:sloid:7005;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;316;Siggenthal-Würenlingen;ch:1:sloid:3502;SBB DTV;1700.0;2025;ch:1:sloid:3502;exact_global_id;ch:1:sloid:3502;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;317;Flamatt;ch:1:sloid:4103;SBB DTV;1700.0;2025;ch:1:sloid:4103;exact_global_id;ch:1:sloid:4103;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;318;Kollbrunn;ch:1:sloid:6004;SBB DTV;1700.0;2025;ch:1:sloid:6004;exact_global_id;ch:1:sloid:6004;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;319;La Plaine;ch:1:sloid:1001;SBB DTV;1700.0;2025;ch:1:sloid:1001;exact_global_id;ch:1:sloid:1001;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;320;Burier;ch:1:sloid:1202;SBB DTV;1700.0;2025;ch:1:sloid:1202;exact_global_id;ch:1:sloid:1202;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;321;Stansstad;ch:1:sloid:8390;SBB DTV;1700.0;2025;ch:1:sloid:8390;exact_global_id;ch:1:sloid:8390;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;322;Arosa;ch:1:sloid:9157;SBB DTV;1600.0;2025;ch:1:sloid:9157;exact_global_id;ch:1:sloid:9157;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;323;Burgdorf Steinhof;ch:1:sloid:8081;SBB DTV;1600.0;2025;ch:1:sloid:8081;exact_global_id;ch:1:sloid:8081;exact_global_id;4;hit;6;hit;4;hit;10;hit
-CH;CH;324;Kandersteg;ch:1:sloid:7475;SBB DTV;1600.0;2025;ch:1:sloid:7475;exact_global_id;ch:1:sloid:7475;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;325;Küsnacht Goldbach;ch:1:sloid:3141;SBB DTV;1600.0;2025;ch:1:sloid:3141;exact_global_id;ch:1:sloid:3141;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;326;Köniz;ch:1:sloid:7083;SBB DTV;1600.0;2025;ch:1:sloid:7083;exact_global_id;ch:1:sloid:7083;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;327;Lausen;ch:1:sloid:24;SBB DTV;1600.0;2025;ch:1:sloid:24;exact_global_id;ch:1:sloid:24;exact_global_id;4;hit;3;hit;4;hit;3;hit
-CH;CH;328;Nebikon;ch:1:sloid:2005;SBB DTV;1600.0;2025;ch:1:sloid:2005;exact_global_id;ch:1:sloid:2005;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;329;Oberrieden Dorf;ch:1:sloid:2209;SBB DTV;1600.0;2025;ch:1:sloid:2209;exact_global_id;ch:1:sloid:2209;exact_global_id;5;hit;6;hit;5;hit;6;hit
-CH;CH;330;Reiden;ch:1:sloid:2003;SBB DTV;1600.0;2025;ch:1:sloid:2003;exact_global_id;ch:1:sloid:2003;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;331;Saxon;ch:1:sloid:1502;SBB DTV;1600.0;2025;ch:1:sloid:1502;exact_global_id;ch:1:sloid:1502;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;332;Thörishaus Dorf;ch:1:sloid:4115;SBB DTV;1600.0;2025;ch:1:sloid:4115;exact_global_id;ch:1:sloid:4115;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;333;Wabern bei Bern;ch:1:sloid:7078;SBB DTV;1600.0;2025;ch:1:sloid:7078;exact_global_id;ch:1:sloid:7078;exact_global_id;3;hit;8;hit;3;hit;8;hit
-CH;CH;334;Busswil BE;ch:1:sloid:4415;SBB DTV;1600.0;2025;ch:1:sloid:4415;exact_global_id;ch:1:sloid:4415;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;335;Ramsei;ch:1:sloid:8267;SBB DTV;1600.0;2025;ch:1:sloid:8267;exact_global_id;ch:1:sloid:8267;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;336;Wichtrach;ch:1:sloid:7007;SBB DTV;1600.0;2025;ch:1:sloid:7007;exact_global_id;ch:1:sloid:7007;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;337;Filisur;ch:1:sloid:9195;SBB DTV;1600.0;2025;ch:1:sloid:9195;exact_global_id;ch:1:sloid:9195;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;338;Cham Alpenblick;ch:1:sloid:15995;SBB DTV;1500.0;2025;ch:1:sloid:15995;exact_global_id;ch:1:sloid:15995;exact_global_id;4;hit;6;hit;4;hit;6;hit
-CH;CH;339;Giswil;ch:1:sloid:8312;SBB DTV;1500.0;2025;ch:1:sloid:8312;exact_global_id;ch:1:sloid:8312;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;340;Grenchen Nord;ch:1:sloid:159;SBB DTV;1500.0;2025;ch:1:sloid:159;exact_global_id;ch:1:sloid:159;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;341;Gisikon-Root;ch:1:sloid:2201;SBB DTV;1500.0;2025;ch:1:sloid:2201;exact_global_id;ch:1:sloid:2201;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;342;Kehrsatz;ch:1:sloid:7077;SBB DTV;1500.0;2025;ch:1:sloid:7077;exact_global_id;ch:1:sloid:7077;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;343;Niederweningen;ch:1:sloid:3319;SBB DTV;1500.0;2025;ch:1:sloid:3319;exact_global_id;ch:1:sloid:3319;exact_global_id;2;hit;7;hit;2;hit;7;hit
-CH;CH;344;St. Gallen Winkeln;ch:1:sloid:6300;SBB DTV;1500.0;2025;ch:1:sloid:6300;exact_global_id;ch:1:sloid:6300;exact_global_id;5;hit;12;hit;5;hit;12;hit
-CH;CH;345;Wildegg;ch:1:sloid:2115;SBB DTV;1500.0;2025;ch:1:sloid:2115;exact_global_id;ch:1:sloid:2115;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;346;Wittenbach;ch:1:sloid:6393;SBB DTV;1500.0;2025;ch:1:sloid:6393;exact_global_id;ch:1:sloid:6393;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;347;Bad Zurzach;ch:1:sloid:3409;SBB DTV;1500.0;2025;ch:1:sloid:3409;exact_global_id;ch:1:sloid:3409;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;348;Henggart;ch:1:sloid:6046;SBB DTV;1500.0;2025;ch:1:sloid:6046;exact_global_id;ch:1:sloid:6046;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;349;Moudon;ch:1:sloid:4120;SBB DTV;1500.0;2025;ch:1:sloid:4120;exact_global_id;ch:1:sloid:4120;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;350;St-Prex;ch:1:sloid:1036;SBB DTV;1500.0;2025;ch:1:sloid:1036;exact_global_id;ch:1:sloid:1036;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;351;Oberrieden;ch:1:sloid:3203;SBB DTV;1500.0;2025;ch:1:sloid:3203;exact_global_id;ch:1:sloid:3203;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;352;Beinwil am See;ch:1:sloid:2034;SBB DTV;1400.0;2025;ch:1:sloid:2034;exact_global_id;ch:1:sloid:2034;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;353;Eschlikon TG;ch:1:sloid:6011;SBB DTV;1400.0;2025;ch:1:sloid:6011;exact_global_id;ch:1:sloid:6011;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;354;Huttwil;ch:1:sloid:8187;SBB DTV;1400.0;2025;ch:1:sloid:8187;exact_global_id;ch:1:sloid:8187;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;355;Maienfeld;ch:1:sloid:9003;SBB DTV;1400.0;2025;ch:1:sloid:9003;exact_global_id;ch:1:sloid:9003;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;356;Niederglatt ZH;ch:1:sloid:3313;SBB DTV;1400.0;2025;ch:1:sloid:3313;exact_global_id;ch:1:sloid:3313;exact_global_id;2;hit;7;hit;2;hit;7;hit
-CH;CH;357;Neuhausen Rheinfall;ch:1:sloid:18924;SBB DTV;1400.0;2025;ch:1:sloid:18924;exact_global_id;ch:1:sloid:18924;exact_global_id;4;hit;11;hit;4;hit;11;hit
-CH;CH;358;La Neuveville;ch:1:sloid:4226;SBB DTV;1400.0;2025;ch:1:sloid:4226;exact_global_id;ch:1:sloid:4226;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;359;Emmenbrücke Kapf;ch:1:sloid:2012;SBB DTV;1400.0;2025;ch:1:sloid:2012;exact_global_id;ch:1:sloid:2012;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;360;St. Niklaus VS;ch:1:sloid:1685;SBB DTV;1400.0;2025;ch:1:sloid:1685;exact_global_id;ch:1:sloid:1685;exact_global_id;5;hit;5;hit;5;hit;5;hit
-CH;CH;361;Turbenthal;ch:1:sloid:6007;SBB DTV;1400.0;2025;ch:1:sloid:6007;exact_global_id;ch:1:sloid:6007;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;362;Unterterzen;ch:1:sloid:9416;SBB DTV;1400.0;2025;ch:1:sloid:9416;exact_global_id;ch:1:sloid:9416;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;363;Otelfingen;ch:1:sloid:3528;SBB DTV;1400.0;2025;ch:1:sloid:3528;exact_global_id;ch:1:sloid:3528;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;364;Schmitten FR;ch:1:sloid:4102;SBB DTV;1400.0;2025;ch:1:sloid:4102;exact_global_id;ch:1:sloid:4102;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;365;Schüpfen;ch:1:sloid:4412;SBB DTV;1400.0;2025;ch:1:sloid:4412;exact_global_id;ch:1:sloid:4412;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;366;Seuzach;ch:1:sloid:6020;SBB DTV;1400.0;2025;ch:1:sloid:6020;exact_global_id;ch:1:sloid:6020;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;367;Tavannes;ch:1:sloid:100;SBB DTV;1400.0;2025;ch:1:sloid:100;exact_global_id;ch:1:sloid:100;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;368;Knonau;ch:1:sloid:2226;SBB DTV;1400.0;2025;ch:1:sloid:2226;exact_global_id;ch:1:sloid:2226;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;369;Sins;ch:1:sloid:2218;SBB DTV;1400.0;2025;ch:1:sloid:2218;exact_global_id;ch:1:sloid:2218;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;370;Bern Weissenbühl;ch:1:sloid:7079;SBB DTV;1300.0;2025;ch:1:sloid:7079;exact_global_id;ch:1:sloid:7079;exact_global_id;7;hit;7;hit;7;hit;7;hit
-CH;CH;371;Belp Steinbach;ch:1:sloid:7092;SBB DTV;1300.0;2025;ch:1:sloid:7092;exact_global_id;ch:1:sloid:7092;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;372;Bassecourt;ch:1:sloid:122;SBB DTV;1300.0;2025;ch:1:sloid:122;exact_global_id;ch:1:sloid:122;exact_global_id;4;hit;3;hit;4;hit;3;hit
-CH;CH;373;Degersheim;ch:1:sloid:6292;SBB DTV;1300.0;2025;ch:1:sloid:6292;exact_global_id;ch:1:sloid:6292;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;374;Kloten Balsberg;ch:1:sloid:3309;SBB DTV;1300.0;2025;ch:1:sloid:3309;exact_global_id;ch:1:sloid:3309;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;375;Laupen BE;ch:1:sloid:4194;SBB DTV;1300.0;2025;ch:1:sloid:4194;exact_global_id;ch:1:sloid:4194;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;376;Rickenbach-Attikon;ch:1:sloid:6018;SBB DTV;1300.0;2025;ch:1:sloid:6018;exact_global_id;ch:1:sloid:6018;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;377;S. Antonino;ch:1:sloid:5415;SBB DTV;1300.0;2025;ch:1:sloid:5415;exact_global_id;ch:1:sloid:5415;exact_global_id;1;hit;4;hit;1;hit;4;hit
-CH;CH;378;Stalden-Saas;ch:1:sloid:1683;SBB DTV;1300.0;2025;ch:1:sloid:1683;exact_global_id;ch:1:sloid:1683;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;379;Steinmaur;ch:1:sloid:3316;SBB DTV;1300.0;2025;ch:1:sloid:3316;exact_global_id;ch:1:sloid:3316;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;380;Solothurn West;ch:1:sloid:206;SBB DTV;1300.0;2025;ch:1:sloid:206;exact_global_id;ch:1:sloid:206;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;381;Winkel am Zürichsee;ch:1:sloid:3111;SBB DTV;1300.0;2025;ch:1:sloid:3111;exact_global_id;ch:1:sloid:3111;exact_global_id;4;hit;8;hit;4;hit;8;hit
-CH;CH;382;Winterthur Wallrüti;ch:1:sloid:6038;SBB DTV;1300.0;2025;ch:1:sloid:6038;exact_global_id;ch:1:sloid:6038;exact_global_id;4;hit;12;hit;4;hit;12;hit
-CH;CH;383;Zernez;ch:1:sloid:9262;SBB DTV;1300.0;2025;ch:1:sloid:9262;exact_global_id;ch:1:sloid:9262;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;384;Bütschwil;ch:1:sloid:6203;SBB DTV;1300.0;2025;ch:1:sloid:6203;exact_global_id;ch:1:sloid:6203;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;385;Rothenburg Station;ch:1:sloid:2020;SBB DTV;1300.0;2025;ch:1:sloid:2020;exact_global_id;ch:1:sloid:2020;exact_global_id;4;hit;8;hit;4;hit;8;hit
-CH;CH;386;Schöfflisdorf-Oberweningen;ch:1:sloid:3317;SBB DTV;1300.0;2025;ch:1:sloid:3317;exact_global_id;ch:1:sloid:3317;exact_global_id;4;hit;6;hit;4;hit;6;hit
-CH;CH;387;Schmerikon;ch:1:sloid:3115;SBB DTV;1300.0;2025;ch:1:sloid:3115;exact_global_id;ch:1:sloid:3115;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;388;Travers;ch:1:sloid:4215;SBB DTV;1300.0;2025;ch:1:sloid:4215;exact_global_id;ch:1:sloid:4215;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;389;Vallorbe;ch:1:sloid:1103;SBB DTV;1300.0;2025;ch:1:sloid:1103;exact_global_id;ch:1:sloid:1103;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;390;Wald ZH;ch:1:sloid:3138;SBB DTV;1300.0;2025;ch:1:sloid:3138;exact_global_id;ch:1:sloid:3138;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;391;Zürich Seebach;ch:1:sloid:3007;SBB DTV;1300.0;2025;ch:1:sloid:3007;exact_global_id;ch:1:sloid:3007;exact_global_id;8;hit;8;hit;8;hit;8;hit
-CH;CH;392;Egerkingen;ch:1:sloid:214;SBB DTV;1300.0;2025;ch:1:sloid:214;exact_global_id;ch:1:sloid:214;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;393;Blonay;ch:1:sloid:1281;SBB DTV;1200.0;2024;ch:1:sloid:1281;exact_global_id;ch:1:sloid:1281;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;394;Vernier;ch:1:sloid:1007;SBB DTV;1200.0;2025;ch:1:sloid:1007;exact_global_id;ch:1:sloid:1007;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;395;Le Day;ch:1:sloid:1104;SBB DTV;1200.0;2025;ch:1:sloid:1104;exact_global_id;ch:1:sloid:1104;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;396;Flüelen;ch:1:sloid:5112;SBB DTV;1200.0;2025;ch:1:sloid:5112;exact_global_id;ch:1:sloid:5112;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;397;Glattfelden;ch:1:sloid:3401;SBB DTV;1200.0;2025;ch:1:sloid:3401;exact_global_id;ch:1:sloid:3401;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;398;Grandson;ch:1:sloid:4201;SBB DTV;1200.0;2025;ch:1:sloid:4201;exact_global_id;ch:1:sloid:4201;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;399;Hägendorf;ch:1:sloid:215;SBB DTV;1200.0;2025;ch:1:sloid:215;exact_global_id;ch:1:sloid:215;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;400;Hünenberg Zythus;ch:1:sloid:15996;SBB DTV;1200.0;2025;ch:1:sloid:15996;exact_global_id;ch:1:sloid:15996;exact_global_id;2;hit;11;hit;2;hit;11;hit
-CH;CH;401;Küblis;ch:1:sloid:9064;SBB DTV;1200.0;2025;ch:1:sloid:9064;exact_global_id;ch:1:sloid:9064;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;402;Le Landeron;ch:1:sloid:4225;SBB DTV;1200.0;2025;ch:1:sloid:4225;exact_global_id;ch:1:sloid:4225;exact_global_id;2;hit;5;hit;2;hit;5;hit
-CH;CH;403;Lucens;ch:1:sloid:4121;SBB DTV;1200.0;2025;ch:1:sloid:4121;exact_global_id;ch:1:sloid:4121;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;404;Melide;ch:1:sloid:5302;SBB DTV;1200.0;2025;ch:1:sloid:5302;exact_global_id;ch:1:sloid:5302;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;405;Oberburg;ch:1:sloid:8080;SBB DTV;1200.0;2025;ch:1:sloid:8080;exact_global_id;ch:1:sloid:8080;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;406;Seftigen;ch:1:sloid:7071;SBB DTV;1200.0;2025;ch:1:sloid:7071;exact_global_id;ch:1:sloid:7071;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;407;Sulgen;ch:1:sloid:6217;SBB DTV;1200.0;2025;ch:1:sloid:6217;exact_global_id;ch:1:sloid:6217;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;408;Toffen;ch:1:sloid:7075;SBB DTV;1200.0;2025;ch:1:sloid:7075;exact_global_id;ch:1:sloid:7075;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;409;Winterthur Hegi;ch:1:sloid:16218;SBB DTV;1200.0;2025;ch:1:sloid:16218;exact_global_id;ch:1:sloid:16218;exact_global_id;3;hit;7;hit;3;hit;7;hit
-CH;CH;410;Zug Schutzengel;ch:1:sloid:16187;SBB DTV;1200.0;2025;ch:1:sloid:16187;exact_global_id;ch:1:sloid:16187;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;411;Baar Lindenpark;ch:1:sloid:15993;SBB DTV;1200.0;2025;ch:1:sloid:15993;exact_global_id;ch:1:sloid:15993;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;412;Bonaduz;ch:1:sloid:9184;SBB DTV;1200.0;2025;ch:1:sloid:9184;exact_global_id;ch:1:sloid:9184;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;413;Kehrsatz Nord;ch:1:sloid:7093;SBB DTV;1200.0;2025;ch:1:sloid:7093;exact_global_id;ch:1:sloid:7093;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;414;Lengnau BE;ch:1:sloid:201;SBB DTV;1200.0;2025;ch:1:sloid:201;exact_global_id;ch:1:sloid:201;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;415;Hergiswil Matt;ch:1:sloid:8320;SBB DTV;1200.0;2025;ch:1:sloid:8320;exact_global_id;ch:1:sloid:8320;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;416;Netstal;ch:1:sloid:3228;SBB DTV;1200.0;2025;ch:1:sloid:3228;exact_global_id;ch:1:sloid:3228;exact_global_id;2;hit;3;hit;3;hit;3;hit
-CH;CH;417;Neuenhof;ch:1:sloid:3511;SBB DTV;1200.0;2025;ch:1:sloid:3511;exact_global_id;ch:1:sloid:3511;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;418;Riazzino;ch:1:sloid:5412;SBB DTV;1200.0;2025;ch:1:sloid:5412;exact_global_id;ch:1:sloid:5412;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;419;Rorschach Hafen;ch:1:sloid:6306;SBB DTV;1200.0;2025;ch:1:sloid:6306;exact_global_id;ch:1:sloid:6306;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;420;Sachseln;ch:1:sloid:8313;SBB DTV;1200.0;2025;ch:1:sloid:8313;exact_global_id;ch:1:sloid:8313;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;421;Uetendorf;ch:1:sloid:7070;SBB DTV;1200.0;2025;ch:1:sloid:7070;exact_global_id;ch:1:sloid:7070;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;422;Würenlos;ch:1:sloid:3529;SBB DTV;1200.0;2025;ch:1:sloid:3529;exact_global_id;ch:1:sloid:3529;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;423;La Sarraz;ch:1:sloid:1108;SBB DTV;1200.0;2025;ch:1:sloid:1108;exact_global_id;ch:1:sloid:1108;exact_global_id;4;hit;4;hit;4;hit;4;hit
-CH;CH;424;Riddes;ch:1:sloid:1503;SBB DTV;1200.0;2025;ch:1:sloid:1503;exact_global_id;ch:1:sloid:1503;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;425;Hindelbank;ch:1:sloid:8003;SBB DTV;1200.0;2025;ch:1:sloid:8003;exact_global_id;ch:1:sloid:8003;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;426;Bazenheid;ch:1:sloid:6205;SBB DTV;1100.0;2025;ch:1:sloid:6205;exact_global_id;ch:1:sloid:6205;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;427;Capolago-Riva S. Vitale;ch:1:sloid:5304;SBB DTV;1100.0;2025;ch:1:sloid:5304;exact_global_id;ch:1:sloid:5304;exact_global_id;2;hit;8;hit;2;hit;8;hit
-CH;CH;428;Châteauneuf-Conthey;ch:1:sloid:1510;SBB DTV;1100.0;2025;ch:1:sloid:1510;exact_global_id;ch:1:sloid:1510;exact_global_id;4;hit;8;hit;4;hit;8;hit
-CH;CH;429;Chambésy;ch:1:sloid:1020;SBB DTV;1100.0;2025;ch:1:sloid:1020;exact_global_id;ch:1:sloid:1020;exact_global_id;4;hit;5;hit;4;hit;4;hit
-CH;CH;430;Hettlingen;ch:1:sloid:6045;SBB DTV;1100.0;2025;ch:1:sloid:6045;exact_global_id;ch:1:sloid:6045;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;431;Les Hauts-Geneveys;ch:1:sloid:4237;SBB DTV;1100.0;2025;ch:1:sloid:4237;exact_global_id;ch:1:sloid:4237;exact_global_id;3;hit;7;hit;3;hit;7;hit
-CH;CH;432;Itingen;ch:1:sloid:25;SBB DTV;1100.0;2025;ch:1:sloid:25;exact_global_id;ch:1:sloid:25;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;433;Liebefeld;ch:1:sloid:7091;SBB DTV;1100.0;2025;ch:1:sloid:7091;exact_global_id;ch:1:sloid:7091;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;434;Mörel;ch:1:sloid:1676;SBB DTV;1100.0;2025;ch:1:sloid:1676;exact_global_id;ch:1:sloid:1676;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;435;Mumpf;ch:1:sloid:303;SBB DTV;1100.0;2025;ch:1:sloid:303;exact_global_id;ch:1:sloid:303;exact_global_id;3;hit;2;hit;3;hit;2;hit
-CH;CH;436;Nottwil;ch:1:sloid:2008;SBB DTV;1100.0;2025;ch:1:sloid:2008;exact_global_id;ch:1:sloid:2008;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;437;Rothrist;ch:1:sloid:8103;SBB DTV;1100.0;2025;ch:1:sloid:8103;exact_global_id;ch:1:sloid:8103;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;438;Samstagern;ch:1:sloid:3286;SBB DTV;1100.0;2025;ch:1:sloid:3286;exact_global_id;ch:1:sloid:3286;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;439;Baar Neufeld;ch:1:sloid:15992;SBB DTV;1100.0;2025;ch:1:sloid:15992;exact_global_id;ch:1:sloid:15992;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;440;Bergün/Bravuogn;ch:1:sloid:9197;SBB DTV;1100.0;2025;ch:1:sloid:9197;exact_global_id;ch:1:sloid:9197;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;441;Brügg BE;ch:1:sloid:4416;SBB DTV;1100.0;2025;ch:1:sloid:4416;exact_global_id;ch:1:sloid:4416;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;442;Dagmersellen;ch:1:sloid:2004;SBB DTV;1100.0;2025;ch:1:sloid:2004;exact_global_id;ch:1:sloid:2004;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;443;Feldbach;ch:1:sloid:3109;SBB DTV;1100.0;2025;ch:1:sloid:3109;exact_global_id;ch:1:sloid:3109;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;444;Hitzkirch;ch:1:sloid:2027;SBB DTV;1100.0;2025;ch:1:sloid:2027;exact_global_id;ch:1:sloid:2027;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;445;Oberdiessbach;ch:1:sloid:8255;SBB DTV;1100.0;2025;ch:1:sloid:8255;exact_global_id;ch:1:sloid:8255;exact_global_id;5;hit;5;hit;5;hit;5;hit
-CH;CH;446;Steinhausen;ch:1:sloid:2227;SBB DTV;1100.0;2025;ch:1:sloid:2227;exact_global_id;ch:1:sloid:2227;exact_global_id;4;hit;6;hit;4;hit;6;hit
-CH;CH;447;Pieterlen;ch:1:sloid:200;SBB DTV;1100.0;2025;ch:1:sloid:200;exact_global_id;ch:1:sloid:200;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;448;Rivera-Bironico;ch:1:sloid:5216;SBB DTV;1100.0;2025;ch:1:sloid:5216;exact_global_id;ch:1:sloid:5216;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;449;Sagliains;ch:1:sloid:9269;SBB DTV;1100.0;2025;ch:1:sloid:9269;exact_global_id;ch:1:sloid:9269;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;450;Alp Grüm;ch:1:sloid:9357;SBB DTV;1000.0;2025;ch:1:sloid:9357;exact_global_id;ch:1:sloid:9357;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;451;Au ZH;ch:1:sloid:3205;SBB DTV;1000.0;2025;ch:1:sloid:3205;exact_global_id;ch:1:sloid:3205;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;452;Avenches;ch:1:sloid:4126;SBB DTV;1000.0;2025;ch:1:sloid:4126;exact_global_id;ch:1:sloid:4126;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;453;Eschenbach LU;ch:1:sloid:2022;SBB DTV;1000.0;2025;ch:1:sloid:2022;exact_global_id;ch:1:sloid:2022;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;454;Glovelier;ch:1:sloid:123;SBB DTV;1000.0;2025;ch:1:sloid:123;exact_global_id;ch:1:sloid:123;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;455;Grellingen;ch:1:sloid:115;SBB DTV;1000.0;2025;ch:1:sloid:115;exact_global_id;ch:1:sloid:115;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;456;Root D4;ch:1:sloid:15997;SBB DTV;1000.0;2025;ch:1:sloid:15997;exact_global_id;ch:1:sloid:15997;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;457;Lichtensteig;ch:1:sloid:6201;SBB DTV;1000.0;2025;ch:1:sloid:6201;exact_global_id;ch:1:sloid:6201;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;458;Mägenwil;ch:1:sloid:2106;SBB DTV;1000.0;2025;ch:1:sloid:2106;exact_global_id;ch:1:sloid:2106;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;459;Maroggia-Melano;ch:1:sloid:5303;SBB DTV;1000.0;2025;ch:1:sloid:5303;exact_global_id;ch:1:sloid:5303;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;460;Mendrisio S. Martino;ch:1:sloid:18475;SBB DTV;1000.0;2025;ch:1:sloid:18475;exact_global_id;ch:1:sloid:18475;exact_global_id;4;hit;11;hit;4;hit;11;hit
-CH;CH;461;Sennhof-Kyburg;ch:1:sloid:6003;SBB DTV;1000.0;2025;ch:1:sloid:6003;exact_global_id;ch:1:sloid:6003;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;462;Thurnen;ch:1:sloid:7073;SBB DTV;1000.0;2025;ch:1:sloid:7073;exact_global_id;ch:1:sloid:7073;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;463;Waldibrücke;ch:1:sloid:2017;SBB DTV;1000.0;2025;ch:1:sloid:2017;exact_global_id;ch:1:sloid:2017;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;464;Wiesendangen;ch:1:sloid:6017;SBB DTV;1000.0;2025;ch:1:sloid:6017;exact_global_id;ch:1:sloid:6017;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;465;Däniken SO;ch:1:sloid:2111;SBB DTV;1000.0;2025;ch:1:sloid:2111;exact_global_id;ch:1:sloid:2111;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;466;Oberentfelden;ch:1:sloid:2102;SBB DTV;1000.0;2025;ch:1:sloid:2102;exact_global_id;ch:1:sloid:2102;exact_global_id;5;hit;5;hit;5;hit;5;hit
-CH;CH;467;Sirnach;ch:1:sloid:6010;SBB DTV;1000.0;2025;ch:1:sloid:6010;exact_global_id;ch:1:sloid:6010;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;468;Sumiswald-Grünen;ch:1:sloid:8272;SBB DTV;1000.0;2025;ch:1:sloid:8272;exact_global_id;ch:1:sloid:8272;exact_global_id;3;hit;11;hit;3;hit;11;hit
-CH;CH;469;Bischofszell Stadt;ch:1:sloid:6213;SBB DTV;1000.0;2025;ch:1:sloid:6213;exact_global_id;ch:1:sloid:6213;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;470;Erstfeld;ch:1:sloid:5114;SBB DTV;1000.0;2025;ch:1:sloid:5114;exact_global_id;ch:1:sloid:5114;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;471;Islikon;ch:1:sloid:6019;SBB DTV;1000.0;2025;ch:1:sloid:6019;exact_global_id;ch:1:sloid:6019;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;472;Poschiavo;ch:1:sloid:9361;SBB DTV;990.0;2025;ch:1:sloid:9361;exact_global_id;ch:1:sloid:9361;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;473;Wauwil;ch:1:sloid:2006;SBB DTV;990.0;2025;ch:1:sloid:2006;exact_global_id;ch:1:sloid:2006;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;474;Niederscherli;ch:1:sloid:7086;SBB DTV;990.0;2025;ch:1:sloid:7086;exact_global_id;ch:1:sloid:7086;exact_global_id;2;hit;7;hit;2;hit;7;hit
-CH;CH;475;Château-d'Oex;ch:1:sloid:1394;SBB DTV;980.0;2024;ch:1:sloid:1394;exact_global_id;ch:1:sloid:1394;exact_global_id;4;hit;6;hit;4;hit;6;hit
-CH;CH;476;Untervaz-Trimmis;ch:1:sloid:9053;SBB DTV;980.0;2025;ch:1:sloid:9053;exact_global_id;ch:1:sloid:9053;exact_global_id;2;hit;6;hit;2;hit;6;hit
-CH;CH;477;Grosshöchstetten;ch:1:sloid:8260;SBB DTV;980.0;2025;ch:1:sloid:8260;exact_global_id;ch:1:sloid:8260;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;478;Balsthal;ch:1:sloid:294;SBB DTV;970.0;2025;ch:1:sloid:294;exact_global_id;ch:1:sloid:294;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;479;Lützelflüh-Goldbach;ch:1:sloid:8266;SBB DTV;970.0;2025;ch:1:sloid:8266;exact_global_id;ch:1:sloid:8266;exact_global_id;2;hit;4;hit;2;hit;4;hit
-CH;CH;480;Niederweningen Dorf;ch:1:sloid:3318;SBB DTV;970.0;2025;ch:1:sloid:3318;exact_global_id;ch:1:sloid:3318;exact_global_id;7;hit;8;hit;7;hit;8;hit
-CH;CH;481;Yvonand;ch:1:sloid:4130;SBB DTV;970.0;2025;ch:1:sloid:4130;exact_global_id;ch:1:sloid:4130;exact_global_id;1;hit;1;hit;1;hit;1;hit
-CH;CH;482;La Conversion;ch:1:sloid:4010;SBB DTV;970.0;2025;ch:1:sloid:4010;exact_global_id;ch:1:sloid:4010;exact_global_id;4;hit;5;hit;4;hit;5;hit
-CH;CH;483;Twann;ch:1:sloid:4228;SBB DTV;970.0;2025;ch:1:sloid:4228;exact_global_id;ch:1:sloid:4228;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;484;Rosé;ch:1:sloid:4028;SBB DTV;960.0;2025;ch:1:sloid:4028;exact_global_id;ch:1:sloid:4028;exact_global_id;;miss;;miss;;miss;;miss
-CH;CH;485;Rikon;ch:1:sloid:6005;SBB DTV;950.0;2025;ch:1:sloid:6005;exact_global_id;ch:1:sloid:6005;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;486;Dachsen;ch:1:sloid:6049;SBB DTV;940.0;2025;ch:1:sloid:6049;exact_global_id;ch:1:sloid:6049;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;487;Marin-Epagnier;ch:1:sloid:4481;SBB DTV;940.0;2025;ch:1:sloid:4481;exact_global_id;ch:1:sloid:4481;exact_global_id;3;hit;7;hit;3;hit;7;hit
-CH;CH;488;Les Geneveys-sur-Coffrane;ch:1:sloid:4236;SBB DTV;940.0;2025;ch:1:sloid:4236;exact_global_id;ch:1:sloid:4236;exact_global_id;5;hit;9;hit;5;hit;9;hit
-CH;CH;489;Luzern Littau;ch:1:sloid:8219;SBB DTV;940.0;2025;ch:1:sloid:8219;exact_global_id;ch:1:sloid:8219;exact_global_id;3;hit;8;hit;3;hit;8;hit
-CH;CH;490;Escholzmatt;ch:1:sloid:8210;SBB DTV;930.0;2025;ch:1:sloid:8210;exact_global_id;ch:1:sloid:8210;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;491;Rhäzüns;ch:1:sloid:9185;SBB DTV;930.0;2025;ch:1:sloid:9185;exact_global_id;ch:1:sloid:9185;exact_global_id;2;hit;2;hit;2;hit;2;hit
-CH;CH;492;Diessenhofen;ch:1:sloid:3428;SBB DTV;920.0;2025;ch:1:sloid:3428;exact_global_id;ch:1:sloid:3428;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;493;Montbovon;ch:1:sloid:4070;SBB DTV;920.0;2024;ch:1:sloid:4070;exact_global_id;ch:1:sloid:4070;exact_global_id;3;hit;5;hit;3;hit;5;hit
-CH;CH;494;Reichenau-Tamins;ch:1:sloid:9183;SBB DTV;920.0;2025;ch:1:sloid:9183;exact_global_id;ch:1:sloid:9183;exact_global_id;3;hit;8;hit;3;hit;8;hit
-CH;CH;495;Bettmeralp Talstation;ch:1:sloid:1675;SBB DTV;910.0;2025;ch:1:sloid:1675;exact_global_id;ch:1:sloid:1675;exact_global_id;3;hit;6;hit;3;hit;6;hit
-CH;CH;496;Raron;ch:1:sloid:1604;SBB DTV;910.0;2025;ch:1:sloid:1604;exact_global_id;ch:1:sloid:1604;exact_global_id;2;hit;3;hit;2;hit;3;hit
-CH;CH;497;Zuoz;ch:1:sloid:9258;SBB DTV;900.0;2025;ch:1:sloid:9258;exact_global_id;ch:1:sloid:9258;exact_global_id;3;hit;1;hit;3;hit;1;hit
-CH;CH;498;Fribourg/Freiburg Poya;ch:1:sloid:19133;SBB DTV;900.0;2025;ch:1:sloid:19133;exact_global_id;ch:1:sloid:19133;exact_global_id;3;hit;4;hit;3;hit;4;hit
-CH;CH;499;Pully-Nord;ch:1:sloid:4000;SBB DTV;900.0;2025;ch:1:sloid:4000;exact_global_id;ch:1:sloid:4000;exact_global_id;3;hit;3;hit;3;hit;3;hit
-CH;CH;500;Burghalden;ch:1:sloid:3287;SBB DTV;890.0;2025;ch:1:sloid:3287;exact_global_id;ch:1:sloid:3287;exact_global_id;3;hit;5;hit;3;hit;5;hit
-FOREIGN;AT;1;Dornbirn, Bahnhof;ch:1:sloid:1200368;INT SYS tripCountService;582309;;ch:1:sloid:1200368;exact_global_id;ch:1:sloid:1200368;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;2;Bregenz, Bahnhof;ch:1:sloid:1200186;INT SYS tripCountService;374517;;ch:1:sloid:1200186;exact_global_id;ch:1:sloid:1200186;exact_global_id;7;hit;4;hit;7;hit;4;hit
-FOREIGN;AT;3;Feldkirch, Bahnhof;ch:1:sloid:1200730;INT SYS tripCountService;286607;;ch:1:sloid:1200730;exact_global_id;ch:1:sloid:1200730;exact_global_id;5;hit;5;hit;5;hit;5;hit
-FOREIGN;DE;4;Frankfurt(Main)Hbf;8011068;INT SYS tripCountService;254791;;8011068;exact_global_id;8011068;exact_global_id;3;hit;3;hit;3;hit;3;hit
-FOREIGN;DE;5;Singen (Htw), Bahnhof/KARSTADT;ch:1:sloid:1101961;INT SYS tripCountService;251480;;ch:1:sloid:1101961;exact_global_id;ch:1:sloid:1101961;exact_global_id;10;hit;16;hit;15;hit;16;hit
-FOREIGN;AT;6;Feldkirch, Katzenturm;ch:1:sloid:1200742;INT SYS tripCountService;250904;;ch:1:sloid:1200742;exact_global_id;ch:1:sloid:1200742;exact_global_id;9;hit;12;hit;9;hit;12;hit
-FOREIGN;DE;7;Hamburg Hbf;de:02000:10950_Parent;INT SYS tripCountService;237496;;de:02000:10950_Parent;exact_global_id;8001071;unique_normalized_station_name_in_SYS;3;hit;;miss;2;hit;;miss
-FOREIGN;DE;8;Konstanz Sternenplatz;ch:1:sloid:1101622;INT SYS tripCountService;231474;;ch:1:sloid:1101622;exact_global_id;ch:1:sloid:1101622;exact_global_id;11;hit;10;hit;11;hit;10;hit
-FOREIGN;LI;9;Malbun (Sareis Talstation);ch:1:sloid:30509;INT SYS tripCountService;227272;;ch:1:sloid:30509;exact_global_id;ch:1:sloid:30509;exact_global_id;4;hit;9;hit;4;hit;9;hit
-FOREIGN;LI;10;Sareis;ch:1:sloid:30510;INT SYS tripCountService;227272;;ch:1:sloid:30510;exact_global_id;ch:1:sloid:30510;exact_global_id;5;hit;3;hit;5;hit;3;hit
-FOREIGN;AT;11;Götzis;ch:1:sloid:1200906;INT SYS tripCountService;214560;;ch:1:sloid:1200906;exact_global_id;ch:1:sloid:1200906;exact_global_id;4;hit;;miss;4;hit;;miss
-FOREIGN;AT;12;Dornbirn, Eisplatzgasse;ch:1:sloid:1200410;INT SYS tripCountService;211457;;ch:1:sloid:1200410;exact_global_id;ch:1:sloid:1200410;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;13;Hohenems;ch:1:sloid:1201084;INT SYS tripCountService;205000;;ch:1:sloid:1201084;exact_global_id;ch:1:sloid:1201084;exact_global_id;6;hit;6;hit;6;hit;6;hit
-FOREIGN;DE;14;Konstanz Konzilstr./Theater;ch:1:sloid:1101589;INT SYS tripCountService;202596;;ch:1:sloid:1101589;exact_global_id;ch:1:sloid:1101589;exact_global_id;11;hit;11;hit;11;hit;10;hit
-FOREIGN;DE;15;Konstanz, Bahnhof;ch:1:sloid:1101535;INT SYS tripCountService;188106;;ch:1:sloid:1101535;exact_global_id;ch:1:sloid:1101535;exact_global_id;11;hit;4;hit;11;hit;4;hit
-FOREIGN;DE;16;Ravensburg, Bahnhof;ch:1:sloid:1104994;INT SYS tripCountService;185655;;ch:1:sloid:1104994;exact_global_id;ch:1:sloid:1104994;exact_global_id;13;hit;4;hit;13;hit;4;hit
-FOREIGN;AT;17;Dornbirn, Sägerbrücke/Campus V;ch:1:sloid:1200586;INT SYS tripCountService;182406;;ch:1:sloid:1200586;exact_global_id;ch:1:sloid:1200586;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;18;Konstanz Zähringerplatz;ch:1:sloid:1101633;INT SYS tripCountService;178765;;ch:1:sloid:1101633;exact_global_id;ch:1:sloid:1101633;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;19;München, Donnersbergerbrücke;de:09162:8;INT SYS tripCountService;169159;;de:09162:8;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;LI;20;Schaan, Bahnhof;ch:1:sloid:9991;INT SYS tripCountService;167140;;ch:1:sloid:9991;exact_global_id;ch:1:sloid:9991;exact_global_id;6;hit;9;hit;6;hit;9;hit
-FOREIGN;AT;21;Dornbirn, Rathaus;ch:1:sloid:1200572;INT SYS tripCountService;165335;;ch:1:sloid:1200572;exact_global_id;ch:1:sloid:1200572;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;22;Dornbirn, Stadtbad;ch:1:sloid:1200614;INT SYS tripCountService;165152;;ch:1:sloid:1200614;exact_global_id;ch:1:sloid:1200614;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;23;Feldkirch, Landesgericht;ch:1:sloid:1200746;INT SYS tripCountService;163955;;ch:1:sloid:1200746;exact_global_id;ch:1:sloid:1200746;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;24;Bregenz, Montfortstrasse;ch:1:sloid:1200250;INT SYS tripCountService;157643;;ch:1:sloid:1200250;exact_global_id;ch:1:sloid:1200250;exact_global_id;10;hit;11;hit;10;hit;11;hit
-FOREIGN;AT;25;Bregenz, Wolfeggstrasse;ch:1:sloid:1200306;INT SYS tripCountService;157643;;ch:1:sloid:1200306;exact_global_id;ch:1:sloid:1200306;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;26;Nürnberg Hbf;de:09564:510_Parent;INT SYS tripCountService;155647;;de:09564:510_Parent;exact_global_id;8022193;unique_normalized_station_name_in_SYS;2;hit;;miss;1;hit;;miss
-FOREIGN;DE;27;München Ost;de:09162:5;INT SYS tripCountService;150771;;de:09162:5;exact_global_id;8020234;unique_normalized_station_name_in_SYS;4;hit;;miss;4;hit;;miss
-FOREIGN;DE;28;Köln Hbf;de:05315:11201_Parent;INT SYS tripCountService;149806;;de:05315:11201_Parent;exact_global_id;8015458;unique_normalized_station_name_in_SYS;2;hit;;miss;2;hit;;miss
-FOREIGN;DE;29;München Hbf;8020347;INT SYS tripCountService;148920;;8020347;exact_global_id;8020347;exact_global_id;2;hit;9;hit;2;hit;4;hit
-FOREIGN;DE;30;Berlin Hbf;8033452;INT SYS tripCountService;146093;;8033452;exact_global_id;8033452;exact_global_id;4;hit;;miss;4;hit;;miss
-FOREIGN;AT;31;Rankweil, Bahnhof;ch:1:sloid:1201628;INT SYS tripCountService;139946;;ch:1:sloid:1201628;exact_global_id;ch:1:sloid:1201628;exact_global_id;5;hit;5;hit;5;hit;5;hit
-FOREIGN;DE;32;Düsseldorf Hbf;de:05111:18235;INT SYS tripCountService;139419;;de:05111:18235;exact_global_id;8008094;unique_normalized_station_name_in_SYS;2;hit;;miss;2;hit;;miss
-FOREIGN;AT;33;Levis, Jugendherberge;ch:1:sloid:1201336;INT SYS tripCountService;139218;;ch:1:sloid:1201336;exact_global_id;ch:1:sloid:1201336;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;AT;34;Levis, Amberggasse;ch:1:sloid:1201330;INT SYS tripCountService;139035;;ch:1:sloid:1201330;exact_global_id;ch:1:sloid:1201330;exact_global_id;5;hit;5;hit;5;hit;5;hit
-FOREIGN;AT;35;Levis, Finanzamt;ch:1:sloid:1201332;INT SYS tripCountService;139035;;ch:1:sloid:1201332;exact_global_id;ch:1:sloid:1201332;exact_global_id;5;hit;4;hit;5;hit;4;hit
-FOREIGN;AT;36;Levis, Vorarlberger Mühle;ch:1:sloid:1201340;INT SYS tripCountService;139035;;ch:1:sloid:1201340;exact_global_id;ch:1:sloid:1201340;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;AT;37;Feldkirch, Schulzentrum;ch:1:sloid:1200756;INT SYS tripCountService;138326;;ch:1:sloid:1200756;exact_global_id;ch:1:sloid:1200756;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;38;Lustenau, Hagstr.;ch:1:sloid:1201432;INT SYS tripCountService;137919;;ch:1:sloid:1201432;exact_global_id;ch:1:sloid:1201432;exact_global_id;11;hit;11;hit;11;hit;5;hit
-FOREIGN;AT;39;Dornbirn, Klostergasse;ch:1:sloid:1200506;INT SYS tripCountService;136477;;ch:1:sloid:1200506;exact_global_id;ch:1:sloid:1200506;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;40;Köln Messe/Deutz Bf;de:05315:11901_Parent;INT SYS tripCountService;135195;;de:05315:11901_Parent;exact_global_id;;unresolved_or_absent;6;hit;;not_present;6;hit;;not_present
-FOREIGN;DE;41;Dortmund Hbf;de:05913:131;INT SYS tripCountService;134752;;de:05913:131;exact_global_id;8010053;unique_normalized_station_name_in_SYS;4;hit;;miss;4;hit;;miss
-FOREIGN;DE;42;München-Pasing;de:09162:10_G;INT SYS tripCountService;134103;;de:09162:10_G;exact_global_id;8020286;unique_normalized_station_name_in_SYS;6;hit;;miss;6;hit;;miss
-FOREIGN;DE;43;München, Hirschgarten;de:09162:31_Parent;INT SYS tripCountService;128866;;de:09162:31_Parent;exact_global_id;;unresolved_or_absent;11;hit;;not_present;11;hit;;not_present
-FOREIGN;DE;44;München, Hackerbrücke;de:09162:7;INT SYS tripCountService;128762;;de:09162:7;exact_global_id;8020550;unique_normalized_station_name_in_SYS;10;hit;;miss;10;hit;;miss
-FOREIGN;DE;45;München, Hauptbahnhof (U, Tram);de:09162:6;INT SYS tripCountService;128762;;de:09162:6;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;46;München, Isartor;de:09162:3;INT SYS tripCountService;128762;;de:09162:3;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;47;München, Karlsplatz (Stachus);de:09162:1;INT SYS tripCountService;128762;;de:09162:1;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;48;München, Marienplatz;de:09162:2_G;INT SYS tripCountService;128762;;de:09162:2_G;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;49;München, Rosenheimer Platz;de:09162:4;INT SYS tripCountService;128690;;de:09162:4;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;50;Lindau (D), ZUP-Anheggerstr.;ch:1:sloid:1102915;INT SYS tripCountService;125290;;ch:1:sloid:1102915;exact_global_id;ch:1:sloid:1102915;exact_global_id;13;hit;13;hit;13;hit;13;hit
-FOREIGN;DE;51;Hamburg-Altona;8001093;INT SYS tripCountService;124581;;8001093;exact_global_id;8001093;exact_global_id;3;hit;;miss;3;hit;;miss
-FOREIGN;DE;52;Villingen(Schwarzw);8014521;INT SYS tripCountService;123866;;8014521;exact_global_id;8014521;exact_global_id;7;hit;6;hit;7;hit;5;hit
-FOREIGN;DE;53;Konstanz Bodanplatz;ch:1:sloid:1101540;INT SYS tripCountService;122942;;ch:1:sloid:1101540;exact_global_id;ch:1:sloid:1101540;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;54;Feldkirch, Busplatz;ch:1:sloid:1200732;INT SYS tripCountService;122287;;ch:1:sloid:1200732;exact_global_id;ch:1:sloid:1200732;exact_global_id;12;hit;6;hit;12;hit;6;hit
-FOREIGN;FR;55;Saint-Julien, gare;ch:1:sloid:1401852;INT SYS tripCountService;120651;;ch:1:sloid:1401852;exact_global_id;ch:1:sloid:1401852;exact_global_id;10;hit;7;hit;10;hit;7;hit
-FOREIGN;LI;56;Vaduz, Post;ch:1:sloid:9985;INT SYS tripCountService;117882;;ch:1:sloid:9985;exact_global_id;ch:1:sloid:9985;exact_global_id;5;hit;3;hit;5;hit;3;hit
-FOREIGN;DE;57;Konstanz Schottenplatz;ch:1:sloid:1101611;INT SYS tripCountService;117854;;ch:1:sloid:1101611;exact_global_id;ch:1:sloid:1101611;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;LI;58;Bendern, Post;ch:1:sloid:9612;INT SYS tripCountService;116625;;ch:1:sloid:9612;exact_global_id;ch:1:sloid:9612;exact_global_id;6;hit;4;hit;6;hit;4;hit
-FOREIGN;AT;59;Dornbirn, Haselstauden Kirche;ch:1:sloid:1202801;INT SYS tripCountService;115692;;ch:1:sloid:1202801;exact_global_id;ch:1:sloid:1202801;exact_global_id;13;hit;13;hit;13;hit;13;hit
-FOREIGN;AT;60;Dornbirn, Kreuzgasse Ersatz;ch:1:sloid:1200499;INT SYS tripCountService;115641;;ch:1:sloid:1200499;exact_global_id;ch:1:sloid:1200499;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;61;Dornbirn, Pfarrheim Wallenmahd;ch:1:sloid:1200562;INT SYS tripCountService;113741;;ch:1:sloid:1200562;exact_global_id;ch:1:sloid:1200562;exact_global_id;12;hit;11;hit;12;hit;11;hit
-FOREIGN;DE;62;Konstanz, Wollmatingen Rathaus;ch:1:sloid:1102302;INT SYS tripCountService;112845;;ch:1:sloid:1102302;exact_global_id;ch:1:sloid:1102302;exact_global_id;12;hit;;miss;12;hit;;miss
-FOREIGN;DE;63;Frankfurt (Main) Konstablerwache;de:06412:510;INT SYS tripCountService;112536;;de:06412:510;exact_global_id;;unresolved_or_absent;18;hit;;not_present;18;hit;;not_present
-FOREIGN;DE;64;Frankfurt (Main) Hauptwache;de:06412:1;INT SYS tripCountService;112405;;de:06412:1;exact_global_id;;unresolved_or_absent;18;hit;;not_present;18;hit;;not_present
-FOREIGN;DE;65;Frankfurt (Main) Taunusanlage;de:06412:11_Parent;INT SYS tripCountService;112395;;de:06412:11_Parent;exact_global_id;;unresolved_or_absent;18;hit;;not_present;18;hit;;not_present
-FOREIGN;DE;66;Frankfurt (Main) Ostendstraße;de:06412:525_Parent;INT SYS tripCountService;111976;;de:06412:525_Parent;exact_global_id;;unresolved_or_absent;18;hit;;not_present;18;hit;;not_present
-FOREIGN;DE;67;Hannover Hbf;de:03241:31_Parent;INT SYS tripCountService;111614;;de:03241:31_Parent;exact_global_id;;unresolved_or_absent;3;hit;;not_present;2;hit;;not_present
-FOREIGN;AT;68;Rankweil, Marktplatz;ch:1:sloid:1201672;INT SYS tripCountService;111153;;ch:1:sloid:1201672;exact_global_id;ch:1:sloid:1201672;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;69;Essen Hbf;de:05113:9289;INT SYS tripCountService;110298;;de:05113:9289;exact_global_id;8010184;unique_normalized_station_name_in_SYS;2;hit;;miss;2;hit;;miss
-FOREIGN;AT;70;Tisis, Lorenz-Gehrmann-Strasse;ch:1:sloid:1201617;INT SYS tripCountService;109642;;ch:1:sloid:1201617;exact_global_id;ch:1:sloid:1201617;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;AT;71;Gisingen, Milchhof;ch:1:sloid:1200842;INT SYS tripCountService;107883;;ch:1:sloid:1200842;exact_global_id;ch:1:sloid:1200842;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;72;Waldshut, Busbahnhof;ch:1:sloid:1111135;INT SYS tripCountService;106571;;ch:1:sloid:1111135;exact_global_id;ch:1:sloid:1111135;exact_global_id;11;hit;11;hit;6;hit;6;hit
-FOREIGN;DE;73;Konstanz Schnetztor;ch:1:sloid:1101610;INT SYS tripCountService;106198;;ch:1:sloid:1101610;exact_global_id;ch:1:sloid:1101610;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;74;Bludenz, Bahnhof;ch:1:sloid:1200219;INT SYS tripCountService;105845;;ch:1:sloid:1200219;exact_global_id;ch:1:sloid:1200219;exact_global_id;6;hit;4;hit;6;hit;4;hit
-FOREIGN;AT;75;Wolfurt, Dorfzentrum;ch:1:sloid:1201826;INT SYS tripCountService;105296;;ch:1:sloid:1201826;exact_global_id;ch:1:sloid:1201826;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;76;Schruns;ch:1:sloid:1201305;INT SYS tripCountService;103965;;ch:1:sloid:1201305;exact_global_id;ch:1:sloid:1201305;exact_global_id;5;hit;4;hit;5;hit;5;hit
-FOREIGN;AT;77;Lustenau, Bahnhof;ch:1:sloid:1201430;INT SYS tripCountService;103824;;ch:1:sloid:1201430;exact_global_id;ch:1:sloid:1201430;exact_global_id;7;hit;5;hit;7;hit;5;hit
-FOREIGN;DE;78;Konstanz Bürgerbüro;ch:1:sloid:1101551;INT SYS tripCountService;103321;;ch:1:sloid:1101551;exact_global_id;ch:1:sloid:1101551;exact_global_id;11;hit;10;hit;11;hit;10;hit
-FOREIGN;AT;79;Wolfurt, Senderstrasse;ch:1:sloid:1201848;INT SYS tripCountService;102386;;ch:1:sloid:1201848;exact_global_id;ch:1:sloid:1201848;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;80;Weingarten, Charlottenplatz;ch:1:sloid:1103706;INT SYS tripCountService;101644;;ch:1:sloid:1103706;exact_global_id;ch:1:sloid:1103706;exact_global_id;13;hit;13;hit;13;hit;13;hit
-FOREIGN;AT;81;Wolfurt, K.-Doppelmayr-Strasse;ch:1:sloid:1201836;INT SYS tripCountService;101607;;ch:1:sloid:1201836;exact_global_id;ch:1:sloid:1201836;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;FR;82;Saint-Julien, centre;ch:1:sloid:1401233;INT SYS tripCountService;101597;;ch:1:sloid:1401233;exact_global_id;ch:1:sloid:1401233;exact_global_id;7;hit;7;hit;7;hit;7;hit
-FOREIGN;DE;83;Radolfzell, ZOB;ch:1:sloid:1101877;INT SYS tripCountService;101500;;ch:1:sloid:1101877;exact_global_id;ch:1:sloid:1101877;exact_global_id;13;hit;13;hit;5;hit;4;hit
-FOREIGN;DE;84;Stuttgart Hbf;8029034;INT SYS tripCountService;101041;;8029034;exact_global_id;8029034;exact_global_id;3;hit;3;hit;3;hit;3;hit
-FOREIGN;AT;85;Dornbirn, Messekreuzung;ch:1:sloid:1200528;INT SYS tripCountService;100225;;ch:1:sloid:1200528;exact_global_id;ch:1:sloid:1200528;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;86;Hamburg Dammtor;de:02000:8002548;INT SYS tripCountService;100104;;de:02000:8002548;exact_global_id;8001089;unique_normalized_station_name_in_SYS;3;hit;;miss;3;hit;;miss
-FOREIGN;AT;87;Dornbirn, Wasserwerk;ch:1:sloid:1200646;INT SYS tripCountService;98881;;ch:1:sloid:1200646;exact_global_id;ch:1:sloid:1200646;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;88;Lustenau, Gasthaus Engel;ch:1:sloid:1201460;INT SYS tripCountService;98533;;ch:1:sloid:1201460;exact_global_id;ch:1:sloid:1201460;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;89;Lustenau, VS Kirchdorf;ch:1:sloid:1201540;INT SYS tripCountService;98533;;ch:1:sloid:1201540;exact_global_id;ch:1:sloid:1201540;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;90;Bregenz, Ölrain;ch:1:sloid:1200256;INT SYS tripCountService;97699;;ch:1:sloid:1200256;exact_global_id;ch:1:sloid:1200256;exact_global_id;10;hit;5;hit;10;hit;5;hit
-FOREIGN;AT;91;Hohenems, Schlossplatz;ch:1:sloid:1201132;INT SYS tripCountService;97647;;ch:1:sloid:1201132;exact_global_id;ch:1:sloid:1201132;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;92;München, Laim;de:09162:9_G;INT SYS tripCountService;96666;;de:09162:9_G;exact_global_id;;unresolved_or_absent;8;hit;;not_present;8;hit;;not_present
-FOREIGN;DE;93;Berlin Südkreuz;8065971;INT SYS tripCountService;96421;;8065971;exact_global_id;8065971;exact_global_id;4;hit;;miss;4;hit;;miss
-FOREIGN;DE;94;Rheinfelden (D), Busbahnhof;ch:1:sloid:1104859;INT SYS tripCountService;96312;;ch:1:sloid:1104859;exact_global_id;ch:1:sloid:1104859;exact_global_id;18;hit;18;hit;18;hit;18;hit
-FOREIGN;DE;95;Überlingen, Busbahnhof;ch:1:sloid:1102158;INT SYS tripCountService;96167;;ch:1:sloid:1102158;exact_global_id;ch:1:sloid:1102158;exact_global_id;15;hit;14;hit;13;hit;13;hit
-FOREIGN;AT;96;Dornbirn, Zieglergasse;ch:1:sloid:1200662;INT SYS tripCountService;94810;;ch:1:sloid:1200662;exact_global_id;ch:1:sloid:1200662;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;97;Frankfurt(Main)Süd;8011065;INT SYS tripCountService;94382;;8011065;exact_global_id;8011065;exact_global_id;16;hit;;miss;16;hit;;miss
-FOREIGN;LI;98;Vaduz, Au;ch:1:sloid:74393;INT SYS tripCountService;94344;;ch:1:sloid:74393;exact_global_id;ch:1:sloid:74393;exact_global_id;4;hit;3;hit;4;hit;3;hit
-FOREIGN;FR;99;Basel EuroAirport, Cargo;ch:1:sloid:1401705;INT SYS tripCountService;93665;;ch:1:sloid:1401705;exact_global_id;ch:1:sloid:1401705;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;AT;100;Hohenems, Brucknerstrasse;ch:1:sloid:1201086;INT SYS tripCountService;93505;;ch:1:sloid:1201086;exact_global_id;ch:1:sloid:1201086;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;101;Hard, Brückenwaage;ch:1:sloid:1200996;INT SYS tripCountService;93177;;ch:1:sloid:1200996;exact_global_id;ch:1:sloid:1200996;exact_global_id;8;hit;7;hit;8;hit;7;hit
-FOREIGN;FR;102;Basel EuroAirport, Verwaltung;ch:1:sloid:1401706;INT SYS tripCountService;92911;;ch:1:sloid:1401706;exact_global_id;ch:1:sloid:1401706;exact_global_id;20;hit;8;hit;20;hit;8;hit
-FOREIGN;AT;103;Tisis, Landeskrankenhaus;ch:1:sloid:1201611;INT SYS tripCountService;92604;;ch:1:sloid:1201611;exact_global_id;ch:1:sloid:1201611;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;DE;104;Ulm Hbf;8029103;INT SYS tripCountService;91246;;8029103;exact_global_id;8029103;exact_global_id;2;hit;5;hit;2;hit;3;hit
-FOREIGN;DE;105;Ravensburg, Gymnasien;ch:1:sloid:1107728;INT SYS tripCountService;91151;;ch:1:sloid:1107728;exact_global_id;ch:1:sloid:1107728;exact_global_id;13;hit;13;hit;13;hit;13;hit
-FOREIGN;AT;106;Lustenau, Kirchplatz;ch:1:sloid:1201486;INT SYS tripCountService;90960;;ch:1:sloid:1201486;exact_global_id;ch:1:sloid:1201486;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;107;Nofels, Kirche;ch:1:sloid:1201612;INT SYS tripCountService;90431;;ch:1:sloid:1201612;exact_global_id;ch:1:sloid:1201612;exact_global_id;4;hit;3;hit;4;hit;3;hit
-FOREIGN;FR;108;Ferney, centre;ch:1:sloid:1401732;INT SYS tripCountService;90277;;ch:1:sloid:1401732;exact_global_id;ch:1:sloid:1401732;exact_global_id;6;hit;4;hit;6;hit;4;hit
-FOREIGN;AT;109;Dornbirn, Hatlerdorf Kirche;ch:1:sloid:1200458;INT SYS tripCountService;90183;;ch:1:sloid:1200458;exact_global_id;ch:1:sloid:1200458;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;110;Ravensburg, Frauentor;ch:1:sloid:1107721;INT SYS tripCountService;90027;;ch:1:sloid:1107721;exact_global_id;ch:1:sloid:1107721;exact_global_id;13;hit;13;hit;13;hit;13;hit
-FOREIGN;FR;111;Annemasse;8774549;INT SYS tripCountService;89954;;8774549;exact_global_id;8774549;exact_global_id;5;hit;3;hit;5;hit;3;hit
-FOREIGN;AT;112;Lustenau, Körnerstrasse;ch:1:sloid:1201490;INT SYS tripCountService;89732;;ch:1:sloid:1201490;exact_global_id;ch:1:sloid:1201490;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;113;Klaus in Vorarlberg;ch:1:sloid:1201228;INT SYS tripCountService;89615;;ch:1:sloid:1201228;exact_global_id;ch:1:sloid:1201228;exact_global_id;7;hit;3;hit;7;hit;3;hit
-FOREIGN;AT;114;Götzis, Zentrum;ch:1:sloid:1200988;INT SYS tripCountService;88883;;ch:1:sloid:1200988;exact_global_id;ch:1:sloid:1200988;exact_global_id;9;hit;9;hit;9;hit;9;hit
-FOREIGN;DE;115;Karlsruhe Hbf;8014228;INT SYS tripCountService;88078;;8014228;exact_global_id;8014228;exact_global_id;2;hit;3;hit;2;hit;3;hit
-FOREIGN;AT;116;Bregenz, Harder Brücke;ch:1:sloid:1200212;INT SYS tripCountService;88055;;ch:1:sloid:1200212;exact_global_id;ch:1:sloid:1200212;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;117;Bregenz, Wolfordstrasse;ch:1:sloid:1200308;INT SYS tripCountService;88055;;ch:1:sloid:1200308;exact_global_id;ch:1:sloid:1200308;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;118;Hard, Alma;ch:1:sloid:1200990;INT SYS tripCountService;88055;;ch:1:sloid:1200990;exact_global_id;ch:1:sloid:1200990;exact_global_id;7;hit;3;hit;7;hit;3;hit
-FOREIGN;AT;119;Altenstadt, Rebberggasse;ch:1:sloid:1200104;INT SYS tripCountService;87982;;ch:1:sloid:1200104;exact_global_id;ch:1:sloid:1200104;exact_global_id;13;hit;13;hit;13;hit;13;hit
-FOREIGN;LI;120;Eschen, Dorfplatz;ch:1:sloid:9613;INT SYS tripCountService;87223;;ch:1:sloid:9613;exact_global_id;ch:1:sloid:9613;exact_global_id;6;hit;9;hit;6;hit;9;hit
-FOREIGN;DE;121;München, Leuchtenbergring;de:09162:900;INT SYS tripCountService;86865;;de:09162:900;exact_global_id;;unresolved_or_absent;11;hit;;not_present;11;hit;;not_present
-FOREIGN;AT;122;Dornbirn, Treffpunkt a.d.Ach;ch:1:sloid:1200511;INT SYS tripCountService;86856;;ch:1:sloid:1200511;exact_global_id;ch:1:sloid:1200511;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;123;Dornbirn, Heinzenbeer;ch:1:sloid:1200462;INT SYS tripCountService;86707;;ch:1:sloid:1200462;exact_global_id;ch:1:sloid:1200462;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;124;Dornbirn, Schoren Bahnhof/ORF;ch:1:sloid:1200598;INT SYS tripCountService;86673;;ch:1:sloid:1200598;exact_global_id;ch:1:sloid:1200598;exact_global_id;14;hit;14;hit;14;hit;14;hit
-FOREIGN;DE;125;Lindau-Reutin, Bahnhof;ch:1:sloid:1100896;INT SYS tripCountService;86662;;ch:1:sloid:1100896;exact_global_id;ch:1:sloid:1100896;exact_global_id;10;hit;9;hit;10;hit;8;hit
-FOREIGN;DE;126;Leipzig Hbf;8023179;INT SYS tripCountService;86150;;8023179;exact_global_id;8023179;exact_global_id;3;hit;;miss;3;hit;;miss
-FOREIGN;LI;127;Vaduz, Städtle;ch:1:sloid:81000;INT SYS tripCountService;85772;;ch:1:sloid:81000;exact_global_id;ch:1:sloid:81000;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;AT;128;Hohenems, Jakob-Hannibal-Str.;ch:1:sloid:1201106;INT SYS tripCountService;85727;;ch:1:sloid:1201106;exact_global_id;ch:1:sloid:1201106;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;FR;129;Saint-Genis, Porte de France;ch:1:sloid:1402572;INT SYS tripCountService;85681;;ch:1:sloid:1402572;exact_global_id;ch:1:sloid:1402572;exact_global_id;14;hit;14;hit;14;hit;14;hit
-FOREIGN;FR;130;Saint-Genis, Lion;ch:1:sloid:1401791;INT SYS tripCountService;84915;;ch:1:sloid:1401791;exact_global_id;ch:1:sloid:1401791;exact_global_id;8;hit;7;hit;8;hit;7;hit
-FOREIGN;DE;131;Singen (Hohentwiel);8014558;INT SYS tripCountService;84747;;8014558;exact_global_id;8014558;exact_global_id;2;hit;2;hit;2;hit;2;hit
-FOREIGN;LI;132;Vaduz, Spital;ch:1:sloid:74392;INT SYS tripCountService;84699;;ch:1:sloid:74392;exact_global_id;ch:1:sloid:74392;exact_global_id;13;hit;13;hit;5;hit;5;hit
-FOREIGN;AT;133;Bregenz, Unter der Riedenburg;ch:1:sloid:1200298;INT SYS tripCountService;84601;;ch:1:sloid:1200298;exact_global_id;ch:1:sloid:1200298;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;FR;134;Ferney, Poterie (F);ch:1:sloid:1401736;INT SYS tripCountService;84260;;ch:1:sloid:1401736;exact_global_id;ch:1:sloid:1401736;exact_global_id;9;hit;9;hit;9;hit;9;hit
-FOREIGN;DE;135;Frankfurt(Main)West;de:06412:1204_Parent;INT SYS tripCountService;84051;;de:06412:1204_Parent;exact_global_id;8011124;unique_normalized_station_name_in_SYS;16;hit;;miss;16;hit;;miss
-FOREIGN;AT;136;Lauterach, Rathaus;ch:1:sloid:1202796;INT SYS tripCountService;83963;;ch:1:sloid:1202796;exact_global_id;ch:1:sloid:1202796;exact_global_id;7;hit;5;hit;7;hit;5;hit
-FOREIGN;AT;137;Lustenau, Lustenauer Hof;ch:1:sloid:1201466;INT SYS tripCountService;83821;;ch:1:sloid:1201466;exact_global_id;ch:1:sloid:1201466;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;138;Lech, Dorfhus;ch:1:sloid:1200907;INT SYS tripCountService;83794;;ch:1:sloid:1200907;exact_global_id;ch:1:sloid:1200907;exact_global_id;4;hit;3;hit;4;hit;3;hit
-FOREIGN;AT;139;Dornbirn, Messeplatz;ch:1:sloid:1200532;INT SYS tripCountService;83467;;ch:1:sloid:1200532;exact_global_id;ch:1:sloid:1200532;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;140;Brederis, Krönele;ch:1:sloid:1200162;INT SYS tripCountService;83225;;ch:1:sloid:1200162;exact_global_id;ch:1:sloid:1200162;exact_global_id;6;hit;4;hit;6;hit;4;hit
-FOREIGN;AT;141;Tisis, Prosswaldenweg;ch:1:sloid:1201621;INT SYS tripCountService;83218;;ch:1:sloid:1201621;exact_global_id;ch:1:sloid:1201621;exact_global_id;8;hit;8;hit;8;hit;8;hit
-FOREIGN;AT;142;Dornbirn, Mähdergasse;ch:1:sloid:1200526;INT SYS tripCountService;83149;;ch:1:sloid:1200526;exact_global_id;ch:1:sloid:1200526;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;143;Duisburg Hbf;de:05112:16032_G;INT SYS tripCountService;83142;;de:05112:16032_G;exact_global_id;8010316;unique_normalized_station_name_in_SYS;2;hit;;miss;2;hit;;miss
-FOREIGN;DE;144;Tettnang, Bärenplatz;ch:1:sloid:1103354;INT SYS tripCountService;82776;;ch:1:sloid:1103354;exact_global_id;ch:1:sloid:1103354;exact_global_id;11;hit;12;hit;11;hit;12;hit
-FOREIGN;AT;145;Dornbirn, Kaufmännen;ch:1:sloid:1200484;INT SYS tripCountService;82721;;ch:1:sloid:1200484;exact_global_id;ch:1:sloid:1200484;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;146;Dornbirn, Kirche Schoren;ch:1:sloid:1200502;INT SYS tripCountService;82721;;ch:1:sloid:1200502;exact_global_id;ch:1:sloid:1200502;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;147;Dornbirn, Rossmähder;ch:1:sloid:1200578;INT SYS tripCountService;82721;;ch:1:sloid:1200578;exact_global_id;ch:1:sloid:1200578;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;148;Götzis, Schulgasse;ch:1:sloid:1200970;INT SYS tripCountService;82708;;ch:1:sloid:1200970;exact_global_id;ch:1:sloid:1200970;exact_global_id;9;hit;9;hit;9;hit;9;hit
-FOREIGN;FR;149;Saint-Julien, douane;ch:1:sloid:1401004;INT SYS tripCountService;82183;;ch:1:sloid:1401004;exact_global_id;ch:1:sloid:1401004;exact_global_id;8;hit;15;hit;8;hit;15;hit
-FOREIGN;DE;150;Konstanz Friedhof;ch:1:sloid:1101565;INT SYS tripCountService;81904;;ch:1:sloid:1101565;exact_global_id;ch:1:sloid:1101565;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;151;Gisingen, Sebastianplatz;ch:1:sloid:1200862;INT SYS tripCountService;81786;;ch:1:sloid:1200862;exact_global_id;ch:1:sloid:1200862;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;152;Lustenau, Staldenstrasse;ch:1:sloid:1201534;INT SYS tripCountService;81725;;ch:1:sloid:1201534;exact_global_id;ch:1:sloid:1201534;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;153;Lech, Rüfiplatz;ch:1:sloid:1200909;INT SYS tripCountService;81661;;ch:1:sloid:1200909;exact_global_id;ch:1:sloid:1200909;exact_global_id;7;hit;7;hit;7;hit;7;hit
-FOREIGN;AT;154;Lustenau, Feldrast;ch:1:sloid:1201442;INT SYS tripCountService;81086;;ch:1:sloid:1201442;exact_global_id;ch:1:sloid:1201442;exact_global_id;7;hit;11;hit;7;hit;11;hit
-FOREIGN;AT;155;Dornbirn, Köblern;ch:1:sloid:1200512;INT SYS tripCountService;80903;;ch:1:sloid:1200512;exact_global_id;ch:1:sloid:1200512;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;156;Ravensburg, Klinikum West;ch:1:sloid:1107732;INT SYS tripCountService;80590;;ch:1:sloid:1107732;exact_global_id;ch:1:sloid:1107732;exact_global_id;18;hit;13;hit;14;hit;5;hit
-FOREIGN;AT;157;Wolfurt, Rathaus-Cubus;ch:1:sloid:1201842;INT SYS tripCountService;79876;;ch:1:sloid:1201842;exact_global_id;ch:1:sloid:1201842;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;158;Stockach (KN), Busbahnhof;ch:1:sloid:1102088;INT SYS tripCountService;79731;;ch:1:sloid:1102088;exact_global_id;ch:1:sloid:1102088;exact_global_id;11;hit;16;hit;11;hit;11;hit
-FOREIGN;DE;159;Hamburg, Berliner Tor;de:02000:10952_Parent;INT SYS tripCountService;79572;;de:02000:10952_Parent;exact_global_id;;unresolved_or_absent;11;hit;;not_present;11;hit;;not_present
-FOREIGN;LI;160;Ruggell, Rathaus;ch:1:sloid:9623;INT SYS tripCountService;79477;;ch:1:sloid:9623;exact_global_id;ch:1:sloid:9623;exact_global_id;10;hit;3;hit;10;hit;3;hit
-FOREIGN;AT;161;Wolfurt, Mähdle;ch:1:sloid:1201840;INT SYS tripCountService;79178;;ch:1:sloid:1201840;exact_global_id;ch:1:sloid:1201840;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;162;Mannheim Hbf;8014008;INT SYS tripCountService;79089;;8014008;exact_global_id;8014008;exact_global_id;3;hit;5;hit;3;hit;4;hit
-FOREIGN;DE;163;Konstanz Bismarcksteig;ch:1:sloid:1101537;INT SYS tripCountService;78824;;ch:1:sloid:1101537;exact_global_id;ch:1:sloid:1101537;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;164;Grenzach Sparkasse;ch:1:sloid:1104782;INT SYS tripCountService;78739;;ch:1:sloid:1104782;exact_global_id;ch:1:sloid:1104782;exact_global_id;8;hit;10;hit;8;hit;10;hit
-FOREIGN;AT;165;Dornbirn, Höchsterstrasse;ch:1:sloid:1200464;INT SYS tripCountService;78643;;ch:1:sloid:1200464;exact_global_id;ch:1:sloid:1200464;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;166;Dornbirn, Krankenhaus;ch:1:sloid:1200516;INT SYS tripCountService;78460;;ch:1:sloid:1200516;exact_global_id;ch:1:sloid:1200516;exact_global_id;11;hit;12;hit;11;hit;12;hit
-FOREIGN;AT;167;Hohenems, Nibelungenstrasse;ch:1:sloid:1201112;INT SYS tripCountService;78445;;ch:1:sloid:1201112;exact_global_id;ch:1:sloid:1201112;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;DE;168;Konstanz-Wollmatingen, Bahnhof;ch:1:sloid:1101632;INT SYS tripCountService;78065;;ch:1:sloid:1101632;exact_global_id;ch:1:sloid:1101632;exact_global_id;11;hit;10;hit;11;hit;11;hit
-FOREIGN;DE;169;Singen Rielasinger Straße;ch:1:sloid:1102025;INT SYS tripCountService;77463;;ch:1:sloid:1102025;exact_global_id;ch:1:sloid:1102025;exact_global_id;9;hit;9;hit;9;hit;9;hit
-FOREIGN;AT;170;Röthis, Rössle;ch:1:sloid:1201710;INT SYS tripCountService;77183;;ch:1:sloid:1201710;exact_global_id;ch:1:sloid:1201710;exact_global_id;5;hit;3;hit;5;hit;3;hit
-FOREIGN;FR;171;Ferney, mairie;ch:1:sloid:1400679;INT SYS tripCountService;76878;;ch:1:sloid:1400679;exact_global_id;ch:1:sloid:1400679;exact_global_id;6;hit;4;hit;6;hit;4;hit
-FOREIGN;DE;172;Augsburg Hbf;8002140;INT SYS tripCountService;76436;;8002140;exact_global_id;8002140;exact_global_id;2;hit;4;hit;2;hit;3;hit
-FOREIGN;AT;173;Dornbirn, Bleichestrasse;ch:1:sloid:1200378;INT SYS tripCountService;76179;;ch:1:sloid:1200378;exact_global_id;ch:1:sloid:1200378;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;174;Dornbirn, Wallenmahd;ch:1:sloid:1200644;INT SYS tripCountService;76179;;ch:1:sloid:1200644;exact_global_id;ch:1:sloid:1200644;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;175;Freiburg(Breisgau) Hbf;8014350;INT SYS tripCountService;75749;;8014350;exact_global_id;8014350;exact_global_id;3;hit;6;hit;3;hit;6;hit
-FOREIGN;AT;176;Lauterach, Bahnhof;ch:1:sloid:1201296;INT SYS tripCountService;75641;;ch:1:sloid:1201296;exact_global_id;ch:1:sloid:1201296;exact_global_id;7;hit;5;hit;7;hit;5;hit
-FOREIGN;AT;177;Lauterach, Karl-Höll-Strasse;ch:1:sloid:1201308;INT SYS tripCountService;75641;;ch:1:sloid:1201308;exact_global_id;ch:1:sloid:1201308;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;178;Lauterach, Lerchenpark;ch:1:sloid:1201314;INT SYS tripCountService;75641;;ch:1:sloid:1201314;exact_global_id;ch:1:sloid:1201314;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;179;Grenzach-Wyhlen, Wyhlen Hebelschule;ch:1:sloid:1104950;INT SYS tripCountService;75468;;ch:1:sloid:1104950;exact_global_id;ch:1:sloid:1104950;exact_global_id;10;hit;;miss;10;hit;30;hit
-FOREIGN;DE;180;Konstanz Taborweg;ch:1:sloid:1101625;INT SYS tripCountService;75464;;ch:1:sloid:1101625;exact_global_id;ch:1:sloid:1101625;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;181;Wolfurt, Rickenbach;ch:1:sloid:1201844;INT SYS tripCountService;74550;;ch:1:sloid:1201844;exact_global_id;ch:1:sloid:1201844;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;182;Konstanz Fürstenberg;ch:1:sloid:1101568;INT SYS tripCountService;74297;;ch:1:sloid:1101568;exact_global_id;ch:1:sloid:1101568;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;AT;183;Frastanz, Bahnhof;ch:1:sloid:1202803;INT SYS tripCountService;73686;;ch:1:sloid:1202803;exact_global_id;ch:1:sloid:1202803;exact_global_id;6;hit;5;hit;6;hit;5;hit
-FOREIGN;DE;184;Konstanz Tannenhof;ch:1:sloid:1101626;INT SYS tripCountService;73450;;ch:1:sloid:1101626;exact_global_id;ch:1:sloid:1101626;exact_global_id;10;hit;10;hit;10;hit;10;hit
-FOREIGN;DE;185;Hamburg, Jungfernstieg;de:02000:11950_Parent;INT SYS tripCountService;73041;;de:02000:11950_Parent;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;186;Hamburg, Königstraße;de:02000:80952;INT SYS tripCountService;73041;;de:02000:80952;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;187;Hamburg, Landungsbrücken;de:02000:80950_Parent;INT SYS tripCountService;73041;;de:02000:80950_Parent;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;188;Hamburg, Reeperbahn;de:02000:80951;INT SYS tripCountService;73041;;de:02000:80951;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;DE;189;Hamburg, Stadthausbrücke;de:02000:11952;INT SYS tripCountService;73041;;de:02000:11952;exact_global_id;;unresolved_or_absent;11;hit;;not_present;11;hit;;not_present
-FOREIGN;AT;190;Lustenau, Sägerstrasse;ch:1:sloid:1201520;INT SYS tripCountService;72438;;ch:1:sloid:1201520;exact_global_id;ch:1:sloid:1201520;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;AT;191;Rankweil, Konkordiaplatz;ch:1:sloid:1201656;INT SYS tripCountService;72371;;ch:1:sloid:1201656;exact_global_id;ch:1:sloid:1201656;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;AT;192;Hörbranz Gemeindeamt;ch:1:sloid:1201174;INT SYS tripCountService;72275;;ch:1:sloid:1201174;exact_global_id;ch:1:sloid:1201174;exact_global_id;8;hit;10;hit;8;hit;10;hit
-FOREIGN;FR;193;St-Louis, Place Mermoz;ch:1:sloid:1401504;INT SYS tripCountService;72236;;ch:1:sloid:1401504;exact_global_id;ch:1:sloid:1401504;exact_global_id;11;hit;11;hit;11;hit;11;hit
-FOREIGN;FR;194;Saint-Julien, Hutins;ch:1:sloid:1401797;INT SYS tripCountService;72035;;ch:1:sloid:1401797;exact_global_id;ch:1:sloid:1401797;exact_global_id;15;hit;15;hit;15;hit;15;hit
-FOREIGN;DE;195;Hamburg, Neugraben;de:02000:41951;INT SYS tripCountService;71719;;de:02000:41951;exact_global_id;;unresolved_or_absent;10;hit;;not_present;10;hit;;not_present
-FOREIGN;FR;196;Annemasse, Place Deffaugt;ch:1:sloid:1402658;INT SYS tripCountService;71704;;ch:1:sloid:1402658;exact_global_id;ch:1:sloid:1402658;exact_global_id;12;hit;12;hit;12;hit;12;hit
-FOREIGN;DE;197;Bremen Hbf;de:04011:13927_Parent;INT SYS tripCountService;71675;;de:04011:13927_Parent;exact_global_id;8013751;unique_normalized_station_name_in_SYS;2;hit;;miss;2;hit;;miss
-FOREIGN;DE;198;Berlin Ostkreuz;de:11000:900120003;INT SYS tripCountService;71664;;de:11000:900120003;exact_global_id;;unresolved_or_absent;8;hit;;not_present;8;hit;;not_present
-FOREIGN;DE;199;Engen (Hg), Bahnhof;ch:1:sloid:1101371;INT SYS tripCountService;71342;;ch:1:sloid:1101371;exact_global_id;ch:1:sloid:1101371;exact_global_id;3;hit;8;hit;3;hit;8;hit
-FOREIGN;AT;200;Weiler, Dorfmitte;ch:1:sloid:1201808;INT SYS tripCountService;70825;;ch:1:sloid:1201808;exact_global_id;ch:1:sloid:1201808;exact_global_id;9;hit;9;hit;9;hit;9;hit
+﻿Land;Gruppe;Haltestelle;Global-ID;DEV DE Zeichen;DEV DE Status;TEST DE Zeichen;TEST DE Status;INT DE Zeichen;INT DE Status;INT vorher DE Zeichen;INT vorher DE Status;PROD DE Zeichen;PROD DE Status;DEV EN Zeichen;DEV EN Status;TEST EN Zeichen;TEST EN Status;INT EN Zeichen;INT EN Status;INT vorher EN Zeichen;INT vorher EN Status;PROD EN Zeichen;PROD EN Status;DEV Relevanz;TEST Relevanz;INT Relevanz;INT vorher Relevanz;PROD Relevanz
+CH;CH;Zürich HB;ch:1:sloid:3000;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;1000;1000;1000;1000;
+CH;CH;Bern;ch:1:sloid:7000;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;1000;1000;1000;1000;
+CH;CH;Luzern;ch:1:sloid:5000;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;644;644;644;644;
+CH;CH;Basel SBB;ch:1:sloid:10;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;636;636;636;636;
+CH;CH;Winterthur;ch:1:sloid:6000;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;636;636;636;636;
+CH;CH;Lausanne;ch:1:sloid:1120;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;626;626;626;626;
+CH;CH;Zürich Oerlikon;ch:1:sloid:3006;1;hit;1;hit;1;hit;1;hit;8;hit;1;hit;1;hit;1;hit;1;hit;8;hit;606;606;606;606;
+CH;CH;Genève;ch:1:sloid:1008;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;601;601;601;601;
+CH;CH;Olten;ch:1:sloid:218;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;598;598;598;598;
+CH;CH;Zürich Stadelhofen;ch:1:sloid:3003;1;hit;1;hit;1;hit;1;hit;9;hit;1;hit;1;hit;1;hit;1;hit;10;hit;586;586;586;586;
+CH;CH;Zürich Flughafen;ch:1:sloid:3016;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;541;541;541;541;
+CH;CH;Zürich Hardbrücke;ch:1:sloid:3020;2;hit;2;hit;2;hit;2;hit;10;hit;2;hit;2;hit;2;hit;2;hit;10;hit;540;540;540;540;
+CH;CH;Biel/Bienne;ch:1:sloid:4300;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;530;530;530;530;
+CH;CH;Renens VD;ch:1:sloid:1118;1;hit;1;hit;1;hit;1;hit;4;hit;1;hit;1;hit;1;hit;1;hit;4;hit;527;527;527;527;
+CH;CH;St. Gallen;ch:1:sloid:6302;2;hit;2;hit;2;hit;1;hit;5;hit;2;hit;2;hit;2;hit;1;hit;5;hit;526;526;526;526;
+CH;CH;Zug;ch:1:sloid:2204;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;514;514;514;514;
+CH;CH;Zürich Altstetten;ch:1:sloid:3001;8;hit;8;hit;8;hit;8;hit;9;hit;8;hit;8;hit;8;hit;8;hit;9;hit;510;510;510;510;
+CH;CH;Aarau;ch:1:sloid:2113;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;509;509;509;509;
+CH;CH;Baden;ch:1:sloid:3504;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;492;492;492;492;
+CH;CH;Thun;ch:1:sloid:7100;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;489;489;489;489;
+CH;CH;Lugano;ch:1:sloid:5300;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;488;488;488;488;
+CH;CH;Fribourg/Freiburg;ch:1:sloid:4100;2;hit;1;hit;1;hit;1;hit;10;hit;2;hit;1;hit;1;hit;1;hit;10;hit;483;483;483;483;
+CH;CH;Chur;ch:1:sloid:9000;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;480;480;480;480;
+CH;CH;Neuchâtel;ch:1:sloid:4221;1;hit;1;hit;1;hit;1;hit;4;hit;1;hit;1;hit;1;hit;1;hit;4;hit;479;479;479;479;
+CH;CH;Lenzburg;ch:1:sloid:2119;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;473;473;473;473;
+CH;CH;Vevey;ch:1:sloid:1200;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;473;473;473;473;
+CH;CH;Visp;ch:1:sloid:1605;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;470;470;470;470;
+CH;CH;Wetzikon ZH;ch:1:sloid:3123;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;468;468;468;468;
+CH;CH;Uster;ch:1:sloid:3125;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;467;467;467;467;
+CH;CH;Rapperswil SG;ch:1:sloid:3110;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;466;466;466;466;
+CH;CH;Stettbach;ch:1:sloid:3147;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;466;466;466;466;
+CH;CH;Schaffhausen;ch:1:sloid:3424;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;465;465;465;465;
+CH;CH;Brugg AG;ch:1:sloid:309;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;458;458;458;458;
+CH;CH;Brig;ch:1:sloid:1609;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;452;452;452;452;
+CH;CH;Dietikon;ch:1:sloid:3508;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;452;452;452;452;
+CH;CH;Bellinzona;ch:1:sloid:5213;1;hit;1;hit;1;hit;1;hit;4;hit;1;hit;1;hit;1;hit;1;hit;4;hit;1000;1000;1000;1000;
+CH;CH;Arth-Goldau;ch:1:sloid:5004;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;448;448;448;448;
+CH;CH;Montreux;ch:1:sloid:1300;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;446;446;446;446;
+CH;CH;Nyon;ch:1:sloid:1030;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;445;445;445;445;
+CH;CH;Yverdon-les-Bains;ch:1:sloid:4200;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;445;445;445;445;
+CH;CH;Landquart;ch:1:sloid:9002;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;444;444;444;444;
+CH;CH;Spiez;ch:1:sloid:7483;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;442;442;442;442;
+CH;CH;Wädenswil;ch:1:sloid:3206;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;442;442;442;442;
+CH;CH;Wil SG;ch:1:sloid:6206;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;441;441;441;441;
+CH;CH;Interlaken Ost;ch:1:sloid:7492;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;1000;1000;1000;1000;
+CH;CH;Thalwil;ch:1:sloid:3202;1;hit;2;hit;2;hit;2;hit;3;hit;1;hit;2;hit;2;hit;2;hit;3;hit;439;439;439;439;
+CH;CH;Morges;ch:1:sloid:1037;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;438;438;438;438;
+CH;CH;Effretikon;ch:1:sloid:3305;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;438;438;438;438;
+CH;CH;Pfäffikon SZ;ch:1:sloid:3209;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;435;435;435;435;
+CH;CH;Weinfelden;ch:1:sloid:6105;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;434;434;434;434;
+CH;CH;Liestal;ch:1:sloid:23;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;433;433;433;433;
+CH;CH;Burgdorf;ch:1:sloid:8005;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;432;432;432;432;
+CH;CH;Sargans;ch:1:sloid:9411;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;432;432;432;432;
+CH;CH;Genève-Aéroport;ch:1:sloid:1026;2;hit;2;hit;2;hit;2;hit;9;hit;2;hit;2;hit;2;hit;2;hit;9;hit;432;432;432;432;
+CH;CH;Bülach;ch:1:sloid:3400;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;430;430;430;430;
+CH;CH;Solothurn;ch:1:sloid:207;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;430;430;430;430;
+CH;CH;Rotkreuz;ch:1:sloid:2202;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;429;429;429;429;
+CH;CH;Zürich Enge;ch:1:sloid:3010;8;hit;8;hit;8;hit;8;hit;2;hit;8;hit;8;hit;8;hit;8;hit;2;hit;429;429;429;429;
+CH;CH;Bern Wankdorf;ch:1:sloid:16161;1;hit;1;hit;1;hit;1;hit;6;hit;1;hit;1;hit;1;hit;1;hit;6;hit;950;950;950;950;
+CH;CH;Sion;ch:1:sloid:1506;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;425;425;425;425;
+CH;CH;Sursee;ch:1:sloid:2007;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;421;421;421;421;
+CH;CH;Wallisellen;ch:1:sloid:3129;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;420;420;420;420;
+CH;CH;Schlieren;ch:1:sloid:3509;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;418;418;418;418;
+CH;CH;Zürich Wiedikon;ch:1:sloid:3011;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;418;418;418;418;
+CH;CH;Martigny;ch:1:sloid:1500;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;415;415;415;415;
+CH;CH;Ziegelbrücke;ch:1:sloid:3225;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;414;414;414;414;
+CH;CH;Rüti ZH;ch:1:sloid:3121;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;414;414;414;414;
+CH;CH;Zermatt;ch:1:sloid:1689;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;414;414;414;414;
+CH;CH;Romanshorn;ch:1:sloid:6121;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;413;413;413;413;
+CH;CH;Aigle;ch:1:sloid:1400;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;412;412;412;412;
+CH;CH;Locarno;ch:1:sloid:5400;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;408;408;408;408;
+CH;CH;Frauenfeld;ch:1:sloid:6100;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;407;407;407;407;
+CH;CH;Langenthal;ch:1:sloid:8100;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;407;407;407;407;
+CH;CH;La Chaux-de-Fonds;ch:1:sloid:4314;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;405;405;405;405;
+CH;CH;Schwerzenbach ZH;ch:1:sloid:3127;2;hit;2;hit;2;hit;2;hit;6;hit;2;hit;2;hit;2;hit;2;hit;6;hit;405;405;405;405;
+CH;CH;Zofingen;ch:1:sloid:2001;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;405;405;405;405;
+CH;CH;Lyss;ch:1:sloid:4414;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;404;404;404;404;
+CH;CH;Genève-Eaux-Vives;ch:1:sloid:16273;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;404;404;404;404;
+CH;CH;Mendrisio;ch:1:sloid:5305;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;402;402;402;402;
+CH;CH;Lancy-Bachet;ch:1:sloid:17142;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;401;401;401;401;
+CH;CH;Horgen;ch:1:sloid:3204;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;400;400;400;400;
+CH;CH;Baar;ch:1:sloid:2206;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;400;400;400;400;
+CH;CH;Chiasso;ch:1:sloid:5307;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;400;400;400;400;
+CH;CH;Rheinfelden;ch:1:sloid:301;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;399;399;399;399;
+CH;CH;Lancy-Pont-Rouge;ch:1:sloid:16155;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;397;397;397;397;
+CH;CH;Pratteln;ch:1:sloid:21;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;397;397;397;397;
+CH;CH;Dübendorf;ch:1:sloid:3128;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;396;396;396;396;
+CH;CH;Wattwil;ch:1:sloid:6200;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;395;395;395;395;
+CH;CH;Dietlikon;ch:1:sloid:3306;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;395;395;395;395;
+CH;CH;Meilen;ch:1:sloid:3104;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;395;395;395;395;
+CH;CH;Aesch BL;ch:1:sloid:117;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;395;395;395;395;
+CH;CH;Delémont;ch:1:sloid:109;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;392;392;392;392;
+CH;CH;Gossau SG;ch:1:sloid:6210;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;392;392;392;392;
+CH;CH;Sissach;ch:1:sloid:26;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;392;392;392;392;
+CH;CH;Coppet;ch:1:sloid:1023;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;391;391;391;391;
+CH;CH;Konolfingen;ch:1:sloid:8202;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;391;391;391;391;
+CH;CH;Kreuzlingen;ch:1:sloid:6131;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;2;hit;2;hit;1;hit;3;hit;390;390;390;390;
+CH;CH;Sierre/Siders;ch:1:sloid:1509;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;390;390;390;390;
+CH;CH;Genève-Champel;ch:1:sloid:16272;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;390;390;390;390;
+CH;CH;Gland;ch:1:sloid:1031;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;390;390;390;390;
+CH;CH;Glattbrugg;ch:1:sloid:3310;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;390;390;390;390;
+CH;CH;Oberglatt ZH;ch:1:sloid:3312;1;hit;1;hit;1;hit;1;hit;5;hit;1;hit;1;hit;1;hit;1;hit;5;hit;390;390;390;390;
+CH;CH;Affoltern am Albis;ch:1:sloid:2224;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;389;389;389;389;
+CH;CH;Regensdorf-Watt;ch:1:sloid:3526;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;389;389;389;389;
+CH;CH;Rorschach;ch:1:sloid:6311;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;389;389;389;389;
+CH;CH;Stans;ch:1:sloid:8391;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;388;388;388;388;
+CH;CH;Bern Europaplatz;ch:1:sloid:4108;2;hit;2;hit;2;hit;2;hit;7;hit;2;hit;2;hit;2;hit;2;hit;7;hit;900;900;900;900;
+CH;CH;Chêne-Bourg;ch:1:sloid:16274;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;387;387;387;387;
+CH;CH;St-Maurice;ch:1:sloid:1403;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;387;387;387;387;
+CH;CH;Uznach;ch:1:sloid:3116;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;387;387;387;387;
+CH;CH;Prilly-Malley;ch:1:sloid:18452;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;387;387;387;387;
+CH;CH;Turgi;ch:1:sloid:3503;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;387;387;387;387;
+CH;CH;Täsch;ch:1:sloid:1688;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;387;387;387;387;
+CH;CH;Interlaken West;ch:1:sloid:7493;1;hit;1;hit;1;hit;1;hit;4;hit;1;hit;1;hit;1;hit;1;hit;4;hit;1000;1000;1000;1000;
+CH;CH;Payerne;ch:1:sloid:4134;2;hit;2;hit;2;hit;1;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;385;385;385;385;
+CH;CH;Münsingen;ch:1:sloid:7006;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;385;385;385;385;
+CH;CH;Palézieux;ch:1:sloid:4014;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;384;384;384;384;
+CH;CH;Laufen;ch:1:sloid:113;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;383;383;383;383;
+CH;CH;Wohlen AG;ch:1:sloid:2213;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;382;382;382;382;
+CH;CH;Bussigny;ch:1:sloid:1117;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;382;382;382;382;
+CH;CH;Zürich Wollishofen;ch:1:sloid:3009;8;hit;8;hit;8;hit;8;hit;9;hit;8;hit;8;hit;8;hit;8;hit;9;hit;381;381;381;381;
+CH;CH;Cham;ch:1:sloid:2203;1;hit;1;hit;1;hit;1;hit;3;hit;1;hit;1;hit;1;hit;1;hit;3;hit;380;380;380;380;
+CH;CH;Jona;ch:1:sloid:3120;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;380;380;380;380;
+CH;CH;Muttenz;ch:1:sloid:20;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;380;380;380;380;
+CH;CH;St. Moritz;ch:1:sloid:9253;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;380;380;380;380;
+CH;CH;Emmenbrücke;ch:1:sloid:2021;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;380;380;380;380;
+CH;CH;Bassersdorf;ch:1:sloid:3307;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;379;379;379;379;
+CH;CH;Herisau;ch:1:sloid:6290;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;379;379;379;379;
+CH;CH;Küsnacht ZH;ch:1:sloid:3101;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;379;379;379;379;
+CH;CH;Pfäffikon ZH;ch:1:sloid:3301;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;379;379;379;379;
+CH;CH;Giubiasco;ch:1:sloid:5214;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;379;379;379;379;
+CH;CH;Stäfa;ch:1:sloid:3107;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;379;379;379;379;
+CH;CH;Romont FR;ch:1:sloid:4023;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;379;379;379;379;
+CH;CH;Buchs SG;ch:1:sloid:9404;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;378;378;378;378;
+CH;CH;Bubikon;ch:1:sloid:3122;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;378;378;378;378;
+CH;CH;Uzwil;ch:1:sloid:6208;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;377;377;377;377;
+CH;CH;Kloten;ch:1:sloid:3308;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;377;377;377;377;
+CH;CH;Richterswil;ch:1:sloid:3207;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;377;377;377;377;
+CH;CH;Belp;ch:1:sloid:7076;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;375;375;375;375;
+CH;CH;Männedorf;ch:1:sloid:3106;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;375;375;375;375;
+CH;CH;Oensingen;ch:1:sloid:212;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;375;375;375;375;
+CH;CH;Killwangen-Spreitenbach;ch:1:sloid:3506;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;375;375;375;375;
+CH;CH;Langnau i.E.;ch:1:sloid:8207;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;374;374;374;374;
+CH;CH;Wettingen;ch:1:sloid:3505;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;374;374;374;374;
+CH;CH;Nänikon-Greifensee;ch:1:sloid:3126;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;374;374;374;374;
+CH;CH;Allaman;ch:1:sloid:1035;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;373;373;373;373;
+CH;CH;Uetikon;ch:1:sloid:3105;1;hit;1;hit;1;hit;1;hit;2;hit;1;hit;1;hit;1;hit;1;hit;2;hit;373;373;373;373;
+CH;CH;Rümlang;ch:1:sloid:3311;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;373;373;373;373;
+CH;CH;Birmensdorf ZH;ch:1:sloid:2221;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;372;372;372;372;
+CH;CH;Frick;ch:1:sloid:305;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;372;372;372;372;
+CH;CH;Grenchen Süd;ch:1:sloid:202;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;372;372;372;372;
+CH;CH;Zweisimmen;ch:1:sloid:7290;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;372;372;372;372;
+CH;CH;Gelterkinden;ch:1:sloid:27;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;372;372;372;372;
+CH;CH;Versoix;ch:1:sloid:1022;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;372;372;372;372;
+CH;CH;Dornach-Arlesheim;ch:1:sloid:118;2;hit;4;hit;4;hit;2;hit;9;hit;2;hit;4;hit;4;hit;2;hit;9;hit;370;370;370;370;
+CH;CH;Heerbrugg;ch:1:sloid:6317;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;370;370;370;370;
+CH;CH;Rolle;ch:1:sloid:1033;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;370;370;370;370;
+CH;CH;Villeneuve VD;ch:1:sloid:1303;2;hit;2;hit;2;hit;2;hit;6;hit;2;hit;2;hit;2;hit;2;hit;6;hit;370;370;370;370;
+CH;CH;Einsiedeln;ch:1:sloid:3283;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;368;368;368;368;
+CH;CH;Kilchberg ZH;ch:1:sloid:3200;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;368;368;368;368;
+CH;CH;Pont-Céard;ch:1:sloid:1013;2;hit;3;hit;3;hit;2;hit;6;hit;2;hit;3;hit;3;hit;2;hit;6;hit;368;368;368;368;
+CH;CH;Zollikofen;ch:1:sloid:4410;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;368;368;368;368;
+CH;CH;Herrliberg-Feldmeilen;ch:1:sloid:3103;4;hit;4;hit;4;hit;4;hit;12;hit;4;hit;4;hit;4;hit;4;hit;12;hit;368;368;368;368;
+CH;CH;Koblenz;ch:1:sloid:329;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;368;368;368;368;
+CH;CH;St. Margrethen SG;ch:1:sloid:6314;5;hit;5;hit;5;hit;5;hit;7;hit;5;hit;5;hit;5;hit;5;hit;7;hit;368;368;368;368;
+CH;CH;Meiringen;ch:1:sloid:8308;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;367;367;367;367;
+CH;CH;Zürich Tiefenbrunnen;ch:1:sloid:3004;8;hit;8;hit;8;hit;8;hit;9;hit;8;hit;8;hit;8;hit;8;hit;9;hit;367;367;367;367;
+CH;CH;Pully;ch:1:sloid:1121;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;366;366;366;366;
+CH;CH;Samedan;ch:1:sloid:9251;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;366;366;366;366;
+CH;CH;Zürich Affoltern;ch:1:sloid:3008;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;366;366;366;366;
+CH;CH;Cossonay-Penthalaz;ch:1:sloid:1115;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;365;365;365;365;
+CH;CH;Gümligen;ch:1:sloid:7003;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;365;365;365;365;
+CH;CH;Sarnen;ch:1:sloid:8314;2;hit;3;hit;3;hit;2;hit;3;hit;2;hit;3;hit;3;hit;2;hit;3;hit;365;365;365;365;
+CH;CH;Erlenbach ZH;ch:1:sloid:3102;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;364;364;364;364;
+CH;CH;Kriens Mattenhof;ch:1:sloid:16351;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;364;364;364;364;
+CH;CH;Mellingen Heitersberg;ch:1:sloid:16219;3;hit;3;hit;3;hit;3;hit;11;hit;3;hit;3;hit;3;hit;3;hit;11;hit;364;364;364;364;
+CH;CH;Ostermundigen;ch:1:sloid:7002;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;364;364;364;364;
+CH;CH;Oberwinterthur;ch:1:sloid:6016;2;hit;2;hit;2;hit;2;hit;6;hit;2;hit;2;hit;2;hit;2;hit;6;hit;364;364;364;364;
+CH;CH;Düdingen;ch:1:sloid:4101;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;363;363;363;363;
+CH;CH;Emmenbrücke Gersag;ch:1:sloid:2028;2;hit;2;hit;2;hit;2;hit;6;hit;2;hit;2;hit;2;hit;2;hit;6;hit;363;363;363;363;
+CH;CH;Murten/Morat;ch:1:sloid:4128;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;363;363;363;363;
+CH;CH;Bonstetten-Wettswil;ch:1:sloid:2222;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;363;363;363;363;
+CH;CH;Flawil;ch:1:sloid:6209;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;363;363;363;363;
+CH;CH;Glanzenberg;ch:1:sloid:3512;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;363;363;363;363;
+CH;CH;Münchenbuchsee;ch:1:sloid:4411;1;hit;1;hit;1;hit;1;hit;4;hit;1;hit;1;hit;1;hit;1;hit;6;hit;500;500;500;500;
+CH;CH;Frenkendorf-Füllinsdorf;ch:1:sloid:22;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;362;362;362;362;
+CH;CH;Lachen SZ;ch:1:sloid:3220;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;362;362;362;362;
+CH;CH;Bex;ch:1:sloid:1402;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;361;361;361;361;
+CH;CH;Horw;ch:1:sloid:8319;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;361;361;361;361;
+CH;CH;Siebnen-Wangen;ch:1:sloid:3221;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;361;361;361;361;
+CH;CH;Herzogenbuchsee;ch:1:sloid:8008;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;361;361;361;361;
+CH;CH;Möhlin;ch:1:sloid:302;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;361;361;361;361;
+CH;CH;Andermatt;ch:1:sloid:5165;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;360;360;360;360;
+CH;CH;Biberbrugg;ch:1:sloid:3284;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;360;360;360;360;
+CH;CH;Altstätten SG;ch:1:sloid:6319;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;359;359;359;359;
+CH;CH;Amriswil;ch:1:sloid:6109;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;359;359;359;359;
+CH;CH;Glarus;ch:1:sloid:3230;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;359;359;359;359;
+CH;CH;Klosters Platz;ch:1:sloid:9068;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;359;359;359;359;
+CH;CH;Kerzers;ch:1:sloid:4400;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;359;359;359;359;
+CH;CH;Moutier;ch:1:sloid:105;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;359;359;359;359;
+CH;CH;Brunnen;ch:1:sloid:5007;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;359;359;359;359;
+CH;CH;Wolhusen;ch:1:sloid:8215;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;359;359;359;359;
+CH;CH;Bern Bümpliz Süd;ch:1:sloid:4106;6;hit;6;hit;6;hit;6;hit;7;hit;6;hit;6;hit;6;hit;6;hit;7;hit;358;358;358;358;
+CH;CH;Dielsdorf;ch:1:sloid:3315;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;358;358;358;358;
+CH;CH;Malters;ch:1:sloid:8218;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;358;358;358;358;
+CH;CH;Porrentruy;ch:1:sloid:126;2;hit;3;hit;3;hit;2;hit;3;hit;2;hit;3;hit;3;hit;2;hit;3;hit;358;358;358;358;
+CH;CH;Stein-Säckingen;ch:1:sloid:320;3;hit;3;hit;3;hit;3;hit;8;hit;3;hit;3;hit;3;hit;3;hit;8;hit;358;358;358;358;
+CH;CH;Fehraltorf;ch:1:sloid:3302;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;358;358;358;358;
+CH;CH;Rüschlikon;ch:1:sloid:3201;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;357;357;357;357;
+CH;CH;Küssnacht am Rigi;ch:1:sloid:5002;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;356;356;356;356;
+CH;CH;Bern Brünnen Westside;ch:1:sloid:16154;6;hit;6;hit;6;hit;6;hit;8;hit;6;hit;6;hit;6;hit;6;hit;8;hit;356;356;356;356;
+CH;CH;Göschenen;ch:1:sloid:5119;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;355;355;355;355;
+CH;CH;Le Locle;ch:1:sloid:4316;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;355;355;355;355;
+CH;CH;St. Gallen St. Fiden;ch:1:sloid:6303;2;hit;5;hit;5;hit;2;hit;13;hit;2;hit;5;hit;5;hit;2;hit;13;hit;355;355;355;355;
+CH;CH;La Tour-de-Peilz;ch:1:sloid:1201;2;hit;2;hit;2;hit;2;hit;9;hit;2;hit;2;hit;2;hit;2;hit;9;hit;355;355;355;355;
+CH;CH;Andelfingen;ch:1:sloid:6047;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;355;355;355;355;
+CH;CH;Cully;ch:1:sloid:1124;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;355;355;355;355;
+CH;CH;Muri AG;ch:1:sloid:2215;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;355;355;355;355;
+CH;CH;Schwyz;ch:1:sloid:5006;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;355;355;355;355;
+CH;CH;Bad Ragaz;ch:1:sloid:9004;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;355;355;355;355;
+CH;CH;Buchs-Dällikon;ch:1:sloid:3527;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;355;355;355;355;
+CH;CH;Luzern Allmend/Messe;ch:1:sloid:8321;3;hit;3;hit;3;hit;3;hit;8;hit;3;hit;3;hit;3;hit;3;hit;8;hit;354;354;354;354;
+CH;CH;Cadenazzo;ch:1:sloid:5404;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;354;354;354;354;
+CH;CH;Engelberg;ch:1:sloid:8399;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;354;354;354;354;
+CH;CH;Genève-Sécheron;ch:1:sloid:16283;5;hit;5;hit;5;hit;5;hit;8;hit;5;hit;5;hit;5;hit;5;hit;8;hit;354;354;354;354;
+CH;CH;Hergiswil NW;ch:1:sloid:8318;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;354;354;354;354;
+CH;CH;Hinwil;ch:1:sloid:3130;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;354;354;354;354;
+CH;CH;Brienz;ch:1:sloid:8305;2;hit;3;hit;3;hit;2;hit;3;hit;2;hit;3;hit;3;hit;2;hit;3;hit;354;354;354;354;
+CH;CH;Biasca;ch:1:sloid:5209;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;353;353;353;353;
+CH;CH;Buchrain;ch:1:sloid:16350;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;353;353;353;353;
+CH;CH;Castione-Arbedo;ch:1:sloid:5212;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;353;353;353;353;
+CH;CH;Davos Platz;ch:1:sloid:9073;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;353;353;353;353;
+CH;CH;Frutigen;ch:1:sloid:7478;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;353;353;353;353;
+CH;CH;Bern Bümpliz Nord;ch:1:sloid:4489;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;353;353;353;353;
+CH;CH;Hasle-Rüegsau;ch:1:sloid:8265;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;353;353;353;353;
+CH;CH;Aarburg-Oftringen;ch:1:sloid:2000;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;352;352;352;352;
+CH;CH;Döttingen;ch:1:sloid:3501;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;352;352;352;352;
+CH;CH;Horgen Oberdorf;ch:1:sloid:2208;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;3;hit;3;hit;3;hit;8;hit;352;352;352;352;
+CH;CH;Paradiso;ch:1:sloid:5301;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;352;352;352;352;
+CH;CH;Rorschach Stadt;ch:1:sloid:6322;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;352;352;352;352;
+CH;CH;Winterthur Seen;ch:1:sloid:6002;3;hit;3;hit;3;hit;3;hit;10;hit;3;hit;3;hit;3;hit;3;hit;10;hit;352;352;352;352;
+CH;CH;Zürich Wipkingen;ch:1:sloid:3015;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;352;352;352;352;
+CH;CH;Tenero;ch:1:sloid:5401;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;352;352;352;352;
+CH;CH;Ebikon;ch:1:sloid:2200;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;351;351;351;351;
+CH;CH;Leuk;ch:1:sloid:1601;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;351;351;351;351;
+CH;CH;Sempach-Neuenkirch;ch:1:sloid:2009;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;351;351;351;351;
+CH;CH;Altdorf UR;ch:1:sloid:5113;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;351;351;351;351;
+CH;CH;Ins;ch:1:sloid:4483;1;hit;2;hit;2;hit;1;hit;1;hit;1;hit;2;hit;2;hit;1;hit;1;hit;351;351;351;351;
+CH;CH;Kaiseraugst;ch:1:sloid:300;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;351;351;351;351;
+CH;CH;Schüpfheim;ch:1:sloid:8211;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;351;351;351;351;
+CH;CH;Clarens;ch:1:sloid:1203;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;350;350;350;350;
+CH;CH;Pontresina;ch:1:sloid:9255;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;350;350;350;350;
+CH;CH;Sonceboz-Sombeval;ch:1:sloid:4304;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;350;350;350;350;
+CH;CH;Thusis;ch:1:sloid:9189;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;350;350;350;350;
+CH;CH;Monthey;ch:1:sloid:1421;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;350;350;350;350;
+CH;CH;Schönenwerd SO;ch:1:sloid:2112;4;hit;4;hit;4;hit;4;hit;7;hit;4;hit;4;hit;4;hit;4;hit;7;hit;350;350;350;350;
+CH;CH;Chavornay;ch:1:sloid:1112;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;350;350;350;350;
+CH;CH;Basel Dreispitz;ch:1:sloid:136;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;349;349;349;349;
+CH;CH;Lutry;ch:1:sloid:1122;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;349;349;349;349;
+CH;CH;Schiers;ch:1:sloid:9060;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;349;349;349;349;
+CH;CH;Satigny;ch:1:sloid:1003;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;349;349;349;349;
+CH;CH;Disentis/Mustér;ch:1:sloid:9179;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;349;349;349;349;
+CH;CH;Hedingen;ch:1:sloid:2223;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;349;349;349;349;
+CH;CH;Urdorf;ch:1:sloid:2220;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;349;349;349;349;
+CH;CH;Willisau;ch:1:sloid:8295;2;hit;3;hit;3;hit;3;hit;4;hit;2;hit;3;hit;3;hit;3;hit;4;hit;349;349;349;349;
+CH;CH;Arbon;ch:1:sloid:6308;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;348;348;348;348;
+CH;CH;Illnau;ch:1:sloid:3303;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;348;348;348;348;
+CH;CH;Ilanz;ch:1:sloid:9171;2;hit;2;hit;2;hit;2;hit;1;hit;2;hit;2;hit;2;hit;2;hit;1;hit;348;348;348;348;
+CH;CH;Kreuzlingen Hafen;ch:1:sloid:6128;2;hit;2;hit;2;hit;2;hit;6;hit;2;hit;2;hit;2;hit;2;hit;6;hit;348;348;348;348;
+CH;CH;Näfels-Mollis;ch:1:sloid:3227;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;348;348;348;348;
+CH;CH;Niederwangen;ch:1:sloid:4105;2;hit;2;hit;2;hit;2;hit;7;hit;2;hit;2;hit;2;hit;2;hit;7;hit;348;348;348;348;
+CH;CH;Opfikon;ch:1:sloid:3340;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;348;348;348;348;
+CH;CH;Rupperswil;ch:1:sloid:2114;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;348;348;348;348;
+CH;CH;Zwingen;ch:1:sloid:114;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;348;348;348;348;
+CH;CH;Puidoux;ch:1:sloid:4012;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;348;348;348;348;
+CH;CH;Eglisau;ch:1:sloid:3402;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;347;347;347;347;
+CH;CH;Niederhasli;ch:1:sloid:3314;2;hit;2;hit;2;hit;2;hit;7;hit;2;hit;2;hit;2;hit;2;hit;7;hit;347;347;347;347;
+CH;CH;Suhr;ch:1:sloid:2103;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;347;347;347;347;
+CH;CH;Hochdorf;ch:1:sloid:2024;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;347;347;347;347;
+CH;CH;Scuol-Tarasp;ch:1:sloid:9268;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;347;347;347;347;
+CH;CH;Les Tuileries;ch:1:sloid:1011;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;347;347;347;347;
+CH;CH;Gstaad;ch:1:sloid:1399;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;345;345;345;345;
+CH;CH;Mettmenstetten;ch:1:sloid:2225;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;345;345;345;345;
+CH;CH;Neuhausen;ch:1:sloid:3423;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;345;345;345;345;
+CH;CH;St-Imier;ch:1:sloid:4310;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;345;345;345;345;
+CH;CH;Stein am Rhein;ch:1:sloid:6139;4;hit;4;hit;4;hit;4;hit;7;hit;4;hit;4;hit;4;hit;4;hit;7;hit;345;345;345;345;
+CH;CH;Uerikon;ch:1:sloid:3108;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;345;345;345;345;
+CH;CH;Urdorf Weihermatt;ch:1:sloid:2229;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;345;345;345;345;
+CH;CH;Walenstadt;ch:1:sloid:9414;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;345;345;345;345;
+CH;CH;Winterthur Grüze;ch:1:sloid:6001;3;hit;3;hit;3;hit;3;hit;12;hit;3;hit;3;hit;3;hit;3;hit;12;hit;345;345;345;345;
+CH;CH;Zimeysa;ch:1:sloid:1000;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;345;345;345;345;
+CH;CH;Dottikon-Dintikon;ch:1:sloid:2212;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;345;345;345;345;
+CH;CH;Aadorf;ch:1:sloid:6013;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;344;344;344;344;
+CH;CH;Davos Dorf;ch:1:sloid:9072;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;344;344;344;344;
+CH;CH;Elgg;ch:1:sloid:6014;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;344;344;344;344;
+CH;CH;Embrach-Rorbas;ch:1:sloid:6041;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;344;344;344;344;
+CH;CH;Marthalen;ch:1:sloid:6048;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;344;344;344;344;
+CH;CH;Othmarsingen;ch:1:sloid:2105;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;344;344;344;344;
+CH;CH;Rafz;ch:1:sloid:3404;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;344;344;344;344;
+CH;CH;Schwarzenburg;ch:1:sloid:7089;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;344;344;344;344;
+CH;CH;Schwanden GL;ch:1:sloid:3233;4;hit;4;hit;4;hit;4;hit;7;hit;4;hit;4;hit;4;hit;4;hit;7;hit;344;344;344;344;
+CH;CH;Zollikon;ch:1:sloid:3100;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;344;344;344;344;
+CH;CH;Genthod-Bellevue;ch:1:sloid:1021;4;hit;4;hit;4;hit;4;hit;7;hit;4;hit;4;hit;4;hit;4;hit;7;hit;344;344;344;344;
+CH;CH;Alpnach Dorf;ch:1:sloid:8316;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;343;343;343;343;
+CH;CH;Domat/Ems;ch:1:sloid:9181;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;343;343;343;343;
+CH;CH;Estavayer-le-Lac;ch:1:sloid:4132;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;343;343;343;343;
+CH;CH;Etoy;ch:1:sloid:1042;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;343;343;343;343;
+CH;CH;Fiesch;ch:1:sloid:1672;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;343;343;343;343;
+CH;CH;Goldach;ch:1:sloid:6305;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;343;343;343;343;
+CH;CH;Hüntwangen-Wil;ch:1:sloid:3403;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;343;343;343;343;
+CH;CH;Kempten;ch:1:sloid:3300;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;343;343;343;343;
+CH;CH;Lamone-Cadempino;ch:1:sloid:5219;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;343;343;343;343;
+CH;CH;Pfungen;ch:1:sloid:6042;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;343;343;343;343;
+CH;CH;Rheineck;ch:1:sloid:6313;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;343;343;343;343;
+CH;CH;Rubigen;ch:1:sloid:7005;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;343;343;343;343;
+CH;CH;Siggenthal-Würenlingen;ch:1:sloid:3502;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;343;343;343;343;
+CH;CH;Flamatt;ch:1:sloid:4103;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;343;343;343;343;
+CH;CH;Kollbrunn;ch:1:sloid:6004;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;3;hit;3;hit;2;hit;3;hit;343;343;343;343;
+CH;CH;La Plaine;ch:1:sloid:1001;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;343;343;343;343;
+CH;CH;Burier;ch:1:sloid:1202;3;hit;4;hit;4;hit;3;hit;3;hit;3;hit;4;hit;4;hit;3;hit;3;hit;343;343;343;343;
+CH;CH;Stansstad;ch:1:sloid:8390;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;343;343;343;343;
+CH;CH;Arosa;ch:1:sloid:9157;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;342;342;342;342;
+CH;CH;Burgdorf Steinhof;ch:1:sloid:8081;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;10;hit;342;342;342;342;
+CH;CH;Kandersteg;ch:1:sloid:7475;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;342;342;342;342;
+CH;CH;Küsnacht Goldbach;ch:1:sloid:3141;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;342;342;342;342;
+CH;CH;Köniz;ch:1:sloid:7083;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;342;342;342;342;
+CH;CH;Lausen;ch:1:sloid:24;4;hit;4;hit;4;hit;4;hit;3;hit;4;hit;4;hit;4;hit;4;hit;3;hit;342;342;342;342;
+CH;CH;Nebikon;ch:1:sloid:2005;1;hit;2;hit;2;hit;2;hit;2;hit;1;hit;2;hit;2;hit;2;hit;2;hit;342;342;342;342;
+CH;CH;Oberrieden Dorf;ch:1:sloid:2209;5;hit;5;hit;5;hit;5;hit;6;hit;5;hit;5;hit;5;hit;5;hit;6;hit;342;342;342;342;
+CH;CH;Reiden;ch:1:sloid:2003;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;342;342;342;342;
+CH;CH;Saxon;ch:1:sloid:1502;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;342;342;342;342;
+CH;CH;Thörishaus Dorf;ch:1:sloid:4115;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;342;342;342;342;
+CH;CH;Wabern bei Bern;ch:1:sloid:7078;3;hit;3;hit;3;hit;3;hit;8;hit;3;hit;3;hit;3;hit;3;hit;8;hit;342;342;342;342;
+CH;CH;Busswil BE;ch:1:sloid:4415;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;342;342;342;342;
+CH;CH;Ramsei;ch:1:sloid:8267;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;342;342;342;342;
+CH;CH;Wichtrach;ch:1:sloid:7007;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;342;342;342;342;
+CH;CH;Filisur;ch:1:sloid:9195;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;342;342;342;342;
+CH;CH;Cham Alpenblick;ch:1:sloid:15995;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;340;340;340;340;
+CH;CH;Giswil;ch:1:sloid:8312;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;340;340;340;340;
+CH;CH;Grenchen Nord;ch:1:sloid:159;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;340;340;340;340;
+CH;CH;Gisikon-Root;ch:1:sloid:2201;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;340;340;340;340;
+CH;CH;Kehrsatz;ch:1:sloid:7077;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;340;340;340;340;
+CH;CH;Niederweningen;ch:1:sloid:3319;2;hit;2;hit;2;hit;2;hit;7;hit;2;hit;2;hit;2;hit;2;hit;7;hit;340;340;340;340;
+CH;CH;St. Gallen Winkeln;ch:1:sloid:6300;5;hit;5;hit;5;hit;5;hit;12;hit;5;hit;5;hit;5;hit;5;hit;12;hit;340;340;340;340;
+CH;CH;Wildegg;ch:1:sloid:2115;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;340;340;340;340;
+CH;CH;Wittenbach;ch:1:sloid:6393;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;340;340;340;340;
+CH;CH;Bad Zurzach;ch:1:sloid:3409;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;340;340;340;340;
+CH;CH;Henggart;ch:1:sloid:6046;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;340;340;340;340;
+CH;CH;Moudon;ch:1:sloid:4120;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;340;340;340;340;
+CH;CH;St-Prex;ch:1:sloid:1036;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;340;340;340;340;
+CH;CH;Oberrieden;ch:1:sloid:3203;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;340;340;340;340;
+CH;CH;Beinwil am See;ch:1:sloid:2034;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;339;339;339;339;
+CH;CH;Eschlikon TG;ch:1:sloid:6011;2;hit;3;hit;3;hit;2;hit;5;hit;2;hit;3;hit;3;hit;2;hit;5;hit;339;339;339;339;
+CH;CH;Huttwil;ch:1:sloid:8187;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;339;339;339;339;
+CH;CH;Maienfeld;ch:1:sloid:9003;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;339;339;339;339;
+CH;CH;Niederglatt ZH;ch:1:sloid:3313;2;hit;2;hit;2;hit;2;hit;7;hit;2;hit;2;hit;2;hit;2;hit;7;hit;339;339;339;339;
+CH;CH;Neuhausen Rheinfall;ch:1:sloid:18924;4;hit;4;hit;4;hit;4;hit;11;hit;4;hit;4;hit;4;hit;4;hit;11;hit;339;339;339;339;
+CH;CH;La Neuveville;ch:1:sloid:4226;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;339;339;339;339;
+CH;CH;Emmenbrücke Kapf;ch:1:sloid:2012;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;339;339;339;339;
+CH;CH;St. Niklaus VS;ch:1:sloid:1685;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;339;339;339;339;
+CH;CH;Turbenthal;ch:1:sloid:6007;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;339;339;339;339;
+CH;CH;Unterterzen;ch:1:sloid:9416;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;339;339;339;339;
+CH;CH;Otelfingen;ch:1:sloid:3528;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;339;339;339;339;
+CH;CH;Schmitten FR;ch:1:sloid:4102;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;339;339;339;339;
+CH;CH;Schüpfen;ch:1:sloid:4412;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;339;339;339;339;
+CH;CH;Seuzach;ch:1:sloid:6020;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;339;339;339;339;
+CH;CH;Tavannes;ch:1:sloid:100;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;339;339;339;339;
+CH;CH;Knonau;ch:1:sloid:2226;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;339;339;339;339;
+CH;CH;Sins;ch:1:sloid:2218;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;339;339;339;339;
+CH;CH;Bern Weissenbühl;ch:1:sloid:7079;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;338;338;338;338;
+CH;CH;Belp Steinbach;ch:1:sloid:7092;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;338;338;338;338;
+CH;CH;Bassecourt;ch:1:sloid:122;4;hit;4;hit;4;hit;4;hit;3;hit;4;hit;4;hit;4;hit;4;hit;3;hit;338;338;338;338;
+CH;CH;Degersheim;ch:1:sloid:6292;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;338;338;338;338;
+CH;CH;Kloten Balsberg;ch:1:sloid:3309;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;338;338;338;338;
+CH;CH;Laupen BE;ch:1:sloid:4194;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;338;338;338;338;
+CH;CH;Rickenbach-Attikon;ch:1:sloid:6018;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;338;338;338;338;
+CH;CH;S. Antonino;ch:1:sloid:5415;1;hit;1;hit;1;hit;1;hit;4;hit;1;hit;1;hit;1;hit;1;hit;4;hit;338;338;338;338;
+CH;CH;Stalden-Saas;ch:1:sloid:1683;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;338;338;338;338;
+CH;CH;Steinmaur;ch:1:sloid:3316;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;338;338;338;338;
+CH;CH;Solothurn West;ch:1:sloid:206;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;338;338;338;338;
+CH;CH;Winkel am Zürichsee;ch:1:sloid:3111;4;hit;4;hit;4;hit;4;hit;8;hit;4;hit;4;hit;4;hit;4;hit;8;hit;338;338;338;338;
+CH;CH;Winterthur Wallrüti;ch:1:sloid:6038;4;hit;4;hit;4;hit;4;hit;12;hit;4;hit;4;hit;4;hit;4;hit;12;hit;338;338;338;338;
+CH;CH;Zernez;ch:1:sloid:9262;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;338;338;338;338;
+CH;CH;Bütschwil;ch:1:sloid:6203;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;338;338;338;338;
+CH;CH;Rothenburg Station;ch:1:sloid:2020;4;hit;4;hit;4;hit;4;hit;8;hit;4;hit;4;hit;4;hit;4;hit;8;hit;338;338;338;338;
+CH;CH;Schöfflisdorf-Oberweningen;ch:1:sloid:3317;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;338;338;338;338;
+CH;CH;Schmerikon;ch:1:sloid:3115;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;338;338;338;338;
+CH;CH;Travers;ch:1:sloid:4215;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;338;338;338;338;
+CH;CH;Vallorbe;ch:1:sloid:1103;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;338;338;338;338;
+CH;CH;Wald ZH;ch:1:sloid:3138;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;338;338;338;338;
+CH;CH;Zürich Seebach;ch:1:sloid:3007;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;338;338;338;338;
+CH;CH;Egerkingen;ch:1:sloid:214;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;338;338;338;338;
+CH;CH;Blonay;ch:1:sloid:1281;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Vernier;ch:1:sloid:1007;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;336;336;336;336;
+CH;CH;Le Day;ch:1:sloid:1104;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;336;336;336;336;
+CH;CH;Flüelen;ch:1:sloid:5112;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;336;336;336;336;
+CH;CH;Glattfelden;ch:1:sloid:3401;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;336;336;336;336;
+CH;CH;Grandson;ch:1:sloid:4201;2;hit;3;hit;3;hit;2;hit;3;hit;2;hit;3;hit;3;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Hägendorf;ch:1:sloid:215;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;Hünenberg Zythus;ch:1:sloid:15996;2;hit;2;hit;2;hit;2;hit;11;hit;2;hit;2;hit;2;hit;2;hit;11;hit;336;336;336;336;
+CH;CH;Küblis;ch:1:sloid:9064;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;Le Landeron;ch:1:sloid:4225;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;5;hit;336;336;336;336;
+CH;CH;Lucens;ch:1:sloid:4121;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Melide;ch:1:sloid:5302;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;336;336;336;336;
+CH;CH;Oberburg;ch:1:sloid:8080;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;Seftigen;ch:1:sloid:7071;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Sulgen;ch:1:sloid:6217;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;336;336;336;336;
+CH;CH;Toffen;ch:1:sloid:7075;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;Winterthur Hegi;ch:1:sloid:16218;3;hit;4;hit;4;hit;3;hit;7;hit;3;hit;4;hit;4;hit;3;hit;7;hit;336;336;336;336;
+CH;CH;Zug Schutzengel;ch:1:sloid:16187;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;336;336;336;336;
+CH;CH;Baar Lindenpark;ch:1:sloid:15993;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;336;336;336;336;
+CH;CH;Bonaduz;ch:1:sloid:9184;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Kehrsatz Nord;ch:1:sloid:7093;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;336;336;336;336;
+CH;CH;Lengnau BE;ch:1:sloid:201;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;336;336;336;336;
+CH;CH;Hergiswil Matt;ch:1:sloid:8320;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;336;336;336;336;
+CH;CH;Netstal;ch:1:sloid:3228;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;336;336;336;336;
+CH;CH;Neuenhof;ch:1:sloid:3511;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;336;336;336;336;
+CH;CH;Riazzino;ch:1:sloid:5412;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Rorschach Hafen;ch:1:sloid:6306;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;336;336;336;336;
+CH;CH;Sachseln;ch:1:sloid:8313;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;336;336;336;336;
+CH;CH;Uetendorf;ch:1:sloid:7070;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;Würenlos;ch:1:sloid:3529;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;La Sarraz;ch:1:sloid:1108;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;4;hit;336;336;336;336;
+CH;CH;Riddes;ch:1:sloid:1503;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;336;336;336;336;
+CH;CH;Hindelbank;ch:1:sloid:8003;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;336;336;336;336;
+CH;CH;Bazenheid;ch:1:sloid:6205;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Capolago-Riva S. Vitale;ch:1:sloid:5304;2;hit;2;hit;2;hit;2;hit;8;hit;2;hit;2;hit;2;hit;2;hit;8;hit;335;335;335;335;
+CH;CH;Châteauneuf-Conthey;ch:1:sloid:1510;4;hit;4;hit;4;hit;4;hit;8;hit;4;hit;4;hit;4;hit;4;hit;8;hit;335;335;335;335;
+CH;CH;Chambésy;ch:1:sloid:1020;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;4;hit;335;335;335;335;
+CH;CH;Hettlingen;ch:1:sloid:6045;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Les Hauts-Geneveys;ch:1:sloid:4237;3;hit;3;hit;3;hit;3;hit;7;hit;3;hit;3;hit;3;hit;3;hit;7;hit;335;335;335;335;
+CH;CH;Itingen;ch:1:sloid:25;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;335;335;335;335;
+CH;CH;Liebefeld;ch:1:sloid:7091;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;335;335;335;335;
+CH;CH;Mörel;ch:1:sloid:1676;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;335;335;335;335;
+CH;CH;Mumpf;ch:1:sloid:303;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;335;335;335;335;
+CH;CH;Nottwil;ch:1:sloid:2008;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;335;335;335;335;
+CH;CH;Rothrist;ch:1:sloid:8103;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Samstagern;ch:1:sloid:3286;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Baar Neufeld;ch:1:sloid:15992;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;335;335;335;335;
+CH;CH;Bergün/Bravuogn;ch:1:sloid:9197;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;335;335;335;335;
+CH;CH;Brügg BE;ch:1:sloid:4416;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Dagmersellen;ch:1:sloid:2004;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Feldbach;ch:1:sloid:3109;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;335;335;335;335;
+CH;CH;Hitzkirch;ch:1:sloid:2027;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;335;335;335;335;
+CH;CH;Oberdiessbach;ch:1:sloid:8255;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;335;335;335;335;
+CH;CH;Steinhausen;ch:1:sloid:2227;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;335;335;335;335;
+CH;CH;Pieterlen;ch:1:sloid:200;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;335;335;335;335;
+CH;CH;Rivera-Bironico;ch:1:sloid:5216;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;335;335;335;335;
+CH;CH;Sagliains;ch:1:sloid:9269;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;335;335;335;335;
+CH;CH;Alp Grüm;ch:1:sloid:9357;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Au ZH;ch:1:sloid:3205;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;333;333;333;333;
+CH;CH;Avenches;ch:1:sloid:4126;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;333;333;333;333;
+CH;CH;Eschenbach LU;ch:1:sloid:2022;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;333;333;333;333;
+CH;CH;Glovelier;ch:1:sloid:123;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Grellingen;ch:1:sloid:115;3;hit;3;hit;3;hit;2;hit;4;hit;3;hit;3;hit;3;hit;2;hit;4;hit;333;333;333;333;
+CH;CH;Root D4;ch:1:sloid:15997;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Lichtensteig;ch:1:sloid:6201;3;hit;3;hit;3;hit;2;hit;3;hit;3;hit;3;hit;3;hit;2;hit;3;hit;333;333;333;333;
+CH;CH;Mägenwil;ch:1:sloid:2106;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;333;333;333;333;
+CH;CH;Maroggia-Melano;ch:1:sloid:5303;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;333;333;333;333;
+CH;CH;Mendrisio S. Martino;ch:1:sloid:18475;4;hit;4;hit;4;hit;4;hit;11;hit;4;hit;4;hit;4;hit;4;hit;11;hit;333;333;333;333;
+CH;CH;Sennhof-Kyburg;ch:1:sloid:6003;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;333;333;333;333;
+CH;CH;Thurnen;ch:1:sloid:7073;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;333;333;333;333;
+CH;CH;Waldibrücke;ch:1:sloid:2017;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;333;333;333;333;
+CH;CH;Wiesendangen;ch:1:sloid:6017;3;hit;4;hit;4;hit;3;hit;3;hit;3;hit;4;hit;4;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Däniken SO;ch:1:sloid:2111;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;333;333;333;333;
+CH;CH;Oberentfelden;ch:1:sloid:2102;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;333;333;333;333;
+CH;CH;Sirnach;ch:1:sloid:6010;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Sumiswald-Grünen;ch:1:sloid:8272;3;hit;3;hit;3;hit;3;hit;11;hit;3;hit;3;hit;3;hit;3;hit;11;hit;333;333;333;333;
+CH;CH;Bischofszell Stadt;ch:1:sloid:6213;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;333;333;333;333;
+CH;CH;Erstfeld;ch:1:sloid:5114;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;333;333;333;333;
+CH;CH;Islikon;ch:1:sloid:6019;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;333;333;333;333;
+CH;CH;Poschiavo;ch:1:sloid:9361;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Wauwil;ch:1:sloid:2006;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;333;333;333;333;
+CH;CH;Niederscherli;ch:1:sloid:7086;2;hit;2;hit;2;hit;2;hit;7;hit;2;hit;2;hit;2;hit;2;hit;7;hit;333;333;333;333;
+CH;CH;Château-d'Oex;ch:1:sloid:1394;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;333;333;333;333;
+CH;CH;Untervaz-Trimmis;ch:1:sloid:9053;2;hit;2;hit;2;hit;2;hit;6;hit;2;hit;2;hit;2;hit;2;hit;6;hit;333;333;333;333;
+CH;CH;Grosshöchstetten;ch:1:sloid:8260;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;333;333;333;333;
+CH;CH;Balsthal;ch:1:sloid:294;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;333;333;333;333;
+CH;CH;Lützelflüh-Goldbach;ch:1:sloid:8266;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;4;hit;333;333;333;333;
+CH;CH;Niederweningen Dorf;ch:1:sloid:3318;7;hit;7;hit;7;hit;7;hit;8;hit;7;hit;7;hit;7;hit;7;hit;8;hit;333;333;333;333;
+CH;CH;Yvonand;ch:1:sloid:4130;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;1;hit;333;333;333;333;
+CH;CH;La Conversion;ch:1:sloid:4010;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;333;333;333;333;
+CH;CH;Twann;ch:1:sloid:4228;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;333;333;333;333;
+CH;CH;Rosé;ch:1:sloid:4028;;miss;;miss;;miss;;miss;;miss;;miss;;miss;;miss;;miss;;miss;332;332;332;332;
+CH;CH;Rikon;ch:1:sloid:6005;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;332;332;332;332;
+CH;CH;Dachsen;ch:1:sloid:6049;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;332;332;332;332;
+CH;CH;Marin-Epagnier;ch:1:sloid:4481;3;hit;3;hit;3;hit;3;hit;7;hit;3;hit;3;hit;3;hit;3;hit;7;hit;332;332;332;332;
+CH;CH;Les Geneveys-sur-Coffrane;ch:1:sloid:4236;5;hit;5;hit;5;hit;5;hit;9;hit;5;hit;5;hit;5;hit;5;hit;9;hit;332;332;332;332;
+CH;CH;Luzern Littau;ch:1:sloid:8219;3;hit;3;hit;3;hit;3;hit;8;hit;3;hit;3;hit;3;hit;3;hit;8;hit;332;332;332;332;
+CH;CH;Escholzmatt;ch:1:sloid:8210;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;332;332;332;332;
+CH;CH;Rhäzüns;ch:1:sloid:9185;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;332;332;332;332;
+CH;CH;Diessenhofen;ch:1:sloid:3428;4;hit;4;hit;4;hit;3;hit;4;hit;4;hit;4;hit;4;hit;3;hit;4;hit;332;332;332;332;
+CH;CH;Montbovon;ch:1:sloid:4070;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;332;332;332;332;
+CH;CH;Reichenau-Tamins;ch:1:sloid:9183;3;hit;3;hit;3;hit;3;hit;8;hit;3;hit;3;hit;3;hit;3;hit;8;hit;332;332;332;332;
+CH;CH;Bettmeralp Talstation;ch:1:sloid:1675;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;331;331;331;331;
+CH;CH;Raron;ch:1:sloid:1604;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;331;331;331;331;
+CH;CH;Zuoz;ch:1:sloid:9258;3;hit;3;hit;3;hit;3;hit;1;hit;3;hit;3;hit;3;hit;3;hit;1;hit;331;331;331;331;
+CH;CH;Fribourg/Freiburg Poya;ch:1:sloid:19133;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;331;331;331;331;
+CH;CH;Pully-Nord;ch:1:sloid:4000;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;331;331;331;331;
+CH;CH;Burghalden;ch:1:sloid:3287;3;hit;4;hit;4;hit;3;hit;5;hit;3;hit;4;hit;4;hit;3;hit;5;hit;331;331;331;331;
+AT;FOREIGN;Dornbirn, Bahnhof;ch:1:sloid:1200368;4;hit;4;hit;4;hit;11;hit;11;hit;4;hit;4;hit;4;hit;11;hit;11;hit;350;350;350;0;
+AT;FOREIGN;Bregenz, Bahnhof;ch:1:sloid:1200186;2;hit;2;hit;2;hit;7;hit;4;hit;2;hit;2;hit;2;hit;7;hit;4;hit;400;400;400;0;
+AT;FOREIGN;Feldkirch, Bahnhof;ch:1:sloid:1200730;3;hit;3;hit;3;hit;5;hit;5;hit;3;hit;3;hit;3;hit;5;hit;5;hit;350;350;350;0;
+DE;FOREIGN;Frankfurt(Main)Hbf;8011068;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;350;350;350;350;
+DE;FOREIGN;Singen (Htw), Bahnhof/KARSTADT;ch:1:sloid:1101961;6;hit;6;hit;6;hit;10;hit;16;hit;6;hit;6;hit;6;hit;15;hit;16;hit;100;100;100;0;
+AT;FOREIGN;Feldkirch, Katzenturm;ch:1:sloid:1200742;5;hit;5;hit;5;hit;9;hit;12;hit;5;hit;5;hit;5;hit;9;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Hamburg Hbf;de:02000:10950_Parent;;miss;3;hit;3;hit;3;hit;;miss;;miss;2;hit;2;hit;2;hit;;miss;400;400;400;400;
+DE;FOREIGN;Konstanz Sternenplatz;ch:1:sloid:1101622;10;hit;5;hit;5;hit;11;hit;10;hit;10;hit;5;hit;5;hit;11;hit;10;hit;100;100;100;0;
+LI;FOREIGN;Malbun (Sareis Talstation);ch:1:sloid:30509;4;hit;4;hit;4;hit;4;hit;9;hit;4;hit;4;hit;4;hit;4;hit;9;hit;100;100;100;0;
+LI;FOREIGN;Sareis;ch:1:sloid:30510;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;100;100;100;0;
+AT;FOREIGN;Götzis;ch:1:sloid:1200906;2;hit;2;hit;2;hit;4;hit;;miss;2;hit;2;hit;2;hit;4;hit;;miss;100;100;100;0;
+AT;FOREIGN;Dornbirn, Eisplatzgasse;ch:1:sloid:1200410;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Hohenems;ch:1:sloid:1201084;6;hit;3;hit;3;hit;6;hit;6;hit;6;hit;3;hit;3;hit;6;hit;6;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Konzilstr./Theater;ch:1:sloid:1101589;10;hit;10;hit;10;hit;11;hit;11;hit;10;hit;10;hit;10;hit;11;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Konstanz, Bahnhof;ch:1:sloid:1101535;3;hit;3;hit;3;hit;11;hit;4;hit;3;hit;3;hit;3;hit;11;hit;4;hit;350;350;350;0;
+DE;FOREIGN;Ravensburg, Bahnhof;ch:1:sloid:1104994;3;hit;3;hit;3;hit;13;hit;4;hit;3;hit;3;hit;3;hit;13;hit;4;hit;350;350;350;0;
+AT;FOREIGN;Dornbirn, Sägerbrücke/Campus V;ch:1:sloid:1200586;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Zähringerplatz;ch:1:sloid:1101633;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;München, Donnersbergerbrücke;de:09162:8;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+LI;FOREIGN;Schaan, Bahnhof;ch:1:sloid:9991;4;hit;4;hit;4;hit;6;hit;9;hit;4;hit;4;hit;4;hit;6;hit;9;hit;350;350;350;0;
+AT;FOREIGN;Dornbirn, Rathaus;ch:1:sloid:1200572;5;hit;5;hit;5;hit;11;hit;11;hit;5;hit;5;hit;5;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Stadtbad;ch:1:sloid:1200614;5;hit;6;hit;6;hit;11;hit;11;hit;5;hit;6;hit;6;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Feldkirch, Landesgericht;ch:1:sloid:1200746;5;hit;5;hit;5;hit;12;hit;12;hit;5;hit;5;hit;5;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Bregenz, Montfortstrasse;ch:1:sloid:1200250;6;hit;6;hit;6;hit;10;hit;11;hit;6;hit;6;hit;6;hit;10;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Bregenz, Wolfeggstrasse;ch:1:sloid:1200306;7;hit;7;hit;7;hit;10;hit;10;hit;7;hit;7;hit;7;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Nürnberg Hbf;de:09564:510_Parent;;miss;2;hit;2;hit;2;hit;;miss;;miss;1;hit;1;hit;1;hit;;miss;350;350;350;350;
+DE;FOREIGN;München Ost;de:09162:5;;miss;4;hit;4;hit;4;hit;;miss;;miss;4;hit;4;hit;4;hit;;miss;350;350;350;350;
+DE;FOREIGN;Köln Hbf;de:05315:11201_Parent;;miss;2;hit;2;hit;2;hit;;miss;;miss;2;hit;2;hit;2;hit;;miss;350;350;350;350;
+DE;FOREIGN;München Hbf;8020347;2;hit;2;hit;2;hit;2;hit;9;hit;2;hit;2;hit;2;hit;2;hit;4;hit;400;400;400;400;
+DE;FOREIGN;Berlin Hbf;8033452;;miss;4;hit;4;hit;4;hit;;miss;;miss;4;hit;4;hit;4;hit;;miss;400;400;400;400;
+AT;FOREIGN;Rankweil, Bahnhof;ch:1:sloid:1201628;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;5;hit;100;100;100;0;
+DE;FOREIGN;Düsseldorf Hbf;de:05111:18235;;miss;2;hit;2;hit;2;hit;;miss;;miss;2;hit;2;hit;2;hit;;miss;400;400;400;400;
+AT;FOREIGN;Levis, Jugendherberge;ch:1:sloid:1201336;5;hit;5;hit;5;hit;8;hit;8;hit;5;hit;5;hit;5;hit;8;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Levis, Amberggasse;ch:1:sloid:1201330;3;hit;3;hit;3;hit;5;hit;5;hit;3;hit;3;hit;3;hit;5;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Levis, Finanzamt;ch:1:sloid:1201332;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;4;hit;100;100;100;0;
+AT;FOREIGN;Levis, Vorarlberger Mühle;ch:1:sloid:1201340;5;hit;5;hit;5;hit;8;hit;8;hit;5;hit;5;hit;5;hit;8;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Feldkirch, Schulzentrum;ch:1:sloid:1200756;8;hit;8;hit;8;hit;12;hit;12;hit;8;hit;8;hit;8;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Hagstr.;ch:1:sloid:1201432;5;hit;5;hit;5;hit;11;hit;11;hit;4;hit;4;hit;4;hit;11;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Klostergasse;ch:1:sloid:1200506;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Köln Messe/Deutz Bf;de:05315:11901_Parent;;not_present;4;hit;4;hit;6;hit;;not_present;;not_present;4;hit;4;hit;6;hit;;not_present;;100;100;0;
+DE;FOREIGN;Dortmund Hbf;de:05913:131;;miss;4;hit;4;hit;4;hit;;miss;;miss;4;hit;4;hit;4;hit;;miss;350;350;350;350;
+DE;FOREIGN;München-Pasing;de:09162:10_G;;miss;6;hit;6;hit;6;hit;;miss;;miss;6;hit;6;hit;6;hit;;miss;350;350;350;350;
+DE;FOREIGN;München, Hirschgarten;de:09162:31_Parent;;not_present;10;hit;10;hit;11;hit;;not_present;;not_present;10;hit;10;hit;11;hit;;not_present;;100;100;0;
+DE;FOREIGN;München, Hackerbrücke;de:09162:7;;miss;10;hit;10;hit;10;hit;;miss;;miss;10;hit;10;hit;10;hit;;miss;100;100;100;0;
+DE;FOREIGN;München, Hauptbahnhof (U, Tram);de:09162:6;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;München, Isartor;de:09162:3;;not_present;8;hit;8;hit;10;hit;;not_present;;not_present;8;hit;8;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;München, Karlsplatz (Stachus);de:09162:1;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;München, Marienplatz;de:09162:2_G;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;München, Rosenheimer Platz;de:09162:4;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;Lindau (D), ZUP-Anheggerstr.;ch:1:sloid:1102915;10;hit;10;hit;10;hit;13;hit;13;hit;10;hit;10;hit;10;hit;13;hit;13;hit;100;100;100;0;
+DE;FOREIGN;Hamburg-Altona;8001093;;miss;3;hit;3;hit;3;hit;;miss;;miss;3;hit;3;hit;3;hit;;miss;350;350;350;350;
+DE;FOREIGN;Villingen(Schwarzw);8014521;5;hit;5;hit;5;hit;7;hit;6;hit;5;hit;5;hit;5;hit;7;hit;5;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Bodanplatz;ch:1:sloid:1101540;6;hit;6;hit;6;hit;10;hit;10;hit;6;hit;6;hit;6;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Feldkirch, Busplatz;ch:1:sloid:1200732;5;hit;5;hit;5;hit;12;hit;6;hit;5;hit;5;hit;5;hit;12;hit;6;hit;100;100;100;0;
+FR;FOREIGN;Saint-Julien, gare;ch:1:sloid:1401852;7;hit;7;hit;7;hit;10;hit;7;hit;7;hit;7;hit;7;hit;10;hit;7;hit;100;100;100;0;
+LI;FOREIGN;Vaduz, Post;ch:1:sloid:9985;2;hit;2;hit;2;hit;5;hit;3;hit;2;hit;2;hit;2;hit;5;hit;3;hit;400;400;400;0;
+DE;FOREIGN;Konstanz Schottenplatz;ch:1:sloid:1101611;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;100;100;100;0;
+LI;FOREIGN;Bendern, Post;ch:1:sloid:9612;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Haselstauden Kirche;ch:1:sloid:1202801;11;hit;11;hit;11;hit;13;hit;13;hit;11;hit;11;hit;11;hit;13;hit;13;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Kreuzgasse Ersatz;ch:1:sloid:1200499;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Pfarrheim Wallenmahd;ch:1:sloid:1200562;11;hit;11;hit;11;hit;12;hit;11;hit;11;hit;11;hit;11;hit;12;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Konstanz, Wollmatingen Rathaus;ch:1:sloid:1102302;;miss;11;hit;11;hit;12;hit;;miss;;miss;11;hit;11;hit;12;hit;;miss;100;100;100;0;
+DE;FOREIGN;Frankfurt (Main) Konstablerwache;de:06412:510;;not_present;18;hit;18;hit;18;hit;;not_present;;not_present;18;hit;18;hit;18;hit;;not_present;;100;100;0;
+DE;FOREIGN;Frankfurt (Main) Hauptwache;de:06412:1;;not_present;18;hit;18;hit;18;hit;;not_present;;not_present;18;hit;18;hit;18;hit;;not_present;;100;100;0;
+DE;FOREIGN;Frankfurt (Main) Taunusanlage;de:06412:11_Parent;;not_present;18;hit;18;hit;18;hit;;not_present;;not_present;18;hit;18;hit;18;hit;;not_present;;100;100;0;
+DE;FOREIGN;Frankfurt (Main) Ostendstraße;de:06412:525_Parent;;not_present;18;hit;18;hit;18;hit;;not_present;;not_present;18;hit;18;hit;18;hit;;not_present;;100;100;0;
+DE;FOREIGN;Hannover Hbf;de:03241:31_Parent;;not_present;3;hit;3;hit;3;hit;;not_present;;not_present;2;hit;2;hit;2;hit;;not_present;;400;400;400;
+AT;FOREIGN;Rankweil, Marktplatz;ch:1:sloid:1201672;5;hit;5;hit;5;hit;11;hit;11;hit;5;hit;5;hit;5;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Essen Hbf;de:05113:9289;;miss;2;hit;2;hit;2;hit;;miss;;miss;2;hit;2;hit;2;hit;;miss;350;350;350;350;
+AT;FOREIGN;Tisis, Lorenz-Gehrmann-Strasse;ch:1:sloid:1201617;4;hit;4;hit;4;hit;8;hit;8;hit;4;hit;4;hit;4;hit;8;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Gisingen, Milchhof;ch:1:sloid:1200842;5;hit;5;hit;5;hit;11;hit;11;hit;5;hit;5;hit;5;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Waldshut, Busbahnhof;ch:1:sloid:1111135;6;hit;6;hit;6;hit;11;hit;11;hit;6;hit;6;hit;6;hit;6;hit;6;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Schnetztor;ch:1:sloid:1101610;8;hit;8;hit;8;hit;10;hit;10;hit;8;hit;8;hit;8;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Bludenz, Bahnhof;ch:1:sloid:1200219;2;hit;2;hit;2;hit;6;hit;4;hit;2;hit;2;hit;2;hit;6;hit;4;hit;350;350;350;0;
+AT;FOREIGN;Wolfurt, Dorfzentrum;ch:1:sloid:1201826;5;hit;5;hit;5;hit;10;hit;10;hit;5;hit;5;hit;5;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Schruns;ch:1:sloid:1201305;4;hit;4;hit;4;hit;5;hit;4;hit;4;hit;4;hit;4;hit;5;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Bahnhof;ch:1:sloid:1201430;3;hit;3;hit;3;hit;7;hit;5;hit;3;hit;3;hit;3;hit;7;hit;5;hit;350;350;350;0;
+DE;FOREIGN;Konstanz Bürgerbüro;ch:1:sloid:1101551;10;hit;10;hit;10;hit;11;hit;10;hit;10;hit;10;hit;10;hit;11;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Wolfurt, Senderstrasse;ch:1:sloid:1201848;5;hit;5;hit;5;hit;10;hit;10;hit;5;hit;5;hit;5;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Weingarten, Charlottenplatz;ch:1:sloid:1103706;7;hit;7;hit;7;hit;13;hit;13;hit;7;hit;7;hit;7;hit;13;hit;13;hit;100;100;100;0;
+AT;FOREIGN;Wolfurt, K.-Doppelmayr-Strasse;ch:1:sloid:1201836;5;hit;5;hit;5;hit;10;hit;10;hit;5;hit;5;hit;5;hit;10;hit;10;hit;100;100;100;0;
+FR;FOREIGN;Saint-Julien, centre;ch:1:sloid:1401233;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;7;hit;100;100;100;0;
+DE;FOREIGN;Radolfzell, ZOB;ch:1:sloid:1101877;4;hit;4;hit;4;hit;13;hit;13;hit;4;hit;4;hit;4;hit;5;hit;4;hit;100;100;100;0;
+DE;FOREIGN;Stuttgart Hbf;8029034;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;3;hit;400;400;400;400;
+AT;FOREIGN;Dornbirn, Messekreuzung;ch:1:sloid:1200528;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Hamburg Dammtor;de:02000:8002548;;miss;3;hit;3;hit;3;hit;;miss;;miss;3;hit;3;hit;3;hit;;miss;350;350;350;350;
+AT;FOREIGN;Dornbirn, Wasserwerk;ch:1:sloid:1200646;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Gasthaus Engel;ch:1:sloid:1201460;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, VS Kirchdorf;ch:1:sloid:1201540;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Bregenz, Ölrain;ch:1:sloid:1200256;5;hit;5;hit;5;hit;10;hit;5;hit;5;hit;5;hit;5;hit;10;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Hohenems, Schlossplatz;ch:1:sloid:1201132;6;hit;6;hit;6;hit;11;hit;11;hit;6;hit;6;hit;6;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;München, Laim;de:09162:9_G;;not_present;8;hit;8;hit;8;hit;;not_present;;not_present;8;hit;8;hit;8;hit;;not_present;;100;100;0;
+DE;FOREIGN;Berlin Südkreuz;8065971;;miss;4;hit;4;hit;4;hit;;miss;;miss;4;hit;4;hit;4;hit;;miss;350;350;350;350;
+DE;FOREIGN;Rheinfelden (D), Busbahnhof;ch:1:sloid:1104859;14;hit;14;hit;14;hit;18;hit;18;hit;14;hit;14;hit;14;hit;18;hit;18;hit;100;100;100;0;
+DE;FOREIGN;Überlingen, Busbahnhof;ch:1:sloid:1102158;5;hit;5;hit;5;hit;15;hit;14;hit;5;hit;5;hit;5;hit;13;hit;13;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Zieglergasse;ch:1:sloid:1200662;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Frankfurt(Main)Süd;8011065;;miss;5;hit;5;hit;16;hit;;miss;;miss;5;hit;5;hit;16;hit;;miss;100;100;100;0;
+LI;FOREIGN;Vaduz, Au;ch:1:sloid:74393;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;100;100;100;0;
+FR;FOREIGN;Basel EuroAirport, Cargo;ch:1:sloid:1401705;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Hohenems, Brucknerstrasse;ch:1:sloid:1201086;6;hit;6;hit;6;hit;11;hit;11;hit;6;hit;6;hit;6;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Hard, Brückenwaage;ch:1:sloid:1200996;7;hit;7;hit;7;hit;8;hit;7;hit;7;hit;7;hit;7;hit;8;hit;7;hit;100;100;100;0;
+FR;FOREIGN;Basel EuroAirport, Verwaltung;ch:1:sloid:1401706;8;hit;8;hit;8;hit;20;hit;8;hit;8;hit;8;hit;8;hit;20;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Tisis, Landeskrankenhaus;ch:1:sloid:1201611;4;hit;4;hit;4;hit;8;hit;8;hit;4;hit;4;hit;4;hit;8;hit;8;hit;100;100;100;0;
+DE;FOREIGN;Ulm Hbf;8029103;2;hit;2;hit;2;hit;2;hit;5;hit;2;hit;2;hit;2;hit;2;hit;3;hit;350;350;350;350;
+DE;FOREIGN;Ravensburg, Gymnasien;ch:1:sloid:1107728;5;hit;5;hit;5;hit;13;hit;13;hit;5;hit;5;hit;5;hit;13;hit;13;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Kirchplatz;ch:1:sloid:1201486;7;hit;7;hit;7;hit;11;hit;11;hit;7;hit;7;hit;7;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Nofels, Kirche;ch:1:sloid:1201612;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;100;100;100;0;
+FR;FOREIGN;Ferney, centre;ch:1:sloid:1401732;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Hatlerdorf Kirche;ch:1:sloid:1200458;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Ravensburg, Frauentor;ch:1:sloid:1107721;5;hit;5;hit;5;hit;13;hit;13;hit;5;hit;5;hit;5;hit;13;hit;13;hit;100;100;100;0;
+FR;FOREIGN;Annemasse;8774549;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;350;350;350;0;
+AT;FOREIGN;Lustenau, Körnerstrasse;ch:1:sloid:1201490;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Klaus in Vorarlberg;ch:1:sloid:1201228;3;hit;4;hit;4;hit;7;hit;3;hit;3;hit;4;hit;4;hit;7;hit;3;hit;100;100;100;0;
+AT;FOREIGN;Götzis, Zentrum;ch:1:sloid:1200988;3;hit;3;hit;3;hit;9;hit;9;hit;3;hit;3;hit;3;hit;9;hit;9;hit;100;100;100;0;
+DE;FOREIGN;Karlsruhe Hbf;8014228;2;hit;2;hit;2;hit;2;hit;3;hit;2;hit;2;hit;2;hit;2;hit;3;hit;350;350;350;350;
+AT;FOREIGN;Bregenz, Harder Brücke;ch:1:sloid:1200212;5;hit;5;hit;5;hit;10;hit;10;hit;5;hit;5;hit;5;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Bregenz, Wolfordstrasse;ch:1:sloid:1200308;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Hard, Alma;ch:1:sloid:1200990;3;hit;3;hit;3;hit;7;hit;3;hit;3;hit;3;hit;3;hit;7;hit;3;hit;100;100;100;0;
+AT;FOREIGN;Altenstadt, Rebberggasse;ch:1:sloid:1200104;7;hit;7;hit;7;hit;13;hit;13;hit;7;hit;7;hit;7;hit;13;hit;13;hit;100;100;100;0;
+LI;FOREIGN;Eschen, Dorfplatz;ch:1:sloid:9613;6;hit;6;hit;6;hit;6;hit;9;hit;6;hit;6;hit;6;hit;6;hit;9;hit;100;100;100;0;
+DE;FOREIGN;München, Leuchtenbergring;de:09162:900;;not_present;10;hit;10;hit;11;hit;;not_present;;not_present;10;hit;10;hit;11;hit;;not_present;;100;100;0;
+AT;FOREIGN;Dornbirn, Treffpunkt a.d.Ach;ch:1:sloid:1200511;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Heinzenbeer;ch:1:sloid:1200462;6;hit;11;hit;11;hit;11;hit;11;hit;6;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Schoren Bahnhof/ORF;ch:1:sloid:1200598;11;hit;11;hit;11;hit;14;hit;14;hit;11;hit;11;hit;11;hit;14;hit;14;hit;100;100;100;0;
+DE;FOREIGN;Lindau-Reutin, Bahnhof;ch:1:sloid:1100896;3;hit;3;hit;3;hit;10;hit;9;hit;3;hit;3;hit;3;hit;10;hit;8;hit;350;350;350;0;
+DE;FOREIGN;Leipzig Hbf;8023179;;miss;3;hit;3;hit;3;hit;;miss;;miss;3;hit;3;hit;3;hit;;miss;350;350;350;350;
+LI;FOREIGN;Vaduz, Städtle;ch:1:sloid:81000;5;hit;5;hit;5;hit;8;hit;8;hit;5;hit;5;hit;5;hit;8;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Hohenems, Jakob-Hannibal-Str.;ch:1:sloid:1201106;6;hit;6;hit;6;hit;11;hit;11;hit;6;hit;6;hit;6;hit;11;hit;11;hit;100;100;100;0;
+FR;FOREIGN;Saint-Genis, Porte de France;ch:1:sloid:1402572;9;hit;9;hit;9;hit;14;hit;14;hit;9;hit;9;hit;9;hit;14;hit;14;hit;100;100;100;0;
+FR;FOREIGN;Saint-Genis, Lion;ch:1:sloid:1401791;7;hit;7;hit;7;hit;8;hit;7;hit;7;hit;7;hit;7;hit;8;hit;7;hit;100;100;100;0;
+DE;FOREIGN;Singen (Hohentwiel);8014558;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;2;hit;350;350;350;350;
+LI;FOREIGN;Vaduz, Spital;ch:1:sloid:74392;5;hit;5;hit;5;hit;13;hit;13;hit;3;hit;3;hit;3;hit;5;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Bregenz, Unter der Riedenburg;ch:1:sloid:1200298;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;100;100;100;0;
+FR;FOREIGN;Ferney, Poterie (F);ch:1:sloid:1401736;4;hit;5;hit;5;hit;9;hit;9;hit;4;hit;5;hit;5;hit;9;hit;9;hit;100;100;100;0;
+DE;FOREIGN;Frankfurt(Main)West;de:06412:1204_Parent;;miss;16;hit;16;hit;16;hit;;miss;;miss;16;hit;16;hit;16;hit;;miss;100;100;100;0;
+AT;FOREIGN;Lauterach, Rathaus;ch:1:sloid:1202796;5;hit;5;hit;5;hit;7;hit;5;hit;5;hit;5;hit;5;hit;7;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Lustenauer Hof;ch:1:sloid:1201466;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Lech, Dorfhus;ch:1:sloid:1200907;3;hit;3;hit;3;hit;4;hit;3;hit;3;hit;3;hit;3;hit;4;hit;3;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Messeplatz;ch:1:sloid:1200532;7;hit;8;hit;8;hit;11;hit;11;hit;7;hit;8;hit;8;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Brederis, Krönele;ch:1:sloid:1200162;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;100;100;100;0;
+AT;FOREIGN;Tisis, Prosswaldenweg;ch:1:sloid:1201621;4;hit;4;hit;4;hit;8;hit;8;hit;4;hit;4;hit;4;hit;8;hit;8;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Mähdergasse;ch:1:sloid:1200526;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Duisburg Hbf;de:05112:16032_G;;miss;2;hit;2;hit;2;hit;;miss;;miss;2;hit;2;hit;2;hit;;miss;350;350;350;350;
+DE;FOREIGN;Tettnang, Bärenplatz;ch:1:sloid:1103354;4;hit;4;hit;4;hit;11;hit;12;hit;4;hit;4;hit;4;hit;11;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Kaufmännen;ch:1:sloid:1200484;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Kirche Schoren;ch:1:sloid:1200502;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Rossmähder;ch:1:sloid:1200578;11;hit;11;hit;11;hit;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Götzis, Schulgasse;ch:1:sloid:1200970;3;hit;3;hit;3;hit;9;hit;9;hit;3;hit;3;hit;3;hit;9;hit;9;hit;100;100;100;0;
+FR;FOREIGN;Saint-Julien, douane;ch:1:sloid:1401004;7;hit;7;hit;7;hit;8;hit;15;hit;7;hit;7;hit;7;hit;8;hit;15;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Friedhof;ch:1:sloid:1101565;4;hit;4;hit;4;hit;10;hit;10;hit;4;hit;4;hit;4;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Gisingen, Sebastianplatz;ch:1:sloid:1200862;5;hit;5;hit;5;hit;11;hit;11;hit;5;hit;5;hit;5;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Staldenstrasse;ch:1:sloid:1201534;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Lech, Rüfiplatz;ch:1:sloid:1200909;4;hit;4;hit;4;hit;7;hit;7;hit;4;hit;4;hit;4;hit;7;hit;7;hit;100;100;100;0;
+AT;FOREIGN;Lustenau, Feldrast;ch:1:sloid:1201442;5;hit;5;hit;5;hit;7;hit;11;hit;5;hit;5;hit;5;hit;7;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Köblern;ch:1:sloid:1200512;5;hit;5;hit;5;hit;11;hit;11;hit;5;hit;5;hit;5;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Ravensburg, Klinikum West;ch:1:sloid:1107732;5;hit;5;hit;5;hit;18;hit;13;hit;5;hit;5;hit;5;hit;14;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Wolfurt, Rathaus-Cubus;ch:1:sloid:1201842;6;hit;6;hit;6;hit;10;hit;10;hit;6;hit;6;hit;6;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Stockach (KN), Busbahnhof;ch:1:sloid:1102088;6;hit;6;hit;6;hit;11;hit;16;hit;6;hit;6;hit;6;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Hamburg, Berliner Tor;de:02000:10952_Parent;;not_present;10;hit;10;hit;11;hit;;not_present;;not_present;10;hit;10;hit;11;hit;;not_present;;100;100;0;
+LI;FOREIGN;Ruggell, Rathaus;ch:1:sloid:9623;4;hit;4;hit;4;hit;10;hit;3;hit;4;hit;4;hit;4;hit;10;hit;3;hit;100;100;100;0;
+AT;FOREIGN;Wolfurt, Mähdle;ch:1:sloid:1201840;5;hit;5;hit;5;hit;10;hit;10;hit;5;hit;5;hit;5;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Mannheim Hbf;8014008;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;4;hit;350;350;350;350;
+DE;FOREIGN;Konstanz Bismarcksteig;ch:1:sloid:1101537;10;hit;10;hit;10;hit;11;hit;11;hit;10;hit;10;hit;10;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Grenzach Sparkasse;ch:1:sloid:1104782;6;hit;6;hit;6;hit;8;hit;10;hit;6;hit;6;hit;6;hit;8;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Höchsterstrasse;ch:1:sloid:1200464;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Krankenhaus;ch:1:sloid:1200516;11;hit;11;hit;11;hit;11;hit;12;hit;11;hit;11;hit;11;hit;11;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Hohenems, Nibelungenstrasse;ch:1:sloid:1201112;7;hit;7;hit;7;hit;11;hit;11;hit;7;hit;7;hit;7;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Konstanz-Wollmatingen, Bahnhof;ch:1:sloid:1101632;10;hit;10;hit;10;hit;11;hit;10;hit;10;hit;10;hit;10;hit;11;hit;11;hit;100;100;100;0;
+DE;FOREIGN;Singen Rielasinger Straße;ch:1:sloid:1102025;6;hit;6;hit;6;hit;9;hit;9;hit;6;hit;6;hit;6;hit;9;hit;9;hit;100;100;100;0;
+AT;FOREIGN;Röthis, Rössle;ch:1:sloid:1201710;3;hit;3;hit;3;hit;5;hit;3;hit;3;hit;3;hit;3;hit;5;hit;3;hit;100;100;100;0;
+FR;FOREIGN;Ferney, mairie;ch:1:sloid:1400679;4;hit;4;hit;4;hit;6;hit;4;hit;4;hit;4;hit;4;hit;6;hit;4;hit;100;100;100;0;
+DE;FOREIGN;Augsburg Hbf;8002140;2;hit;2;hit;2;hit;2;hit;4;hit;2;hit;2;hit;2;hit;2;hit;3;hit;350;350;350;350;
+AT;FOREIGN;Dornbirn, Bleichestrasse;ch:1:sloid:1200378;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Dornbirn, Wallenmahd;ch:1:sloid:1200644;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Freiburg(Breisgau) Hbf;8014350;3;hit;3;hit;3;hit;3;hit;6;hit;3;hit;3;hit;3;hit;3;hit;6;hit;350;350;350;350;
+AT;FOREIGN;Lauterach, Bahnhof;ch:1:sloid:1201296;4;hit;4;hit;4;hit;7;hit;5;hit;4;hit;4;hit;4;hit;7;hit;5;hit;100;100;100;0;
+AT;FOREIGN;Lauterach, Karl-Höll-Strasse;ch:1:sloid:1201308;7;hit;7;hit;7;hit;12;hit;12;hit;7;hit;7;hit;7;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Lauterach, Lerchenpark;ch:1:sloid:1201314;7;hit;7;hit;7;hit;12;hit;12;hit;7;hit;7;hit;7;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Grenzach-Wyhlen, Wyhlen Hebelschule;ch:1:sloid:1104950;;miss;6;hit;6;hit;10;hit;;miss;30;hit;6;hit;6;hit;10;hit;30;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Taborweg;ch:1:sloid:1101625;3;hit;3;hit;3;hit;10;hit;10;hit;3;hit;3;hit;3;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Wolfurt, Rickenbach;ch:1:sloid:1201844;5;hit;5;hit;5;hit;10;hit;10;hit;5;hit;5;hit;5;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Fürstenberg;ch:1:sloid:1101568;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;10;hit;100;100;100;0;
+AT;FOREIGN;Frastanz, Bahnhof;ch:1:sloid:1202803;5;hit;5;hit;5;hit;6;hit;5;hit;5;hit;5;hit;5;hit;6;hit;5;hit;100;100;100;0;
+DE;FOREIGN;Konstanz Tannenhof;ch:1:sloid:1101626;3;hit;3;hit;3;hit;10;hit;10;hit;3;hit;3;hit;3;hit;10;hit;10;hit;100;100;100;0;
+DE;FOREIGN;Hamburg, Jungfernstieg;de:02000:11950_Parent;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;Hamburg, Königstraße;de:02000:80952;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;Hamburg, Landungsbrücken;de:02000:80950_Parent;;not_present;10;hit;10;hit;10;hit;;not_present;;not_present;10;hit;10;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;Hamburg, Reeperbahn;de:02000:80951;;not_present;4;hit;4;hit;10;hit;;not_present;;not_present;4;hit;4;hit;10;hit;;not_present;;100;100;0;
+DE;FOREIGN;Hamburg, Stadthausbrücke;de:02000:11952;;not_present;11;hit;11;hit;11;hit;;not_present;;not_present;11;hit;11;hit;11;hit;;not_present;;100;100;0;
+AT;FOREIGN;Lustenau, Sägerstrasse;ch:1:sloid:1201520;11;hit;11;hit;11;hit;12;hit;12;hit;11;hit;11;hit;11;hit;12;hit;12;hit;100;100;100;0;
+AT;FOREIGN;Rankweil, Konkordiaplatz;ch:1:sloid:1201656;5;hit;5;hit;5;hit;11;hit;11;hit;5;hit;5;hit;5;hit;11;hit;11;hit;100;100;100;0;
+AT;FOREIGN;Hörbranz Gemeindeamt;ch:1:sloid:1201174;4;hit;4;hit;4;hit;8;hit;10;hit;4;hit;4;hit;4;hit;8;hit;10;hit;100;100;100;0;
+FR;FOREIGN;St-Louis, Place Mermoz;ch:1:sloid:1401504;7;hit;7;hit;7;hit;11;hit;11;hit;7;hit;7;hit;7;hit;11;hit;11;hit;100;100;100;0;
+FR;FOREIGN;Saint-Julien, Hutins;ch:1:sloid:1401797;7;hit;7;hit;7;hit;15;hit;15;hit;7;hit;7;hit;7;hit;15;hit;15;hit;100;100;100;0;
+DE;FOREIGN;Hamburg, Neugraben;de:02000:41951;;not_present;4;hit;4;hit;10;hit;;not_present;;not_present;4;hit;4;hit;10;hit;;not_present;;100;100;0;
+FR;FOREIGN;Annemasse, Place Deffaugt;ch:1:sloid:1402658;5;hit;5;hit;5;hit;12;hit;12;hit;5;hit;5;hit;5;hit;12;hit;12;hit;100;100;100;0;
+DE;FOREIGN;Bremen Hbf;de:04011:13927_Parent;;miss;2;hit;2;hit;2;hit;;miss;;miss;2;hit;2;hit;2;hit;;miss;400;400;400;400;
+DE;FOREIGN;Berlin Ostkreuz;de:11000:900120003;;not_present;6;hit;6;hit;8;hit;;not_present;;not_present;6;hit;6;hit;8;hit;;not_present;;100;100;0;
+DE;FOREIGN;Engen (Hg), Bahnhof;ch:1:sloid:1101371;3;hit;3;hit;3;hit;3;hit;8;hit;3;hit;3;hit;3;hit;3;hit;8;hit;188;188;188;188;
+AT;FOREIGN;Weiler, Dorfmitte;ch:1:sloid:1201808;5;hit;5;hit;5;hit;9;hit;9;hit;5;hit;5;hit;5;hit;9;hit;9;hit;100;100;100;0;

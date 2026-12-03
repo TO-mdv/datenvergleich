@@ -1,0 +1,1332 @@
+[
+  {
+    "language": "de",
+    "input": "Dorn",
+    "results": [
+      {
+        "ref": "8102329",
+        "efa": "106370",
+        "name": "Dornbirn (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:118",
+        "efa": "106581",
+        "name": "Dornach-Arlesheim (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200368",
+        "efa": "102978",
+        "name": "Dornbirn, Bahnhof (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "",
+        "efa": "",
+        "name": "Dorn-Assenheim",
+        "type": "TopographicPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1201363",
+        "efa": "103850",
+        "name": "Schwarzenberg, Dorn (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1990",
+        "efa": "107686",
+        "name": "Agarn, Dorf (Agarn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:9745",
+        "efa": "112549",
+        "name": "Sarn, Dorf (Cazis)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:8851",
+        "efa": "112131",
+        "name": "Wilen (Sarnen), Dorf (Wilen (Sarnen))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:6758",
+        "efa": "110925",
+        "name": "Herdern, Dorf (Herdern (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:8869",
+        "efa": "112145",
+        "name": "Luthern, Dorf (Luthern)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:691",
+        "efa": "106823",
+        "name": "Dornach, Kirche (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:88753",
+        "efa": "126125",
+        "name": "Dornach, Quidum (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:74170",
+        "efa": "117028",
+        "name": "Kriessern, Dorf (Kriessern)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:78292",
+        "efa": "120544",
+        "name": "Thürnen, Dorf (Thürnen)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Dornbirn",
+    "results": [
+      {
+        "ref": "8102329",
+        "efa": "106370",
+        "name": "Dornbirn (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200368",
+        "efa": "102978",
+        "name": "Dornbirn, Bahnhof (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200512",
+        "efa": "103110",
+        "name": "Dornbirn, Köblern (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200532",
+        "efa": "103130",
+        "name": "Dornbirn, Messeplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200572",
+        "efa": "103169",
+        "name": "Dornbirn, Rathaus (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200614",
+        "efa": "103207",
+        "name": "Dornbirn, Stadtbad (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200644",
+        "efa": "103237",
+        "name": "Dornbirn, Wallenmahd (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200646",
+        "efa": "103239",
+        "name": "Dornbirn, Wasserwerk (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200528",
+        "efa": "103126",
+        "name": "Dornbirn, Messekreuzung (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200526",
+        "efa": "103124",
+        "name": "Dornbirn, Mähdergasse (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200516",
+        "efa": "103114",
+        "name": "Dornbirn, Krankenhaus (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200410",
+        "efa": "103017",
+        "name": "Dornbirn, Eisplatzgasse (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200484",
+        "efa": "103089",
+        "name": "Dornbirn, Kaufmännen (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200462",
+        "efa": "103067",
+        "name": "Dornbirn, Heinzenbeer (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200578",
+        "efa": "103175",
+        "name": "Dornbirn, Rossmähder (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200506",
+        "efa": "103106",
+        "name": "Dornbirn, Klostergasse (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200662",
+        "efa": "103255",
+        "name": "Dornbirn, Zieglergasse (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Feld",
+    "results": [
+      {
+        "ref": "8101236",
+        "efa": "106351",
+        "name": "Feldkirch (Feldkirch)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:3103",
+        "efa": "108340",
+        "name": "Herrliberg-Feldmeilen (Meilen)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:3109",
+        "efa": "108346",
+        "name": "Feldbach (Feldbach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200730",
+        "efa": "103314",
+        "name": "Feldkirch, Bahnhof (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:77406",
+        "efa": "119800",
+        "name": "Arth, Feld (Arth (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:74037",
+        "efa": "116917",
+        "name": "Grabs, Feld (Grabs)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:90283",
+        "efa": "127506",
+        "name": "Suhr, Feld (Suhr)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:74333",
+        "efa": "117159",
+        "name": "Azmoos, Feld (Azmoos)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:72764",
+        "efa": "115886",
+        "name": "Schötz, Feld (Schötz)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:72779",
+        "efa": "115901",
+        "name": "Altbüron, Feld (Altbüron)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:80955",
+        "efa": "122528",
+        "name": "Mastrils, Feld (Landquart)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:71379",
+        "efa": "114651",
+        "name": "Meikirch, Feld (Meikirch)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:72793",
+        "efa": "115911",
+        "name": "Willisau, Feld (Willisau)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Feldkirch",
+    "results": [
+      {
+        "ref": "8101236",
+        "efa": "106351",
+        "name": "Feldkirch (Feldkirch)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200730",
+        "efa": "103314",
+        "name": "Feldkirch, Bahnhof (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200732",
+        "efa": "103316",
+        "name": "Feldkirch, Busplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200742",
+        "efa": "103325",
+        "name": "Feldkirch, Katzenturm (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200746",
+        "efa": "103327",
+        "name": "Feldkirch, Landesgericht (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200756",
+        "efa": "103337",
+        "name": "Feldkirch, Schulzentrum (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:48:847",
+        "efa": "600441",
+        "name": "Feldkirch Amberg (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1209300",
+        "efa": "178168",
+        "name": "Feldkirch, Widnau (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200734",
+        "efa": "103317",
+        "name": "Feldkirch, Domplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200740",
+        "efa": "103323",
+        "name": "Feldkirch, Jahnplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200752",
+        "efa": "103333",
+        "name": "Feldkirch, Rösslepark (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:FEL",
+        "efa": "56000692",
+        "name": "Feldkirch station (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Wien",
+    "results": [
+      {
+        "ref": "at:49:1349",
+        "efa": "600446",
+        "name": "Wien Hbf (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:49:1015",
+        "efa": "600445",
+        "name": "Wien Meidling (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "de:06414:6907_Parent",
+        "efa": "602305",
+        "name": "Wiesbaden Hbf (Wiesbaden)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:6017",
+        "efa": "110405",
+        "name": "Wiesendangen (Wiesendangen)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:43:4708",
+        "efa": "600236",
+        "name": "Flughafen Wien (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:49:560",
+        "efa": "600448",
+        "name": "Wien Hütteldorf (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:49:1468",
+        "efa": "600447",
+        "name": "Wien Westbahnhof (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:WHB",
+        "efa": "56001170",
+        "name": "Wien Central Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:WIG",
+        "efa": "56001649",
+        "name": "Wien Erdberg (Busterminal VIB) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:WIF",
+        "efa": "56001646",
+        "name": "Wien International Airport - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:80798",
+        "efa": "122438",
+        "name": "Winterthur, Schiltwiesen (Winterthur)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Paris",
+    "results": [
+      {
+        "ref": "8711300",
+        "efa": "600198",
+        "name": "Paris Est (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8768600",
+        "efa": "133922",
+        "name": "Paris Gare de Lyon (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "198",
+        "efa": "100111",
+        "name": "Paris (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8768666",
+        "efa": "133928",
+        "name": "Paris-Bercy (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8754700",
+        "efa": "133506",
+        "name": "Paris-Austerlitz (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PQB",
+        "efa": "56002018",
+        "name": "Paris (Bercy Seine) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PPM",
+        "efa": "56001635",
+        "name": "Paris (Pershing - Porte Maillot) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PSD",
+        "efa": "56001066",
+        "name": "Paris (Saint-Denis University) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PDS",
+        "efa": "56000746",
+        "name": "Paris (Pont de Sèvres) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1401288",
+        "efa": "134743",
+        "name": "Attenschwiller, Rue de Paris (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PLD",
+        "efa": "56001778",
+        "name": "Paris La Défense (Terminal Jules Verne) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Lyon",
+    "results": [
+      {
+        "ref": "8768600",
+        "efa": "133922",
+        "name": "Paris Gare de Lyon (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772202",
+        "efa": "134290",
+        "name": "Lyon Perrache (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772319",
+        "efa": "134309",
+        "name": "Lyon Part Dieu (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:92850",
+        "efa": "129793",
+        "name": "Genève, Lyon (Genève)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:LYON",
+        "efa": "56001079",
+        "name": "Lyon (Gerland Bus Station) (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "47",
+        "efa": "100037",
+        "name": "Lyon (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772100",
+        "efa": "134243",
+        "name": "Lyon Vaise (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8728262",
+        "efa": "133139",
+        "name": "Lyon Jean Macé (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772115",
+        "efa": "134247",
+        "name": "Lyon Saint-Paul (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:LYBL",
+        "efa": "56001119",
+        "name": "Lyon (Bellecour) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8776290",
+        "efa": "134632",
+        "name": "Lyon Saint-Exupéry TGV (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772117",
+        "efa": "134248",
+        "name": "Lyon Gorge de Loup (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1402698",
+        "efa": "178384",
+        "name": "Lyon, Pont Gallieni (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8769704",
+        "efa": "134017",
+        "name": "Lyon-Vaise-Gare-Routière (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "de",
+    "input": "Milano",
+    "results": [
+      {
+        "ref": "8301700",
+        "efa": "106478",
+        "name": "Milano Centrale (Milano)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301645",
+        "efa": "106476",
+        "name": "Milano Porta Garibaldi (Milano)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "209",
+        "efa": "135655",
+        "name": "Milano (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301640",
+        "efa": "178160",
+        "name": "Milano Certosa (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301666",
+        "efa": "178159",
+        "name": "Milano Villapizzone (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301039",
+        "efa": "176971",
+        "name": "Rho Fiera Milano (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301326",
+        "efa": "106472",
+        "name": "Milano Greco Pirelli (Milano)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:MNL",
+        "efa": "56000538",
+        "name": "Cormano - Cusano Milanino (motorway A4 eastbound) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:NLM",
+        "efa": "56000466",
+        "name": "Cormano - Cusano Milanino (motorway A4 westbound) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Dorn",
+    "results": [
+      {
+        "ref": "8102329",
+        "efa": "106370",
+        "name": "Dornbirn (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:118",
+        "efa": "106581",
+        "name": "Dornach-Arlesheim (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200368",
+        "efa": "102978",
+        "name": "Dornbirn, Bahnhof (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "",
+        "efa": "",
+        "name": "Dorn-Assenheim",
+        "type": "TopographicPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1201363",
+        "efa": "103850",
+        "name": "Schwarzenberg, Dorn (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1990",
+        "efa": "107686",
+        "name": "Agarn, Dorf (Agarn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:9745",
+        "efa": "112549",
+        "name": "Sarn, Dorf (Cazis)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:8851",
+        "efa": "112131",
+        "name": "Wilen (Sarnen), Dorf (Wilen (Sarnen))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:6758",
+        "efa": "110925",
+        "name": "Herdern, Dorf (Herdern (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:8869",
+        "efa": "112145",
+        "name": "Luthern, Dorf (Luthern)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:691",
+        "efa": "106823",
+        "name": "Dornach, Kirche (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:88753",
+        "efa": "126125",
+        "name": "Dornach, Quidum (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:78224",
+        "efa": "120485",
+        "name": "Dornach, Spital (Dornach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:74170",
+        "efa": "117028",
+        "name": "Kriessern, Dorf (Kriessern)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:78292",
+        "efa": "120544",
+        "name": "Thürnen, Dorf (Thürnen)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Dornbirn",
+    "results": [
+      {
+        "ref": "8102329",
+        "efa": "106370",
+        "name": "Dornbirn (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200368",
+        "efa": "102978",
+        "name": "Dornbirn, Bahnhof (Dornbirn)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200512",
+        "efa": "103110",
+        "name": "Dornbirn, Köblern (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200532",
+        "efa": "103130",
+        "name": "Dornbirn, Messeplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200572",
+        "efa": "103169",
+        "name": "Dornbirn, Rathaus (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200614",
+        "efa": "103207",
+        "name": "Dornbirn, Stadtbad (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200644",
+        "efa": "103237",
+        "name": "Dornbirn, Wallenmahd (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200646",
+        "efa": "103239",
+        "name": "Dornbirn, Wasserwerk (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200528",
+        "efa": "103126",
+        "name": "Dornbirn, Messekreuzung (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200526",
+        "efa": "103124",
+        "name": "Dornbirn, Mähdergasse (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200516",
+        "efa": "103114",
+        "name": "Dornbirn, Krankenhaus (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200410",
+        "efa": "103017",
+        "name": "Dornbirn, Eisplatzgasse (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200484",
+        "efa": "103089",
+        "name": "Dornbirn, Kaufmännen (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200462",
+        "efa": "103067",
+        "name": "Dornbirn, Heinzenbeer (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200578",
+        "efa": "103175",
+        "name": "Dornbirn, Rossmähder (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200506",
+        "efa": "103106",
+        "name": "Dornbirn, Klostergasse (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200662",
+        "efa": "103255",
+        "name": "Dornbirn, Zieglergasse (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Feld",
+    "results": [
+      {
+        "ref": "8101236",
+        "efa": "106351",
+        "name": "Feldkirch (Feldkirch)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:3103",
+        "efa": "108340",
+        "name": "Herrliberg-Feldmeilen (Meilen)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:3109",
+        "efa": "108346",
+        "name": "Feldbach (Feldbach (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200730",
+        "efa": "103314",
+        "name": "Feldkirch, Bahnhof (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:77406",
+        "efa": "119800",
+        "name": "Arth, Feld (Arth (CH))",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:74037",
+        "efa": "116917",
+        "name": "Grabs, Feld (Grabs)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:90283",
+        "efa": "127506",
+        "name": "Suhr, Feld (Suhr)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:74333",
+        "efa": "117159",
+        "name": "Azmoos, Feld (Azmoos)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:72764",
+        "efa": "115886",
+        "name": "Schötz, Feld (Schötz)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:72779",
+        "efa": "115901",
+        "name": "Altbüron, Feld (Altbüron)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:80955",
+        "efa": "122528",
+        "name": "Mastrils, Feld (Landquart)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:71379",
+        "efa": "114651",
+        "name": "Meikirch, Feld (Meikirch)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:72793",
+        "efa": "115911",
+        "name": "Willisau, Feld (Willisau)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Feldkirch",
+    "results": [
+      {
+        "ref": "8101236",
+        "efa": "106351",
+        "name": "Feldkirch (Feldkirch)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200730",
+        "efa": "103314",
+        "name": "Feldkirch, Bahnhof (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200732",
+        "efa": "103316",
+        "name": "Feldkirch, Busplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200742",
+        "efa": "103325",
+        "name": "Feldkirch, Katzenturm (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200746",
+        "efa": "103327",
+        "name": "Feldkirch, Landesgericht (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200756",
+        "efa": "103337",
+        "name": "Feldkirch, Schulzentrum (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:48:847",
+        "efa": "600441",
+        "name": "Feldkirch Amberg (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1209300",
+        "efa": "178168",
+        "name": "Feldkirch, Widnau (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200734",
+        "efa": "103317",
+        "name": "Feldkirch, Domplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200740",
+        "efa": "103323",
+        "name": "Feldkirch, Jahnplatz (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1200752",
+        "efa": "103333",
+        "name": "Feldkirch, Rösslepark (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:FEL",
+        "efa": "56000692",
+        "name": "Feldkirch station (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Wien",
+    "results": [
+      {
+        "ref": "at:49:1349",
+        "efa": "600446",
+        "name": "Wien Hbf (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:49:1015",
+        "efa": "600445",
+        "name": "Wien Meidling (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "de:06414:6907_Parent",
+        "efa": "602305",
+        "name": "Wiesbaden Hbf (Wiesbaden)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:6017",
+        "efa": "110405",
+        "name": "Wiesendangen (Wiesendangen)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:43:4708",
+        "efa": "600236",
+        "name": "Flughafen Wien (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:49:560",
+        "efa": "600448",
+        "name": "Wien Hütteldorf (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "at:49:1468",
+        "efa": "600447",
+        "name": "Wien Westbahnhof (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:WHB",
+        "efa": "56001170",
+        "name": "Wien Central Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:WIG",
+        "efa": "56001649",
+        "name": "Wien Erdberg (Busterminal VIB) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:WIF",
+        "efa": "56001646",
+        "name": "Wien International Airport - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:80798",
+        "efa": "122438",
+        "name": "Winterthur, Schiltwiesen (Winterthur)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Paris",
+    "results": [
+      {
+        "ref": "8711300",
+        "efa": "600198",
+        "name": "Paris Est (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8768600",
+        "efa": "133922",
+        "name": "Paris Gare de Lyon (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "198",
+        "efa": "100111",
+        "name": "Paris (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8768666",
+        "efa": "133928",
+        "name": "Paris-Bercy (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8754700",
+        "efa": "133506",
+        "name": "Paris-Austerlitz (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PQB",
+        "efa": "56002018",
+        "name": "Paris (Bercy Seine) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PPM",
+        "efa": "56001635",
+        "name": "Paris (Pershing - Porte Maillot) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PSD",
+        "efa": "56001066",
+        "name": "Paris (Saint-Denis University) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PDS",
+        "efa": "56000746",
+        "name": "Paris (Pont de Sèvres) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1401288",
+        "efa": "134743",
+        "name": "Attenschwiller, Rue de Paris (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:PLD",
+        "efa": "56001778",
+        "name": "Paris La Défense (Terminal Jules Verne) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Lyon",
+    "results": [
+      {
+        "ref": "8768600",
+        "efa": "133922",
+        "name": "Paris Gare de Lyon (Paris)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772202",
+        "efa": "134290",
+        "name": "Lyon Perrache (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772319",
+        "efa": "134309",
+        "name": "Lyon Part Dieu (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:92850",
+        "efa": "129793",
+        "name": "Genève, Lyon (Genève)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "47",
+        "efa": "100037",
+        "name": "Lyon (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:LYON",
+        "efa": "56001079",
+        "name": "Lyon (Gerland Bus Station) (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772100",
+        "efa": "134243",
+        "name": "Lyon Vaise (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8728262",
+        "efa": "133139",
+        "name": "Lyon Jean Macé (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772115",
+        "efa": "134247",
+        "name": "Lyon Saint-Paul (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:LYBL",
+        "efa": "56001119",
+        "name": "Lyon (Bellecour) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8776290",
+        "efa": "134632",
+        "name": "Lyon Saint-Exupéry TGV (Lyon)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8772117",
+        "efa": "134248",
+        "name": "Lyon Gorge de Loup (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "ch:1:sloid:1402698",
+        "efa": "178384",
+        "name": "Lyon, Pont Gallieni (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8769704",
+        "efa": "134017",
+        "name": "Lyon-Vaise-Gare-Routière (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  },
+  {
+    "language": "en",
+    "input": "Milano",
+    "results": [
+      {
+        "ref": "8301700",
+        "efa": "106478",
+        "name": "Milano Centrale (Milano)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301645",
+        "efa": "106476",
+        "name": "Milano Porta Garibaldi (Milano)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "209",
+        "efa": "135655",
+        "name": "Milano (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301640",
+        "efa": "178160",
+        "name": "Milano Certosa (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301666",
+        "efa": "178159",
+        "name": "Milano Villapizzone (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301039",
+        "efa": "176971",
+        "name": "Rho Fiera Milano (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "8301326",
+        "efa": "106472",
+        "name": "Milano Greco Pirelli (Milano)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:MNL",
+        "efa": "56000538",
+        "name": "Cormano - Cusano Milanino (motorway A4 eastbound) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      },
+      {
+        "ref": "flx:NLM",
+        "efa": "56000466",
+        "name": "Cormano - Cusano Milanino (motorway A4 westbound) - Bus Station (Unbekannt)",
+        "type": "StopPlace"
+      }
+    ],
+    "error": null
+  }
+]

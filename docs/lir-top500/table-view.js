@@ -5,12 +5,12 @@
   const columns = [
     {key:'group', label:'Gruppe / Rang', width:150},
     {key:'name', label:'Bahnhof / Bedeutung', width:300},
-    {key:'i', label:'INT', width:190},
-    {key:'p', label:'PROD', width:190},
-    {key:'delta', label:'INT / PROD', width:200}
+    {key:'i', label:'System links', width:190},
+    {key:'p', label:'System rechts', width:190},
+    {key:'delta', label:'Vergleich', width:200}
   ];
   const fields = ['group','name','i','p','delta','i-status','p-status','delta-status'];
-  const storageKey = 'lir-ranking-table-view-v2-700';
+  const storageKey = 'lir-ranking-table-view-v3-multistage';
   const presets = ['rank','name','i','p','delta','column'];
   const text = v => String(v ?? '').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase('de').trim();
   const defaults = () => ({filters:Object.fromEntries(fields.map(k=>[k,k.endsWith('-status')?'all':''])),
